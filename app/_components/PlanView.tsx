@@ -11,7 +11,7 @@ const LAST_STAGE_KEY = 'morimens-deck:last-stage';
 
 export function PlanView() {
   const data = gameData();
-  const { roster } = useRoster();
+  const { roster, saved } = useRoster();
   const stages = useMemo(() => [...data.stages.values()], [data]);
   const [stageId, setStageId] = useState('dzone-w1-g1');
 
@@ -66,7 +66,16 @@ export function PlanView() {
       </label>
       {roster && (
         <p className="small muted">
-          보유 {result?.ownedCount ?? 0}명 기준 · <Link href="/roster">로스터 고치기</Link>
+          {saved ? (
+            <>
+              내 로스터 {result?.ownedCount ?? 0}명 기준 · <Link href="/roster">로스터 고치기</Link>
+            </>
+          ) : (
+            <>
+              로스터 미입력: 모든 각성체를 가진 것으로 보고 계산합니다 ·{' '}
+              <Link href="/roster">로스터 입력하기</Link>
+            </>
+          )}
         </p>
       )}
       <p className="small muted">

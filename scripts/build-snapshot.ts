@@ -311,6 +311,11 @@ execFileSync(
   { stdio: 'ignore' },
 );
 
+// 통용 조합 Top 15도 같은 실행에서 다시 만든다 (이슈 #14 §7.1). 새 집계를 읽도록 별도 프로세스로
+execFileSync('npx', ['tsx', path.join(process.cwd(), 'scripts', 'build-compositions.ts')], {
+  stdio: 'inherit',
+});
+
 console.log(
   `각성체 ${awakeners.length} · 카드 ${cards.length} · 구간 ${buckets.length} · 기록 ${usage.data.recordCount} (Info.kr ${commit})`,
 );
