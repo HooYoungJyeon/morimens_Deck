@@ -14,13 +14,14 @@ import {
   dataFile,
   type DeckGuide,
 } from '@/lib/schema';
-import { lintGuide, lintMissingEvidence, type LintIssue } from './lint';
+import { BUDGET, answerText, cheatsheetLines } from './format';
+import { charLength, lintGuide, lintMissingEvidence, type LintIssue } from './lint';
 
 export const DATA_DIR = path.join(process.cwd(), 'data');
 
 export interface FileReport {
   file: string;
-  issues: (LintIssue | { rule: 'SCHEMA' | 'REF'; path: string; message: string })[];
+  issues: (LintIssue | { rule: 'SCHEMA' | 'REF' | 'BUDGET'; path: string; message: string })[];
 }
 
 function readJson(file: string): unknown {
@@ -123,6 +124,7 @@ export function validateAll(dataDir = DATA_DIR): {
       ...missing,
       ...lintGuide(guide),
       ...refIssues(guide, catalog),
+      ...budgetIssues(guide, catalog),
     ];
     if (!(guide.id in GUIDE_FILES)) {
       issues.push({
@@ -280,6 +282,31 @@ export function cardIssues(catalog: Catalog): FileReport['issues'] {
         message: `카드 주인 "${card.ownerId}"가 카탈로그에 없습니다`,
       });
     }
+  }
+  return issues;
+}
+
+/** 글자 예산 (PRD 9.1): ① 3초 120자, ② 치트시트 250자 */
+export function budgetIssues(guide: DeckGuide, catalog: Catalog): FileReport['issues'] {
+  const issues: FileReport['issues'] = [];
+  const names = guide.deck.members.map(
+    (m) => catalog.awakeners.get(m.awakenerId)?.nameKo ?? m.awakenerId,
+  );
+  const answer = charLength(answerText(names, guide.deck));
+  if (answer > BUDGET.answer) {
+    issues.push({
+      rule: 'BUDGET',
+      path: 'deck',
+      message: `3초 화면 ${answer}자 — ${BUDGET.answer}자 이하로`,
+    });
+  }
+  const cheat = charLength(cheatsheetLines(guide).join('\n'));
+  if (cheat > BUDGET.cheatsheet) {
+    issues.push({
+      rule: 'BUDGET',
+      path: 'playCards',
+      message: `치트시트 ${cheat}자 — ${BUDGET.cheatsheet}자 이하로`,
+    });
   }
   return issues;
 }

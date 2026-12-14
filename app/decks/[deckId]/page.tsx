@@ -1,9 +1,9 @@
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { getCatalog, getGuide, listGuides } from '@/lib/decks';
-import { turnLabel } from '@/lib/guides/format';
-import { PHASE_LABEL, ROLE_LABEL, type EvidencedText } from '@/lib/schema';
+import { ROLE_LABEL, type EvidencedText } from '@/lib/schema';
 import { EvidenceBadge } from '../../EvidenceBadge';
+import { TurnCards } from '../../_components/TurnCards';
 
 export function generateStaticParams() {
   return listGuides().map((g) => ({ deckId: g.id }));
@@ -56,39 +56,8 @@ export default async function DeckGuidePage({ params }: PageProps<'/decks/[deckI
         )}
       </section>
 
-      {/* ② 30초: 치트시트 */}
-      <section className="card">
-        <h2>치트시트</h2>
-        <ol className="cheat">
-          {guide.playCards.map((c) => (
-            <li key={c.id}>
-              <b>{turnLabel(c.turn)}</b> {c.cue} → {c.action}
-            </li>
-          ))}
-        </ol>
-        {guide.playCards.some((c) => c.avoid) && (
-          <p className="muted small">
-            금지:{' '}
-            {[...new Set(guide.playCards.flatMap((c) => (c.avoid ? [c.avoid] : [])))].join(' · ')}
-          </p>
-        )}
-      </section>
-
-      <h2>턴 카드</h2>
-      <div className="grid">
-        {guide.playCards.map((c) => (
-          <article key={c.id} className="card turn">
-            <p className="muted small">
-              {turnLabel(c.turn)} · {PHASE_LABEL[c.phase]} <EvidenceBadge evidence={c.evidence} />
-            </p>
-            <p className="cue">{c.cue}</p>
-            <p className="action">→ {c.action}</p>
-            <p className="muted">{c.why}</p>
-            {c.fallback && <p className="small">아니면: {c.fallback}</p>}
-            {c.avoid && <p className="small warn">✕ {c.avoid}</p>}
-          </article>
-        ))}
-      </div>
+      {/* ② 30초: 치트시트 / 한 장씩 */}
+      <TurnCards cards={guide.playCards} />
 
       <h2>위기 대응</h2>
       <div className="grid">
