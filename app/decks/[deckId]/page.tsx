@@ -1,15 +1,12 @@
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { getCatalog, getGuide, listGuides } from '@/lib/decks';
+import { turnLabel } from '@/lib/guides/format';
 import { PHASE_LABEL, ROLE_LABEL, type EvidencedText } from '@/lib/schema';
 import { EvidenceBadge } from '../../EvidenceBadge';
 
 export function generateStaticParams() {
   return listGuides().map((g) => ({ deckId: g.id }));
-}
-
-function turnLabel(turn: number | string) {
-  return `${turn}턴`;
 }
 
 function Notes({ items }: { items: EvidencedText[] }) {

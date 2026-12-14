@@ -7,7 +7,7 @@
   },
   "id": "mountain-parasite-tulu",
   "name": "「산의 기생충」 · 툴루 촉수덱",
-  "version": "0.1",
+  "version": "0.2",
   "updatedAt": "2026-12-14",
   "stageIds": ["story-6-16", "story-h6-10"],
   "bossId": "mountain-parasite",
@@ -30,8 +30,9 @@
       {
         "awakenerId": "miryam",
         "role": "buffer",
-        "wheelIds": ["wheel_power_of_faith", "wheel_spring_of_yakut"],
-        "covenantSetId": "covenant_deus"
+        "wheelIds": ["wheel_peace_sleep_in_dark", "wheel_spring_of_yakut"],
+        "covenantSetId": "covenant_deus",
+        "altWheelIds": ["wheel_power_of_faith"]
       },
       {
         "awakenerId": "Murphy_Fauxborn",
@@ -103,7 +104,7 @@
       "sourceIds": ["src-infokr-skills"]
     },
     {
-      "text": "4인 구성은 75기 융재금구에서 가장 많이 관측된 조합이다(9,575회, 이 보스 기록 아님).",
+      "text": "75기 융재금구에서 이 4인 조합으로 9,575회 클리어 기록(이 보스 기록 아님).",
       "evidence": "reference",
       "sourceIds": ["src-infokr-usage-75"]
     }
@@ -136,7 +137,7 @@
   ],
   "gearNotes": [
     {
-      "text": "툴루·미리암·탄망 · 머피의 명륜과 비밀계약은 Info.kr 세팅 정리의 첫 묶음을 따랐다.",
+      "text": "툴루·미리암·탄망 · 머피의 명륜과 비밀계약은 Info.kr 세팅 정리(심해편)의 첫 묶음을 따랐다. 미리암 전용 「신앙의 힘」은 두 번째 묶음에 있어 대체로 두었다.",
       "evidence": "reference",
       "sourceIds": ["src-infokr-settings"]
     },
@@ -198,7 +199,7 @@
       "turn": 3,
       "phase": "opening",
       "cue": "지원 카드 7장 생성",
-      "action": "광기 지원 카드 사용",
+      "action": "미리암 광기 지원 카드 사용",
       "why": "폭발 앞당김",
       "fallback": "지원 없으면 선택받은 자",
       "evidence": "theory",
@@ -220,9 +221,9 @@
       "turn": "7~",
       "phase": "closing",
       "cue": "빙식 의도 3번째",
-      "action": "남은 광기 폭발 사용",
+      "action": "신왕·툴루 남은 광기 폭발",
       "why": "분리 전 마무리",
-      "avoid": "회복 카드에 산출력",
+      "avoid": "회복 카드에 산출력 쓰지 않기",
       "evidence": "theory",
       "sourceIds": ["src-infokr-boss", "src-infokr-skills", "src-own-rule"]
     }
@@ -231,7 +232,7 @@
     {
       "id": "a-c1",
       "symptom": "보스 열광 9스택",
-      "action": "다음 카드는 방어막",
+      "action": "신왕·툴루 불멸의 비문 먼저",
       "recover": "맞았으면 회복 우선",
       "evidence": "theory",
       "sourceIds": ["src-infokr-boss", "src-own-rule"]
@@ -262,7 +263,7 @@
     {
       "id": "a-c5",
       "symptom": "내 중독 수치 증가",
-      "action": "방어막 카드 사용",
+      "action": "신왕·툴루 불멸의 비문",
       "evidence": "theory",
       "sourceIds": ["src-infokr-boss", "src-own-rule"]
     }

@@ -197,7 +197,23 @@ export function refIssues(guide: DeckGuide, catalog: Catalog): FileReport['issue
         message: `덱에 없는 각성체 "${n.awakenerId}"`,
       });
     }
+    if (guide.roleNotes.findIndex((x) => x.awakenerId === n.awakenerId) !== i) {
+      issues.push({
+        rule: 'REF',
+        path: `roleNotes[${i}]`,
+        message: `"${n.awakenerId}" 역할 설명이 두 번 있습니다`,
+      });
+    }
   });
+  for (const id of ids) {
+    if (!guide.roleNotes.some((n) => n.awakenerId === id)) {
+      issues.push({
+        rule: 'REF',
+        path: 'roleNotes',
+        message: `덱 멤버 "${id}"의 역할 설명이 없습니다`,
+      });
+    }
+  }
 
   const sourceIds = new Set(guide.deck.sources.map((s) => s.id));
   const cited: [string, string[] | undefined][] = [
