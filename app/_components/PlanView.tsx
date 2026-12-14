@@ -69,6 +69,11 @@ export function PlanView() {
           보유 {result?.ownedCount ?? 0}명 기준 · <Link href="/roster">로스터 고치기</Link>
         </p>
       )}
+      <p className="small muted">
+        집계: Info.kr 융재금구 {data.aggregate.period}기 ({data.aggregate.since}~
+        {data.aggregate.until}) · 클리어 {data.aggregate.recordCount.toLocaleString('ko-KR')}건 ·{' '}
+        {data.aggregate.$meta.retrievedAt} 스냅샷
+      </p>
       {!result && <p className="muted">불러오는 중…</p>}
       {result?.emptyReason && <p className="warn">{result.emptyReason}</p>}
       {result?.top && (
