@@ -64,14 +64,14 @@
 
 | 역할 | 담당 | 하는 일 |
 | --- | --- | --- |
-| 방향·검수 | 저장소 소유자(@HooYoungJyeon) | 목표와 우선순위 결정, 실제 플레이 데이터 제공, 머지 전 최종 승인 |
-| 구현 | Claude Code | 이슈를 스펙으로 삼아 브랜치에서 구현, PR 제출 |
+| 방향·검수 | 저장소 소유자(@HooYoungJyeon) | 목표와 우선순위 결정, 실제 플레이 검수 |
+| 구현·머지 | Claude Code | 이슈를 스펙으로 구현, PR 제출, 설계 결정은 ADR로 기록, 조건 충족 시 머지 ([ADR-002](docs/decisions/ADR-002-autonomous-merge.md)) |
 | 검증·리뷰 | Pickle | PR 리뷰, 데이터 정합성·출처 표기 점검, 문서 최신성 유지, 이슈 정리 |
 
 **흐름**
 
 ```
-이슈(Issue) → 브랜치 → 구현 → PR → Pickle 검증 코멘트 → 소유자 승인 → main 머지
+이슈(Issue) → 브랜치 → 구현 → PR → CI 통과 + Pickle 리뷰 반영 → Claude Code가 main 머지
 ```
 
 - `main`은 항상 동작하는 상태로 유지합니다. 직접 푸시 대신 PR을 씁니다.
