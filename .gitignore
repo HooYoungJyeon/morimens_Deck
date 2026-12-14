@@ -1,0 +1,67 @@
+# dependencies
+node_modules/
+.pnp
+.pnp.js
+.yarn/*
+!.yarn/patches
+!.yarn/releases
+!.yarn/plugins
+!.yarn/versions
+
+# build output
+.next/
+out/
+dist/
+build/
+*.tsbuildinfo
+.turbo/
+
+# test / coverage
+coverage/
+.nyc_output/
+playwright-report/
+test-results/
+
+# env & secrets
+.env
+.env.local
+.env.*.local
+.env.production.local
+.env.development.local
+*.pem
+*.key
+
+# generated data & assets (never commited: licensed game art, fetched catalogs)
+public/assets/
+db/generated/
+*_current.json
+*.tmp.json
+
+# local user play records (personal data — must not be committed)
+data/local/
+records/local/
+*.personal.json
+
+# logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# editors
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json.example
+.idea/
+*.swp
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
