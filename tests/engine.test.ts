@@ -196,3 +196,92 @@ describe('추천 엔진', () => {
     expect(all3.some((x) => x.guideId === 'mountain-parasite-tulu')).toBe(true);
   });
 });
+
+describe('exclusiveGroup 동시 보유 (이슈 #10)', () => {
+  const RAMONAS = ['ramona', 'ramona_timeworn'];
+  const conflict = (r: ReturnType<typeof recommend>) =>
+    [r.top, ...r.alternatives]
+      .filter((x) => x !== undefined)
+      .some((x) => RAMONAS.every((id) => x.candidate.members.some((m) => m.awakenerId === id)));
+
+  it('4명 보유인데 둘이 동시 편성 불가면 빈 화면 대신 이유를 낸다 (37개 대상 전부)', () => {
+    for (const stageId of real.stages.keys()) {
+      const r = recommend(real, only([...RAMONAS, 'lily', 'ryker']), stageId);
+      expect(r.top, stageId).toBeUndefined();
+      expect(r.emptyReason, stageId).toContain('동시에 편성할 수 없는');
+      expect(r.emptyReason, stageId).toContain('회귀 · 라모나');
+    }
+  });
+
+  it('5명 보유면 모든 대상에서 추천이 나오고, 두 라모나가 같은 덱에 들어가지 않는다', () => {
+    for (const stageId of real.stages.keys()) {
+      const r = recommend(real, only([...RAMONAS, 'lily', 'ryker', 'tulu']), stageId);
+      expect(r.top || r.emptyReason, stageId).toBeTruthy();
+      if (real.stages.get(stageId)!.rules.length === 0) expect(r.top, stageId).toBeDefined();
+      expect(conflict(r), stageId).toBe(false);
+    }
+    const r = recommend(real, only([...RAMONAS, 'lily', 'ryker', 'tulu']), 'dzone-w3-g5');
+    expect(r.top).toBeDefined();
+  });
+
+  it('전체 보유에서도 두 라모나가 같은 덱에 들어가지 않는다', () => {
+    for (const stageId of real.stages.keys())
+      expect(conflict(recommend(real, all, stageId))).toBe(false);
+  });
+
+  it('후보가 전부 걸러지는 합성 케이스에서도 emptyReason이 비지 않는다', () => {
+    // 깨달음 하한을 AA로 올린 가상 데이터 + E0 보유 4명 → 모든 덱이 하한 미달 2명 이상으로 탈락
+    const ids = ['tulu', 'miryam', 'lily', 'ryker'];
+    const awakeners = new Map(real.awakeners);
+    for (const id of ids) awakeners.set(id, { ...awakeners.get(id)!, viabilityFloor: 'AA' });
+    const data: GameData = { ...real, awakeners };
+    const roster = only(ids);
+    roster.awakeners = roster.awakeners.map((a) => (a.owned ? { ...a, enlighten: 'E0' } : a));
+    const r = recommend(data, roster, 'dzone-w3-g5');
+    expect(r.top).toBeUndefined();
+    expect(r.emptyReason).toContain('걸러졌습니다');
+  });
+});
+
+describe('가이드 덱 연결·우선 노출 (이슈 #11)', () => {
+  const memberWheels = (r: ReturnType<typeof recommend>['top'], id: string) =>
+    r!.candidate.members.find((m) => m.awakenerId === id)!.wheelIds;
+  const guide = (id: string) => real.guides.find((g) => g.id === id)!;
+
+  it.each(['story-6-16', 'story-h6-10'])(
+    '%s: 이 대상의 큐레이션 가이드 덱이 1순위, 다른 가이드가 다음',
+    (stageId) => {
+      const r = recommend(real, all, stageId);
+      expect(r.top!.guideId).toBe('mountain-parasite-tulu');
+      expect(r.alternatives[0]!.guideId).toBe('mountain-parasite-24');
+    },
+  );
+
+  it('같은 대상 가이드가 여럿이면 가이드끼리는 점수 순', () => {
+    const r = recommend(real, all, 'story-6-16');
+    expect(r.top!.candidate.score).toBeGreaterThanOrEqual(r.alternatives[0]!.candidate.score);
+  });
+
+  it('융재금구에서 가이드와 같은 4인 조합이면 guideId와 가이드 명륜·계약이 붙는다', () => {
+    const tulu = guide('mountain-parasite-tulu');
+    for (const stageId of ['dzone-w1-g1', 'dzone-w3-g5']) {
+      const r = recommend(real, all, stageId);
+      expect(r.top!.guideId, stageId).toBe('mountain-parasite-tulu');
+      for (const m of tulu.deck.members) {
+        expect(memberWheels(r.top, m.awakenerId)).toEqual(m.wheelIds);
+        const got = r.top!.candidate.members.find((x) => x.awakenerId === m.awakenerId)!;
+        expect(got.covenantSetId).toBe(m.covenantSetId);
+      }
+      expect(r.top!.candidate.confidence).not.toBe('실험');
+    }
+  });
+
+  it('dzone-w3-g5: 「24」 조합도 가이드 링크가 붙는다', () => {
+    const r = recommend(real, all, 'dzone-w3-g5');
+    const key = comboKey(guide('mountain-parasite-24').deck.members.map((m) => m.awakenerId));
+    const hit = r.alternatives.find(
+      (x) => comboKey(x.candidate.members.map((m) => m.awakenerId)) === key,
+    );
+    expect(hit?.guideId).toBe('mountain-parasite-24');
+  });
+});

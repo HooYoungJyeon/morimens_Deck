@@ -103,7 +103,9 @@
 
 ## 실행 방법
 
-필요한 것: Node.js 22 LTS(`.nvmrc`), npm.
+필요한 것: Node.js **22.22.2 이상**(`.nvmrc`·`engines.node`, CI도 `.nvmrc` 버전으로 실행), npm.
+
+> Node 22.13 등 그보다 낮은 버전에서는 jsdom 31.3이 끌어오는 undici가 로드 단계에서 `TypeError: Cannot read properties of undefined (reading 'bind')`로 죽어 `npm test`·`npm run check`가 실패합니다. `nvm use`로 맞춰 주세요.
 
 ```bash
 git clone https://github.com/HooYoungJyeon/morimens_Deck.git
