@@ -223,7 +223,7 @@
       "cue": "빙식 의도 3번째",
       "action": "「24」 남은 광기 폭발",
       "why": "분리 전 마무리",
-      "avoid": "회복 카드에 산출력 쓰지 않기",
+      "avoid": "회복 카드에 산출력 쓰기",
       "evidence": "theory",
       "sourceIds": ["src-infokr-boss", "src-infokr-skills", "src-own-rule"]
     }

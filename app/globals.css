@@ -209,3 +209,89 @@ button[aria-pressed='true'],
 .pct {
   color: var(--accent);
 }
+
+.mode-switch {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.mode-switch button[aria-selected='true'] {
+  border-color: var(--accent);
+  background: #2a2140;
+  font-weight: 700;
+}
+
+.play-card {
+  min-height: 220px;
+  padding: 16px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  touch-action: pan-y;
+  overflow-wrap: anywhere;
+}
+
+.play-card p {
+  margin: 6px 0;
+}
+
+.play-cue {
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.play-action {
+  font-size: 24px;
+  color: var(--accent);
+  font-weight: 700;
+}
+
+.pager {
+  position: sticky;
+  bottom: 0;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  padding: 8px 0;
+  background: var(--card);
+}
+
+.pager button {
+  min-height: 52px;
+}
+
+button:disabled {
+  opacity: 0.4;
+}
+
+.cheat li {
+  padding: 4px 0;
+  overflow-wrap: anywhere;
+}
+
+main {
+  overflow-wrap: anywhere;
+}
+
+select {
+  max-width: 100%;
+}
+
+label {
+  display: block;
+  max-width: 100%;
+}
+
+.roster-grid,
+.tap-grid,
+.grid {
+  grid-template-columns: repeat(auto-fill, minmax(min(140px, 100%), 1fr));
+}
+
+.grid {
+  grid-template-columns: repeat(auto-fill, minmax(min(240px, 100%), 1fr));
+}
+
+.badge {
+  white-space: normal;
+}

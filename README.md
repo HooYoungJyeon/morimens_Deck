@@ -134,6 +134,7 @@ PR과 `main` 푸시마다 GitHub Actions가 lint·typecheck·format·test·build
 - ✅ 기술 스택 확정 및 스캐폴딩 — Next.js + TypeScript, 기록은 브라우저 로컬 저장, Vercel 배포 ([ADR-001](docs/decisions/ADR-001-stack.md))
 - ✅ 덱 운용 가이드 데이터 모델 확정(이슈 #2) — Zod 스키마, 린트 7종, 「산의 기생충」 × 덱 2개 수직 슬라이스 ([작성법](docs/guide-authoring.md))
 - ✅ 덱 추천 엔진·로스터 입력·손입력 `%` 토대(이슈 #3) — `/plan`, `/roster`, `/live` ([ADR-003](docs/decisions/ADR-003-engine.md)). 인게임 공유 코드 붙여넣기는 보류
+- ✅ 턴 카드 화면(M5) — 치트시트(복사)·한 장씩(이전/다음·스와이프·방향키), 글자 예산 검사(3초 120자·치트시트 250자)
 - ⬜ 실시간 손입력 `%` 어드바이저
 
 진행 상황은 [Issues](../../issues)에서 관리합니다.
