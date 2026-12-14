@@ -121,7 +121,8 @@ npm run dev        # http://localhost:3000
 | `npm run lint` | ESLint |
 | `npm run typecheck` | 라우트 타입 생성 후 `tsc --noEmit` (strict) |
 | `npm run format` / `format:check` | Prettier 적용 / 검사 |
-| `npm run snapshot -- <Info.kr 체크아웃>` | Info.kr 공개 데이터에서 카탈로그·카드·융재금구 집계 스냅샷을 다시 만듦 |
+| `npm run snapshot -- <Info.kr 체크아웃>` | Info.kr 공개 데이터에서 카탈로그·카드·융재금구 집계 스냅샷을 다시 만들고, 이어서 통용 조합 Top 15(`data/compositions/top.json`)도 다시 만듦 |
+| `npm run compositions` | 지금 집계 스냅샷에서 `data/compositions/top.json`만 다시 만듦 |
 | `npm run validate:guides` | `data/`의 카탈로그·보스·덱 가이드를 스키마 + 참조 + 문구 린트 7종으로 검사 |
 | `npm test` | Vitest (`.gitignore`가 게임 아트·개인 기록을 실제로 막는지도 검사) |
 | `npm run check` | lint + typecheck + format:check + test 한 번에 |
@@ -138,7 +139,9 @@ PR과 `main` 푸시마다 GitHub Actions가 lint·typecheck·format·test·build
 - ✅ 덱 추천 엔진·로스터 입력·손입력 `%` 토대(이슈 #3) — `/plan`, `/roster`, `/live` ([ADR-003](docs/decisions/ADR-003-engine.md)). 인게임 공유 코드 붙여넣기는 보류
 - ✅ 턴 카드 화면(M5) — 치트시트(복사)·한 장씩(이전/다음·스와이프·방향키), 글자 예산 검사(3초 120자·치트시트 250자)
 - ✅ 집계 스냅샷 자동 갱신(M6) — 매주 Info.kr 공개 데이터로 스냅샷을 다시 만들고 검증 통과 시 PR 생성, `/plan`에 집계 기간·건수 표시 ([ADR-004](docs/decisions/ADR-004-snapshot-refresh.md))
-- ⬜ 실시간 손입력 `%` 어드바이저
+- ✅ 융재금구 통계 첫 화면·파티 조합(P2, 이슈 #14) — `/` 캐릭터 사용률·클리어 조합 점유율 2단 통계, `/compositions` 빈 슬롯 4개 즉시 매칭, `/compositions/[id]` 편성 슬롯·운영법, 좌측 사이드바 셸 ([ADR-005](docs/decisions/ADR-005-compositions.md))
+- ⬜ 각성체별 Best 세팅(P1) · 조합별 운영법 카드(P3)
+- ⏸ 실시간 손입력 `%` 어드바이저 (`/live`는 부가 탭으로 유지)
 
 진행 상황은 [Issues](../../issues)에서 관리합니다.
 

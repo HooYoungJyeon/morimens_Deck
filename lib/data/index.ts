@@ -8,6 +8,7 @@ import covenantsJson from '@/data/catalog/covenants.json';
 import stagesJson from '@/data/catalog/stages.json';
 import wheelsJson from '@/data/catalog/wheels.json';
 import aggregateJson from '@/data/aggregates/dzone-current.json';
+import compositionsJson from '@/data/compositions/top.json';
 import parasiteJson from '@/data/monsters/mountain-parasite.json';
 import guide24 from '@/data/guides/mountain-parasite-24.json';
 import guideTulu from '@/data/guides/mountain-parasite-tulu.json';
@@ -15,6 +16,7 @@ import {
   AggregateSnapshotSchema,
   AwakenerSchema,
   CardSchema,
+  CompositionFileSchema,
   CovenantSetSchema,
   DeckGuideSchema,
   MonsterFileSchema,
@@ -24,6 +26,7 @@ import {
   type AggregateSnapshot,
   type Awakener,
   type Card,
+  type CompositionFile,
   type CovenantSet,
   type DeckGuide,
   type MonsterPattern,
@@ -70,4 +73,12 @@ export function gameData(): GameData {
     aggregate: AggregateSnapshotSchema.parse(aggregateJson),
   };
   return cached;
+}
+
+let cachedTop: CompositionFile | undefined;
+
+/** 융재금구 통용 조합 Top 15 (scripts/build-compositions.ts가 생성) */
+export function topCompositions(): CompositionFile {
+  cachedTop ??= CompositionFileSchema.parse(compositionsJson);
+  return cachedTop;
 }

@@ -1,0 +1,2718 @@
+{
+  "$meta": {
+    "source": "Morimens.Info.kr data/ (https://github.com/Morimenz-kr/Morimens.Info.kr, commit dd6a15a)",
+    "license": "CC BY-NC-SA 4.0",
+    "retrievedAt": "2026-12-13",
+    "transformNote": "버킷(구역×급)별 상위 100개 4인 조합을 정규화해 합산하고 점유율을 버킷 평균으로 계산(변경됨). 상위 100위 밖 조합은 원본에 없다. 클리어 기록이며 실패는 없다."
+  },
+  "window": {
+    "season": 75,
+    "since": "2026-12-07",
+    "until": "2026-12-13",
+    "clears": 68762,
+    "buckets": 35
+  },
+  "coveragePct": 59.1,
+  "items": [
+    {
+      "id": "miryam-murphy-fauxborn-tulu-tulu-godking",
+      "rank": 1,
+      "key": "Murphy_Fauxborn|miryam|tulu|tulu_godking",
+      "members": ["Murphy_Fauxborn", "miryam", "tulu", "tulu_godking"],
+      "clears": 9575,
+      "sharePct": 17.2,
+      "bucketsCovered": 35,
+      "bucketTotal": 35,
+      "buckets": [
+        {
+          "wave": 1,
+          "grade": "1",
+          "clears": 178,
+          "bucketClears": 4228
+        },
+        {
+          "wave": 1,
+          "grade": "2",
+          "clears": 204,
+          "bucketClears": 3405
+        },
+        {
+          "wave": 1,
+          "grade": "3",
+          "clears": 509,
+          "bucketClears": 4481
+        },
+        {
+          "wave": 1,
+          "grade": "4",
+          "clears": 288,
+          "bucketClears": 2420
+        },
+        {
+          "wave": 1,
+          "grade": "5",
+          "clears": 136,
+          "bucketClears": 1649
+        },
+        {
+          "wave": 1,
+          "grade": "6",
+          "clears": 72,
+          "bucketClears": 625
+        },
+        {
+          "wave": 1,
+          "grade": "7",
+          "clears": 37,
+          "bucketClears": 457
+        },
+        {
+          "wave": 2,
+          "grade": "1",
+          "clears": 49,
+          "bucketClears": 2358
+        },
+        {
+          "wave": 2,
+          "grade": "2",
+          "clears": 71,
+          "bucketClears": 2575
+        },
+        {
+          "wave": 2,
+          "grade": "3",
+          "clears": 163,
+          "bucketClears": 3343
+        },
+        {
+          "wave": 2,
+          "grade": "4",
+          "clears": 150,
+          "bucketClears": 2102
+        },
+        {
+          "wave": 2,
+          "grade": "5",
+          "clears": 57,
+          "bucketClears": 1394
+        },
+        {
+          "wave": 2,
+          "grade": "6",
+          "clears": 34,
+          "bucketClears": 352
+        },
+        {
+          "wave": 2,
+          "grade": "7",
+          "clears": 22,
+          "bucketClears": 319
+        },
+        {
+          "wave": 3,
+          "grade": "1",
+          "clears": 97,
+          "bucketClears": 2382
+        },
+        {
+          "wave": 3,
+          "grade": "2",
+          "clears": 111,
+          "bucketClears": 2174
+        },
+        {
+          "wave": 3,
+          "grade": "3",
+          "clears": 407,
+          "bucketClears": 3477
+        },
+        {
+          "wave": 3,
+          "grade": "4",
+          "clears": 611,
+          "bucketClears": 2983
+        },
+        {
+          "wave": 3,
+          "grade": "5",
+          "clears": 706,
+          "bucketClears": 2479
+        },
+        {
+          "wave": 3,
+          "grade": "6",
+          "clears": 222,
+          "bucketClears": 726
+        },
+        {
+          "wave": 3,
+          "grade": "7",
+          "clears": 64,
+          "bucketClears": 1081
+        },
+        {
+          "wave": 4,
+          "grade": "1",
+          "clears": 84,
+          "bucketClears": 1983
+        },
+        {
+          "wave": 4,
+          "grade": "2",
+          "clears": 172,
+          "bucketClears": 2449
+        },
+        {
+          "wave": 4,
+          "grade": "3",
+          "clears": 411,
+          "bucketClears": 3475
+        },
+        {
+          "wave": 4,
+          "grade": "4",
+          "clears": 347,
+          "bucketClears": 2108
+        },
+        {
+          "wave": 4,
+          "grade": "5",
+          "clears": 311,
+          "bucketClears": 1477
+        },
+        {
+          "wave": 4,
+          "grade": "6",
+          "clears": 165,
+          "bucketClears": 527
+        },
+        {
+          "wave": 4,
+          "grade": "7",
+          "clears": 57,
+          "bucketClears": 423
+        },
+        {
+          "wave": 5,
+          "grade": "1",
+          "clears": 236,
+          "bucketClears": 1630
+        },
+        {
+          "wave": 5,
+          "grade": "2",
+          "clears": 332,
+          "bucketClears": 2049
+        },
+        {
+          "wave": 5,
+          "grade": "3",
+          "clears": 1059,
+          "bucketClears": 3538
+        },
+        {
+          "wave": 5,
+          "grade": "4",
+          "clears": 865,
+          "bucketClears": 2001
+        },
+        {
+          "wave": 5,
+          "grade": "5",
+          "clears": 920,
+          "bucketClears": 1415
+        },
+        {
+          "wave": 5,
+          "grade": "6",
+          "clears": 291,
+          "bucketClears": 385
+        },
+        {
+          "wave": 5,
+          "grade": "7",
+          "clears": 137,
+          "bucketClears": 292
+        }
+      ],
+      "planLine": "촉수를 쌓아 광기 폭발로 잔재째 깎는다",
+      "guideId": "mountain-parasite-tulu"
+    },
+    {
+      "id": "24-nautila-ogier-tawil",
+      "rank": 2,
+      "key": "24|nautila|ogier|tawil",
+      "members": ["24", "nautila", "ogier", "tawil"],
+      "clears": 1164,
+      "sharePct": 3.03,
+      "bucketsCovered": 33,
+      "bucketTotal": 35,
+      "buckets": [
+        {
+          "wave": 1,
+          "grade": "1",
+          "clears": 17,
+          "bucketClears": 4228
+        },
+        {
+          "wave": 1,
+          "grade": "2",
+          "clears": 15,
+          "bucketClears": 3405
+        },
+        {
+          "wave": 1,
+          "grade": "3",
+          "clears": 13,
+          "bucketClears": 4481
+        },
+        {
+          "wave": 1,
+          "grade": "4",
+          "clears": 10,
+          "bucketClears": 2420
+        },
+        {
+          "wave": 1,
+          "grade": "5",
+          "clears": 5,
+          "bucketClears": 1649
+        },
+        {
+          "wave": 2,
+          "grade": "1",
+          "clears": 10,
+          "bucketClears": 2358
+        },
+        {
+          "wave": 2,
+          "grade": "2",
+          "clears": 12,
+          "bucketClears": 2575
+        },
+        {
+          "wave": 2,
+          "grade": "3",
+          "clears": 20,
+          "bucketClears": 3343
+        },
+        {
+          "wave": 2,
+          "grade": "4",
+          "clears": 15,
+          "bucketClears": 2102
+        },
+        {
+          "wave": 2,
+          "grade": "5",
+          "clears": 7,
+          "bucketClears": 1394
+        },
+        {
+          "wave": 2,
+          "grade": "6",
+          "clears": 3,
+          "bucketClears": 352
+        },
+        {
+          "wave": 2,
+          "grade": "7",
+          "clears": 1,
+          "bucketClears": 319
+        },
+        {
+          "wave": 3,
+          "grade": "1",
+          "clears": 21,
+          "bucketClears": 2382
+        },
+        {
+          "wave": 3,
+          "grade": "2",
+          "clears": 24,
+          "bucketClears": 2174
+        },
+        {
+          "wave": 3,
+          "grade": "3",
+          "clears": 65,
+          "bucketClears": 3477
+        },
+        {
+          "wave": 3,
+          "grade": "4",
+          "clears": 64,
+          "bucketClears": 2983
+        },
+        {
+          "wave": 3,
+          "grade": "5",
+          "clears": 85,
+          "bucketClears": 2479
+        },
+        {
+          "wave": 3,
+          "grade": "6",
+          "clears": 31,
+          "bucketClears": 726
+        },
+        {
+          "wave": 3,
+          "grade": "7",
+          "clears": 25,
+          "bucketClears": 1081
+        },
+        {
+          "wave": 4,
+          "grade": "1",
+          "clears": 14,
+          "bucketClears": 1983
+        },
+        {
+          "wave": 4,
+          "grade": "2",
+          "clears": 17,
+          "bucketClears": 2449
+        },
+        {
+          "wave": 4,
+          "grade": "3",
+          "clears": 60,
+          "bucketClears": 3475
+        },
+        {
+          "wave": 4,
+          "grade": "4",
+          "clears": 115,
+          "bucketClears": 2108
+        },
+        {
+          "wave": 4,
+          "grade": "5",
+          "clears": 191,
+          "bucketClears": 1477
+        },
+        {
+          "wave": 4,
+          "grade": "6",
+          "clears": 105,
+          "bucketClears": 527
+        },
+        {
+          "wave": 4,
+          "grade": "7",
+          "clears": 149,
+          "bucketClears": 423
+        },
+        {
+          "wave": 5,
+          "grade": "1",
+          "clears": 5,
+          "bucketClears": 1630
+        },
+        {
+          "wave": 5,
+          "grade": "2",
+          "clears": 11,
+          "bucketClears": 2049
+        },
+        {
+          "wave": 5,
+          "grade": "3",
+          "clears": 16,
+          "bucketClears": 3538
+        },
+        {
+          "wave": 5,
+          "grade": "4",
+          "clears": 10,
+          "bucketClears": 2001
+        },
+        {
+          "wave": 5,
+          "grade": "5",
+          "clears": 13,
+          "bucketClears": 1415
+        },
+        {
+          "wave": 5,
+          "grade": "6",
+          "clears": 2,
+          "bucketClears": 385
+        },
+        {
+          "wave": 5,
+          "grade": "7",
+          "clears": 13,
+          "bucketClears": 292
+        }
+      ],
+      "planLine": "노틸라가 버티는 동안 취약을 걸고 「24」로 끝낸다",
+      "guideId": "mountain-parasite-24"
+    },
+    {
+      "id": "murphy-salvador-saya-vortice",
+      "rank": 3,
+      "key": "murphy|salvador|saya|vortice",
+      "members": ["murphy", "salvador", "saya", "vortice"],
+      "clears": 1131,
+      "sharePct": 2.42,
+      "bucketsCovered": 34,
+      "bucketTotal": 35,
+      "buckets": [
+        {
+          "wave": 1,
+          "grade": "1",
+          "clears": 12,
+          "bucketClears": 4228
+        },
+        {
+          "wave": 1,
+          "grade": "2",
+          "clears": 4,
+          "bucketClears": 3405
+        },
+        {
+          "wave": 1,
+          "grade": "3",
+          "clears": 21,
+          "bucketClears": 4481
+        },
+        {
+          "wave": 1,
+          "grade": "4",
+          "clears": 28,
+          "bucketClears": 2420
+        },
+        {
+          "wave": 1,
+          "grade": "5",
+          "clears": 55,
+          "bucketClears": 1649
+        },
+        {
+          "wave": 1,
+          "grade": "6",
+          "clears": 15,
+          "bucketClears": 625
+        },
+        {
+          "wave": 1,
+          "grade": "7",
+          "clears": 11,
+          "bucketClears": 457
+        },
+        {
+          "wave": 2,
+          "grade": "1",
+          "clears": 16,
+          "bucketClears": 2358
+        },
+        {
+          "wave": 2,
+          "grade": "2",
+          "clears": 13,
+          "bucketClears": 2575
+        },
+        {
+          "wave": 2,
+          "grade": "3",
+          "clears": 60,
+          "bucketClears": 3343
+        },
+        {
+          "wave": 2,
+          "grade": "4",
+          "clears": 86,
+          "bucketClears": 2102
+        },
+        {
+          "wave": 2,
+          "grade": "5",
+          "clears": 122,
+          "bucketClears": 1394
+        },
+        {
+          "wave": 2,
+          "grade": "6",
+          "clears": 35,
+          "bucketClears": 352
+        },
+        {
+          "wave": 2,
+          "grade": "7",
+          "clears": 31,
+          "bucketClears": 319
+        },
+        {
+          "wave": 3,
+          "grade": "1",
+          "clears": 12,
+          "bucketClears": 2382
+        },
+        {
+          "wave": 3,
+          "grade": "2",
+          "clears": 15,
+          "bucketClears": 2174
+        },
+        {
+          "wave": 3,
+          "grade": "3",
+          "clears": 33,
+          "bucketClears": 3477
+        },
+        {
+          "wave": 3,
+          "grade": "4",
+          "clears": 48,
+          "bucketClears": 2983
+        },
+        {
+          "wave": 3,
+          "grade": "5",
+          "clears": 51,
+          "bucketClears": 2479
+        },
+        {
+          "wave": 3,
+          "grade": "6",
+          "clears": 2,
+          "bucketClears": 726
+        },
+        {
+          "wave": 4,
+          "grade": "1",
+          "clears": 12,
+          "bucketClears": 1983
+        },
+        {
+          "wave": 4,
+          "grade": "2",
+          "clears": 15,
+          "bucketClears": 2449
+        },
+        {
+          "wave": 4,
+          "grade": "3",
+          "clears": 57,
+          "bucketClears": 3475
+        },
+        {
+          "wave": 4,
+          "grade": "4",
+          "clears": 65,
+          "bucketClears": 2108
+        },
+        {
+          "wave": 4,
+          "grade": "5",
+          "clears": 84,
+          "bucketClears": 1477
+        },
+        {
+          "wave": 4,
+          "grade": "6",
+          "clears": 9,
+          "bucketClears": 527
+        },
+        {
+          "wave": 4,
+          "grade": "7",
+          "clears": 12,
+          "bucketClears": 423
+        },
+        {
+          "wave": 5,
+          "grade": "1",
+          "clears": 9,
+          "bucketClears": 1630
+        },
+        {
+          "wave": 5,
+          "grade": "2",
+          "clears": 16,
+          "bucketClears": 2049
+        },
+        {
+          "wave": 5,
+          "grade": "3",
+          "clears": 48,
+          "bucketClears": 3538
+        },
+        {
+          "wave": 5,
+          "grade": "4",
+          "clears": 61,
+          "bucketClears": 2001
+        },
+        {
+          "wave": 5,
+          "grade": "5",
+          "clears": 49,
+          "bucketClears": 1415
+        },
+        {
+          "wave": 5,
+          "grade": "6",
+          "clears": 9,
+          "bucketClears": 385
+        },
+        {
+          "wave": 5,
+          "grade": "7",
+          "clears": 15,
+          "bucketClears": 292
+        }
+      ],
+      "planLine": "희생을 쌓아 한 번에 터뜨린다",
+      "guideId": null
+    },
+    {
+      "id": "caraboo-doll-inferno-lily-xu",
+      "rank": 4,
+      "key": "caraboo|doll_inferno|lily|xu",
+      "members": ["caraboo", "doll_inferno", "lily", "xu"],
+      "clears": 449,
+      "sharePct": 1.68,
+      "bucketsCovered": 29,
+      "bucketTotal": 35,
+      "buckets": [
+        {
+          "wave": 1,
+          "grade": "3",
+          "clears": 9,
+          "bucketClears": 4481
+        },
+        {
+          "wave": 1,
+          "grade": "4",
+          "clears": 18,
+          "bucketClears": 2420
+        },
+        {
+          "wave": 1,
+          "grade": "5",
+          "clears": 17,
+          "bucketClears": 1649
+        },
+        {
+          "wave": 1,
+          "grade": "6",
+          "clears": 5,
+          "bucketClears": 625
+        },
+        {
+          "wave": 1,
+          "grade": "7",
+          "clears": 6,
+          "bucketClears": 457
+        },
+        {
+          "wave": 2,
+          "grade": "2",
+          "clears": 6,
+          "bucketClears": 2575
+        },
+        {
+          "wave": 2,
+          "grade": "3",
+          "clears": 15,
+          "bucketClears": 3343
+        },
+        {
+          "wave": 2,
+          "grade": "4",
+          "clears": 22,
+          "bucketClears": 2102
+        },
+        {
+          "wave": 2,
+          "grade": "5",
+          "clears": 78,
+          "bucketClears": 1394
+        },
+        {
+          "wave": 2,
+          "grade": "6",
+          "clears": 46,
+          "bucketClears": 352
+        },
+        {
+          "wave": 2,
+          "grade": "7",
+          "clears": 65,
+          "bucketClears": 319
+        },
+        {
+          "wave": 3,
+          "grade": "1",
+          "clears": 4,
+          "bucketClears": 2382
+        },
+        {
+          "wave": 3,
+          "grade": "2",
+          "clears": 6,
+          "bucketClears": 2174
+        },
+        {
+          "wave": 3,
+          "grade": "3",
+          "clears": 13,
+          "bucketClears": 3477
+        },
+        {
+          "wave": 3,
+          "grade": "4",
+          "clears": 19,
+          "bucketClears": 2983
+        },
+        {
+          "wave": 3,
+          "grade": "5",
+          "clears": 28,
+          "bucketClears": 2479
+        },
+        {
+          "wave": 3,
+          "grade": "6",
+          "clears": 12,
+          "bucketClears": 726
+        },
+        {
+          "wave": 3,
+          "grade": "7",
+          "clears": 11,
+          "bucketClears": 1081
+        },
+        {
+          "wave": 4,
+          "grade": "1",
+          "clears": 2,
+          "bucketClears": 1983
+        },
+        {
+          "wave": 4,
+          "grade": "2",
+          "clears": 3,
+          "bucketClears": 2449
+        },
+        {
+          "wave": 4,
+          "grade": "3",
+          "clears": 13,
+          "bucketClears": 3475
+        },
+        {
+          "wave": 4,
+          "grade": "4",
+          "clears": 4,
+          "bucketClears": 2108
+        },
+        {
+          "wave": 4,
+          "grade": "5",
+          "clears": 10,
+          "bucketClears": 1477
+        },
+        {
+          "wave": 4,
+          "grade": "6",
+          "clears": 4,
+          "bucketClears": 527
+        },
+        {
+          "wave": 4,
+          "grade": "7",
+          "clears": 1,
+          "bucketClears": 423
+        },
+        {
+          "wave": 5,
+          "grade": "3",
+          "clears": 7,
+          "bucketClears": 3538
+        },
+        {
+          "wave": 5,
+          "grade": "5",
+          "clears": 9,
+          "bucketClears": 1415
+        },
+        {
+          "wave": 5,
+          "grade": "6",
+          "clears": 1,
+          "bucketClears": 385
+        },
+        {
+          "wave": 5,
+          "grade": "7",
+          "clears": 15,
+          "bucketClears": 292
+        }
+      ],
+      "planLine": "중독을 쌓아 지속 피해로 끝낸다",
+      "guideId": null
+    },
+    {
+      "id": "caraboo-doll-inferno-karen-xu",
+      "rank": 5,
+      "key": "caraboo|doll_inferno|karen|xu",
+      "members": ["caraboo", "doll_inferno", "karen", "xu"],
+      "clears": 487,
+      "sharePct": 1.2,
+      "bucketsCovered": 30,
+      "bucketTotal": 35,
+      "buckets": [
+        {
+          "wave": 1,
+          "grade": "1",
+          "clears": 4,
+          "bucketClears": 4228
+        },
+        {
+          "wave": 1,
+          "grade": "2",
+          "clears": 6,
+          "bucketClears": 3405
+        },
+        {
+          "wave": 1,
+          "grade": "3",
+          "clears": 29,
+          "bucketClears": 4481
+        },
+        {
+          "wave": 1,
+          "grade": "4",
+          "clears": 23,
+          "bucketClears": 2420
+        },
+        {
+          "wave": 1,
+          "grade": "5",
+          "clears": 30,
+          "bucketClears": 1649
+        },
+        {
+          "wave": 1,
+          "grade": "6",
+          "clears": 4,
+          "bucketClears": 625
+        },
+        {
+          "wave": 1,
+          "grade": "7",
+          "clears": 3,
+          "bucketClears": 457
+        },
+        {
+          "wave": 2,
+          "grade": "1",
+          "clears": 8,
+          "bucketClears": 2358
+        },
+        {
+          "wave": 2,
+          "grade": "2",
+          "clears": 10,
+          "bucketClears": 2575
+        },
+        {
+          "wave": 2,
+          "grade": "3",
+          "clears": 35,
+          "bucketClears": 3343
+        },
+        {
+          "wave": 2,
+          "grade": "4",
+          "clears": 55,
+          "bucketClears": 2102
+        },
+        {
+          "wave": 2,
+          "grade": "5",
+          "clears": 96,
+          "bucketClears": 1394
+        },
+        {
+          "wave": 2,
+          "grade": "6",
+          "clears": 40,
+          "bucketClears": 352
+        },
+        {
+          "wave": 2,
+          "grade": "7",
+          "clears": 26,
+          "bucketClears": 319
+        },
+        {
+          "wave": 3,
+          "grade": "2",
+          "clears": 3,
+          "bucketClears": 2174
+        },
+        {
+          "wave": 3,
+          "grade": "3",
+          "clears": 12,
+          "bucketClears": 3477
+        },
+        {
+          "wave": 3,
+          "grade": "4",
+          "clears": 22,
+          "bucketClears": 2983
+        },
+        {
+          "wave": 3,
+          "grade": "5",
+          "clears": 10,
+          "bucketClears": 2479
+        },
+        {
+          "wave": 3,
+          "grade": "6",
+          "clears": 2,
+          "bucketClears": 726
+        },
+        {
+          "wave": 4,
+          "grade": "1",
+          "clears": 2,
+          "bucketClears": 1983
+        },
+        {
+          "wave": 4,
+          "grade": "2",
+          "clears": 6,
+          "bucketClears": 2449
+        },
+        {
+          "wave": 4,
+          "grade": "3",
+          "clears": 12,
+          "bucketClears": 3475
+        },
+        {
+          "wave": 4,
+          "grade": "4",
+          "clears": 6,
+          "bucketClears": 2108
+        },
+        {
+          "wave": 4,
+          "grade": "5",
+          "clears": 7,
+          "bucketClears": 1477
+        },
+        {
+          "wave": 4,
+          "grade": "6",
+          "clears": 1,
+          "bucketClears": 527
+        },
+        {
+          "wave": 5,
+          "grade": "2",
+          "clears": 3,
+          "bucketClears": 2049
+        },
+        {
+          "wave": 5,
+          "grade": "3",
+          "clears": 8,
+          "bucketClears": 3538
+        },
+        {
+          "wave": 5,
+          "grade": "4",
+          "clears": 11,
+          "bucketClears": 2001
+        },
+        {
+          "wave": 5,
+          "grade": "5",
+          "clears": 9,
+          "bucketClears": 1415
+        },
+        {
+          "wave": 5,
+          "grade": "6",
+          "clears": 4,
+          "bucketClears": 385
+        }
+      ],
+      "planLine": "중독을 쌓아 지속 피해로 끝낸다",
+      "guideId": null
+    },
+    {
+      "id": "clementine-horla-kathigu-ra-vivian",
+      "rank": 6,
+      "key": "clementine|horla|kathigu-ra|vivian",
+      "members": ["clementine", "horla", "kathigu-ra", "vivian"],
+      "clears": 548,
+      "sharePct": 1.19,
+      "bucketsCovered": 33,
+      "bucketTotal": 35,
+      "buckets": [
+        {
+          "wave": 1,
+          "grade": "1",
+          "clears": 5,
+          "bucketClears": 4228
+        },
+        {
+          "wave": 1,
+          "grade": "2",
+          "clears": 10,
+          "bucketClears": 3405
+        },
+        {
+          "wave": 1,
+          "grade": "3",
+          "clears": 16,
+          "bucketClears": 4481
+        },
+        {
+          "wave": 1,
+          "grade": "4",
+          "clears": 23,
+          "bucketClears": 2420
+        },
+        {
+          "wave": 1,
+          "grade": "5",
+          "clears": 48,
+          "bucketClears": 1649
+        },
+        {
+          "wave": 1,
+          "grade": "6",
+          "clears": 27,
+          "bucketClears": 625
+        },
+        {
+          "wave": 1,
+          "grade": "7",
+          "clears": 27,
+          "bucketClears": 457
+        },
+        {
+          "wave": 2,
+          "grade": "1",
+          "clears": 4,
+          "bucketClears": 2358
+        },
+        {
+          "wave": 2,
+          "grade": "3",
+          "clears": 19,
+          "bucketClears": 3343
+        },
+        {
+          "wave": 2,
+          "grade": "4",
+          "clears": 17,
+          "bucketClears": 2102
+        },
+        {
+          "wave": 2,
+          "grade": "5",
+          "clears": 40,
+          "bucketClears": 1394
+        },
+        {
+          "wave": 2,
+          "grade": "6",
+          "clears": 9,
+          "bucketClears": 352
+        },
+        {
+          "wave": 2,
+          "grade": "7",
+          "clears": 6,
+          "bucketClears": 319
+        },
+        {
+          "wave": 3,
+          "grade": "1",
+          "clears": 5,
+          "bucketClears": 2382
+        },
+        {
+          "wave": 3,
+          "grade": "2",
+          "clears": 3,
+          "bucketClears": 2174
+        },
+        {
+          "wave": 3,
+          "grade": "3",
+          "clears": 21,
+          "bucketClears": 3477
+        },
+        {
+          "wave": 3,
+          "grade": "4",
+          "clears": 30,
+          "bucketClears": 2983
+        },
+        {
+          "wave": 3,
+          "grade": "5",
+          "clears": 71,
+          "bucketClears": 2479
+        },
+        {
+          "wave": 3,
+          "grade": "6",
+          "clears": 22,
+          "bucketClears": 726
+        },
+        {
+          "wave": 3,
+          "grade": "7",
+          "clears": 14,
+          "bucketClears": 1081
+        },
+        {
+          "wave": 4,
+          "grade": "1",
+          "clears": 2,
+          "bucketClears": 1983
+        },
+        {
+          "wave": 4,
+          "grade": "2",
+          "clears": 7,
+          "bucketClears": 2449
+        },
+        {
+          "wave": 4,
+          "grade": "3",
+          "clears": 24,
+          "bucketClears": 3475
+        },
+        {
+          "wave": 4,
+          "grade": "4",
+          "clears": 25,
+          "bucketClears": 2108
+        },
+        {
+          "wave": 4,
+          "grade": "5",
+          "clears": 30,
+          "bucketClears": 1477
+        },
+        {
+          "wave": 4,
+          "grade": "6",
+          "clears": 7,
+          "bucketClears": 527
+        },
+        {
+          "wave": 4,
+          "grade": "7",
+          "clears": 5,
+          "bucketClears": 423
+        },
+        {
+          "wave": 5,
+          "grade": "1",
+          "clears": 2,
+          "bucketClears": 1630
+        },
+        {
+          "wave": 5,
+          "grade": "2",
+          "clears": 4,
+          "bucketClears": 2049
+        },
+        {
+          "wave": 5,
+          "grade": "3",
+          "clears": 9,
+          "bucketClears": 3538
+        },
+        {
+          "wave": 5,
+          "grade": "4",
+          "clears": 13,
+          "bucketClears": 2001
+        },
+        {
+          "wave": 5,
+          "grade": "6",
+          "clears": 2,
+          "bucketClears": 385
+        },
+        {
+          "wave": 5,
+          "grade": "7",
+          "clears": 1,
+          "bucketClears": 292
+        }
+      ],
+      "planLine": "힘을 쌓아 주딜러 폭발로 끝낸다",
+      "guideId": null
+    },
+    {
+      "id": "24-doll-ogier-tawil",
+      "rank": 7,
+      "key": "24|doll|ogier|tawil",
+      "members": ["24", "doll", "ogier", "tawil"],
+      "clears": 435,
+      "sharePct": 0.9,
+      "bucketsCovered": 20,
+      "bucketTotal": 35,
+      "buckets": [
+        {
+          "wave": 2,
+          "grade": "2",
+          "clears": 4,
+          "bucketClears": 2575
+        },
+        {
+          "wave": 2,
+          "grade": "3",
+          "clears": 9,
+          "bucketClears": 3343
+        },
+        {
+          "wave": 2,
+          "grade": "5",
+          "clears": 4,
+          "bucketClears": 1394
+        },
+        {
+          "wave": 3,
+          "grade": "1",
+          "clears": 3,
+          "bucketClears": 2382
+        },
+        {
+          "wave": 3,
+          "grade": "2",
+          "clears": 3,
+          "bucketClears": 2174
+        },
+        {
+          "wave": 3,
+          "grade": "3",
+          "clears": 18,
+          "bucketClears": 3477
+        },
+        {
+          "wave": 3,
+          "grade": "4",
+          "clears": 24,
+          "bucketClears": 2983
+        },
+        {
+          "wave": 3,
+          "grade": "5",
+          "clears": 37,
+          "bucketClears": 2479
+        },
+        {
+          "wave": 3,
+          "grade": "6",
+          "clears": 4,
+          "bucketClears": 726
+        },
+        {
+          "wave": 3,
+          "grade": "7",
+          "clears": 2,
+          "bucketClears": 1081
+        },
+        {
+          "wave": 4,
+          "grade": "2",
+          "clears": 6,
+          "bucketClears": 2449
+        },
+        {
+          "wave": 4,
+          "grade": "3",
+          "clears": 31,
+          "bucketClears": 3475
+        },
+        {
+          "wave": 4,
+          "grade": "4",
+          "clears": 73,
+          "bucketClears": 2108
+        },
+        {
+          "wave": 4,
+          "grade": "5",
+          "clears": 146,
+          "bucketClears": 1477
+        },
+        {
+          "wave": 4,
+          "grade": "6",
+          "clears": 42,
+          "bucketClears": 527
+        },
+        {
+          "wave": 4,
+          "grade": "7",
+          "clears": 15,
+          "bucketClears": 423
+        },
+        {
+          "wave": 5,
+          "grade": "3",
+          "clears": 4,
+          "bucketClears": 3538
+        },
+        {
+          "wave": 5,
+          "grade": "4",
+          "clears": 5,
+          "bucketClears": 2001
+        },
+        {
+          "wave": 5,
+          "grade": "5",
+          "clears": 3,
+          "bucketClears": 1415
+        },
+        {
+          "wave": 5,
+          "grade": "6",
+          "clears": 2,
+          "bucketClears": 385
+        }
+      ],
+      "planLine": "방어막·반격으로 버티며 깎는다",
+      "guideId": null
+    },
+    {
+      "id": "arachne-horla-lotan-cetarchon-mouchette",
+      "rank": 8,
+      "key": "arachne|horla|lotan_cetarchon|mouchette",
+      "members": ["arachne", "horla", "lotan_cetarchon", "mouchette"],
+      "clears": 280,
+      "sharePct": 0.79,
+      "bucketsCovered": 24,
+      "bucketTotal": 35,
+      "buckets": [
+        {
+          "wave": 1,
+          "grade": "1",
+          "clears": 4,
+          "bucketClears": 4228
+        },
+        {
+          "wave": 1,
+          "grade": "2",
+          "clears": 3,
+          "bucketClears": 3405
+        },
+        {
+          "wave": 1,
+          "grade": "3",
+          "clears": 12,
+          "bucketClears": 4481
+        },
+        {
+          "wave": 1,
+          "grade": "4",
+          "clears": 24,
+          "bucketClears": 2420
+        },
+        {
+          "wave": 1,
+          "grade": "5",
+          "clears": 57,
+          "bucketClears": 1649
+        },
+        {
+          "wave": 1,
+          "grade": "6",
+          "clears": 51,
+          "bucketClears": 625
+        },
+        {
+          "wave": 1,
+          "grade": "7",
+          "clears": 43,
+          "bucketClears": 457
+        },
+        {
+          "wave": 2,
+          "grade": "3",
+          "clears": 5,
+          "bucketClears": 3343
+        },
+        {
+          "wave": 2,
+          "grade": "4",
+          "clears": 5,
+          "bucketClears": 2102
+        },
+        {
+          "wave": 2,
+          "grade": "5",
+          "clears": 5,
+          "bucketClears": 1394
+        },
+        {
+          "wave": 2,
+          "grade": "6",
+          "clears": 2,
+          "bucketClears": 352
+        },
+        {
+          "wave": 2,
+          "grade": "7",
+          "clears": 2,
+          "bucketClears": 319
+        },
+        {
+          "wave": 3,
+          "grade": "1",
+          "clears": 5,
+          "bucketClears": 2382
+        },
+        {
+          "wave": 3,
+          "grade": "2",
+          "clears": 3,
+          "bucketClears": 2174
+        },
+        {
+          "wave": 3,
+          "grade": "3",
+          "clears": 6,
+          "bucketClears": 3477
+        },
+        {
+          "wave": 3,
+          "grade": "4",
+          "clears": 8,
+          "bucketClears": 2983
+        },
+        {
+          "wave": 3,
+          "grade": "5",
+          "clears": 6,
+          "bucketClears": 2479
+        },
+        {
+          "wave": 4,
+          "grade": "3",
+          "clears": 4,
+          "bucketClears": 3475
+        },
+        {
+          "wave": 4,
+          "grade": "4",
+          "clears": 8,
+          "bucketClears": 2108
+        },
+        {
+          "wave": 4,
+          "grade": "5",
+          "clears": 7,
+          "bucketClears": 1477
+        },
+        {
+          "wave": 4,
+          "grade": "6",
+          "clears": 2,
+          "bucketClears": 527
+        },
+        {
+          "wave": 5,
+          "grade": "3",
+          "clears": 8,
+          "bucketClears": 3538
+        },
+        {
+          "wave": 5,
+          "grade": "4",
+          "clears": 5,
+          "bucketClears": 2001
+        },
+        {
+          "wave": 5,
+          "grade": "5",
+          "clears": 5,
+          "bucketClears": 1415
+        }
+      ],
+      "planLine": "힘을 쌓아 주딜러 폭발로 끝낸다",
+      "guideId": null
+    },
+    {
+      "id": "doll-inferno-lily-nymphaea-xu",
+      "rank": 9,
+      "key": "doll_inferno|lily|nymphaea|xu",
+      "members": ["doll_inferno", "lily", "nymphaea", "xu"],
+      "clears": 564,
+      "sharePct": 0.75,
+      "bucketsCovered": 31,
+      "bucketTotal": 35,
+      "buckets": [
+        {
+          "wave": 1,
+          "grade": "1",
+          "clears": 15,
+          "bucketClears": 4228
+        },
+        {
+          "wave": 1,
+          "grade": "2",
+          "clears": 29,
+          "bucketClears": 3405
+        },
+        {
+          "wave": 1,
+          "grade": "3",
+          "clears": 58,
+          "bucketClears": 4481
+        },
+        {
+          "wave": 1,
+          "grade": "4",
+          "clears": 55,
+          "bucketClears": 2420
+        },
+        {
+          "wave": 1,
+          "grade": "5",
+          "clears": 31,
+          "bucketClears": 1649
+        },
+        {
+          "wave": 1,
+          "grade": "6",
+          "clears": 9,
+          "bucketClears": 625
+        },
+        {
+          "wave": 2,
+          "grade": "1",
+          "clears": 9,
+          "bucketClears": 2358
+        },
+        {
+          "wave": 2,
+          "grade": "2",
+          "clears": 12,
+          "bucketClears": 2575
+        },
+        {
+          "wave": 2,
+          "grade": "3",
+          "clears": 19,
+          "bucketClears": 3343
+        },
+        {
+          "wave": 2,
+          "grade": "4",
+          "clears": 13,
+          "bucketClears": 2102
+        },
+        {
+          "wave": 2,
+          "grade": "5",
+          "clears": 9,
+          "bucketClears": 1394
+        },
+        {
+          "wave": 2,
+          "grade": "6",
+          "clears": 1,
+          "bucketClears": 352
+        },
+        {
+          "wave": 3,
+          "grade": "1",
+          "clears": 5,
+          "bucketClears": 2382
+        },
+        {
+          "wave": 3,
+          "grade": "2",
+          "clears": 21,
+          "bucketClears": 2174
+        },
+        {
+          "wave": 3,
+          "grade": "3",
+          "clears": 35,
+          "bucketClears": 3477
+        },
+        {
+          "wave": 3,
+          "grade": "4",
+          "clears": 58,
+          "bucketClears": 2983
+        },
+        {
+          "wave": 3,
+          "grade": "5",
+          "clears": 61,
+          "bucketClears": 2479
+        },
+        {
+          "wave": 3,
+          "grade": "6",
+          "clears": 26,
+          "bucketClears": 726
+        },
+        {
+          "wave": 3,
+          "grade": "7",
+          "clears": 8,
+          "bucketClears": 1081
+        },
+        {
+          "wave": 4,
+          "grade": "1",
+          "clears": 3,
+          "bucketClears": 1983
+        },
+        {
+          "wave": 4,
+          "grade": "2",
+          "clears": 15,
+          "bucketClears": 2449
+        },
+        {
+          "wave": 4,
+          "grade": "3",
+          "clears": 19,
+          "bucketClears": 3475
+        },
+        {
+          "wave": 4,
+          "grade": "4",
+          "clears": 9,
+          "bucketClears": 2108
+        },
+        {
+          "wave": 4,
+          "grade": "5",
+          "clears": 5,
+          "bucketClears": 1477
+        },
+        {
+          "wave": 4,
+          "grade": "7",
+          "clears": 1,
+          "bucketClears": 423
+        },
+        {
+          "wave": 5,
+          "grade": "1",
+          "clears": 7,
+          "bucketClears": 1630
+        },
+        {
+          "wave": 5,
+          "grade": "2",
+          "clears": 10,
+          "bucketClears": 2049
+        },
+        {
+          "wave": 5,
+          "grade": "3",
+          "clears": 9,
+          "bucketClears": 3538
+        },
+        {
+          "wave": 5,
+          "grade": "4",
+          "clears": 9,
+          "bucketClears": 2001
+        },
+        {
+          "wave": 5,
+          "grade": "5",
+          "clears": 2,
+          "bucketClears": 1415
+        },
+        {
+          "wave": 5,
+          "grade": "7",
+          "clears": 1,
+          "bucketClears": 292
+        }
+      ],
+      "planLine": "중독을 쌓아 지속 피해로 끝낸다",
+      "guideId": null
+    },
+    {
+      "id": "goliath-murphy-fauxborn-tulu-tulu-godking",
+      "rank": 10,
+      "key": "Murphy_Fauxborn|goliath|tulu|tulu_godking",
+      "members": ["Murphy_Fauxborn", "goliath", "tulu", "tulu_godking"],
+      "clears": 410,
+      "sharePct": 0.75,
+      "bucketsCovered": 32,
+      "bucketTotal": 35,
+      "buckets": [
+        {
+          "wave": 1,
+          "grade": "1",
+          "clears": 10,
+          "bucketClears": 4228
+        },
+        {
+          "wave": 1,
+          "grade": "2",
+          "clears": 10,
+          "bucketClears": 3405
+        },
+        {
+          "wave": 1,
+          "grade": "3",
+          "clears": 17,
+          "bucketClears": 4481
+        },
+        {
+          "wave": 1,
+          "grade": "4",
+          "clears": 9,
+          "bucketClears": 2420
+        },
+        {
+          "wave": 1,
+          "grade": "5",
+          "clears": 6,
+          "bucketClears": 1649
+        },
+        {
+          "wave": 1,
+          "grade": "6",
+          "clears": 5,
+          "bucketClears": 625
+        },
+        {
+          "wave": 2,
+          "grade": "2",
+          "clears": 4,
+          "bucketClears": 2575
+        },
+        {
+          "wave": 2,
+          "grade": "3",
+          "clears": 6,
+          "bucketClears": 3343
+        },
+        {
+          "wave": 2,
+          "grade": "4",
+          "clears": 6,
+          "bucketClears": 2102
+        },
+        {
+          "wave": 2,
+          "grade": "5",
+          "clears": 5,
+          "bucketClears": 1394
+        },
+        {
+          "wave": 2,
+          "grade": "7",
+          "clears": 3,
+          "bucketClears": 319
+        },
+        {
+          "wave": 3,
+          "grade": "1",
+          "clears": 5,
+          "bucketClears": 2382
+        },
+        {
+          "wave": 3,
+          "grade": "2",
+          "clears": 4,
+          "bucketClears": 2174
+        },
+        {
+          "wave": 3,
+          "grade": "3",
+          "clears": 23,
+          "bucketClears": 3477
+        },
+        {
+          "wave": 3,
+          "grade": "4",
+          "clears": 35,
+          "bucketClears": 2983
+        },
+        {
+          "wave": 3,
+          "grade": "5",
+          "clears": 46,
+          "bucketClears": 2479
+        },
+        {
+          "wave": 3,
+          "grade": "6",
+          "clears": 10,
+          "bucketClears": 726
+        },
+        {
+          "wave": 3,
+          "grade": "7",
+          "clears": 12,
+          "bucketClears": 1081
+        },
+        {
+          "wave": 4,
+          "grade": "1",
+          "clears": 7,
+          "bucketClears": 1983
+        },
+        {
+          "wave": 4,
+          "grade": "2",
+          "clears": 6,
+          "bucketClears": 2449
+        },
+        {
+          "wave": 4,
+          "grade": "3",
+          "clears": 18,
+          "bucketClears": 3475
+        },
+        {
+          "wave": 4,
+          "grade": "4",
+          "clears": 16,
+          "bucketClears": 2108
+        },
+        {
+          "wave": 4,
+          "grade": "5",
+          "clears": 7,
+          "bucketClears": 1477
+        },
+        {
+          "wave": 4,
+          "grade": "6",
+          "clears": 11,
+          "bucketClears": 527
+        },
+        {
+          "wave": 4,
+          "grade": "7",
+          "clears": 9,
+          "bucketClears": 423
+        },
+        {
+          "wave": 5,
+          "grade": "1",
+          "clears": 12,
+          "bucketClears": 1630
+        },
+        {
+          "wave": 5,
+          "grade": "2",
+          "clears": 14,
+          "bucketClears": 2049
+        },
+        {
+          "wave": 5,
+          "grade": "3",
+          "clears": 40,
+          "bucketClears": 3538
+        },
+        {
+          "wave": 5,
+          "grade": "4",
+          "clears": 19,
+          "bucketClears": 2001
+        },
+        {
+          "wave": 5,
+          "grade": "5",
+          "clears": 23,
+          "bucketClears": 1415
+        },
+        {
+          "wave": 5,
+          "grade": "6",
+          "clears": 7,
+          "bucketClears": 385
+        },
+        {
+          "wave": 5,
+          "grade": "7",
+          "clears": 5,
+          "bucketClears": 292
+        }
+      ],
+      "planLine": "촉수를 늘려 일제 공격으로 끝낸다",
+      "guideId": null
+    },
+    {
+      "id": "arachne-castor-horla-pollux",
+      "rank": 11,
+      "key": "arachne|castor|horla|pollux",
+      "members": ["arachne", "castor", "horla", "pollux"],
+      "clears": 612,
+      "sharePct": 0.63,
+      "bucketsCovered": 22,
+      "bucketTotal": 35,
+      "buckets": [
+        {
+          "wave": 1,
+          "grade": "1",
+          "clears": 15,
+          "bucketClears": 4228
+        },
+        {
+          "wave": 1,
+          "grade": "2",
+          "clears": 18,
+          "bucketClears": 3405
+        },
+        {
+          "wave": 1,
+          "grade": "3",
+          "clears": 48,
+          "bucketClears": 4481
+        },
+        {
+          "wave": 1,
+          "grade": "4",
+          "clears": 28,
+          "bucketClears": 2420
+        },
+        {
+          "wave": 2,
+          "grade": "1",
+          "clears": 10,
+          "bucketClears": 2358
+        },
+        {
+          "wave": 2,
+          "grade": "2",
+          "clears": 32,
+          "bucketClears": 2575
+        },
+        {
+          "wave": 2,
+          "grade": "3",
+          "clears": 65,
+          "bucketClears": 3343
+        },
+        {
+          "wave": 2,
+          "grade": "4",
+          "clears": 26,
+          "bucketClears": 2102
+        },
+        {
+          "wave": 2,
+          "grade": "5",
+          "clears": 7,
+          "bucketClears": 1394
+        },
+        {
+          "wave": 3,
+          "grade": "1",
+          "clears": 15,
+          "bucketClears": 2382
+        },
+        {
+          "wave": 3,
+          "grade": "2",
+          "clears": 26,
+          "bucketClears": 2174
+        },
+        {
+          "wave": 3,
+          "grade": "3",
+          "clears": 50,
+          "bucketClears": 3477
+        },
+        {
+          "wave": 3,
+          "grade": "4",
+          "clears": 10,
+          "bucketClears": 2983
+        },
+        {
+          "wave": 4,
+          "grade": "1",
+          "clears": 19,
+          "bucketClears": 1983
+        },
+        {
+          "wave": 4,
+          "grade": "2",
+          "clears": 42,
+          "bucketClears": 2449
+        },
+        {
+          "wave": 4,
+          "grade": "3",
+          "clears": 70,
+          "bucketClears": 3475
+        },
+        {
+          "wave": 4,
+          "grade": "4",
+          "clears": 9,
+          "bucketClears": 2108
+        },
+        {
+          "wave": 4,
+          "grade": "5",
+          "clears": 3,
+          "bucketClears": 1477
+        },
+        {
+          "wave": 5,
+          "grade": "1",
+          "clears": 11,
+          "bucketClears": 1630
+        },
+        {
+          "wave": 5,
+          "grade": "2",
+          "clears": 46,
+          "bucketClears": 2049
+        },
+        {
+          "wave": 5,
+          "grade": "3",
+          "clears": 56,
+          "bucketClears": 3538
+        },
+        {
+          "wave": 5,
+          "grade": "4",
+          "clears": 6,
+          "bucketClears": 2001
+        }
+      ],
+      "planLine": "출혈을 쌓아 지속 피해로 끝낸다",
+      "guideId": null
+    },
+    {
+      "id": "arachne-castor-clementine-pollux",
+      "rank": 12,
+      "key": "arachne|castor|clementine|pollux",
+      "members": ["arachne", "castor", "clementine", "pollux"],
+      "clears": 517,
+      "sharePct": 0.56,
+      "bucketsCovered": 23,
+      "bucketTotal": 35,
+      "buckets": [
+        {
+          "wave": 1,
+          "grade": "1",
+          "clears": 11,
+          "bucketClears": 4228
+        },
+        {
+          "wave": 1,
+          "grade": "2",
+          "clears": 8,
+          "bucketClears": 3405
+        },
+        {
+          "wave": 1,
+          "grade": "3",
+          "clears": 28,
+          "bucketClears": 4481
+        },
+        {
+          "wave": 1,
+          "grade": "4",
+          "clears": 20,
+          "bucketClears": 2420
+        },
+        {
+          "wave": 1,
+          "grade": "5",
+          "clears": 8,
+          "bucketClears": 1649
+        },
+        {
+          "wave": 2,
+          "grade": "1",
+          "clears": 10,
+          "bucketClears": 2358
+        },
+        {
+          "wave": 2,
+          "grade": "2",
+          "clears": 31,
+          "bucketClears": 2575
+        },
+        {
+          "wave": 2,
+          "grade": "3",
+          "clears": 48,
+          "bucketClears": 3343
+        },
+        {
+          "wave": 2,
+          "grade": "4",
+          "clears": 36,
+          "bucketClears": 2102
+        },
+        {
+          "wave": 2,
+          "grade": "5",
+          "clears": 6,
+          "bucketClears": 1394
+        },
+        {
+          "wave": 2,
+          "grade": "6",
+          "clears": 1,
+          "bucketClears": 352
+        },
+        {
+          "wave": 3,
+          "grade": "1",
+          "clears": 11,
+          "bucketClears": 2382
+        },
+        {
+          "wave": 3,
+          "grade": "2",
+          "clears": 22,
+          "bucketClears": 2174
+        },
+        {
+          "wave": 3,
+          "grade": "3",
+          "clears": 40,
+          "bucketClears": 3477
+        },
+        {
+          "wave": 3,
+          "grade": "4",
+          "clears": 5,
+          "bucketClears": 2983
+        },
+        {
+          "wave": 4,
+          "grade": "1",
+          "clears": 10,
+          "bucketClears": 1983
+        },
+        {
+          "wave": 4,
+          "grade": "2",
+          "clears": 29,
+          "bucketClears": 2449
+        },
+        {
+          "wave": 4,
+          "grade": "3",
+          "clears": 64,
+          "bucketClears": 3475
+        },
+        {
+          "wave": 4,
+          "grade": "4",
+          "clears": 18,
+          "bucketClears": 2108
+        },
+        {
+          "wave": 5,
+          "grade": "1",
+          "clears": 16,
+          "bucketClears": 1630
+        },
+        {
+          "wave": 5,
+          "grade": "2",
+          "clears": 28,
+          "bucketClears": 2049
+        },
+        {
+          "wave": 5,
+          "grade": "3",
+          "clears": 58,
+          "bucketClears": 3538
+        },
+        {
+          "wave": 5,
+          "grade": "4",
+          "clears": 9,
+          "bucketClears": 2001
+        }
+      ],
+      "planLine": "출혈을 쌓아 지속 피해로 끝낸다",
+      "guideId": null
+    },
+    {
+      "id": "arachne-helot-helot-catena-thais",
+      "rank": 13,
+      "key": "arachne|helot|helot_catena|thais",
+      "members": ["arachne", "helot", "helot_catena", "thais"],
+      "clears": 296,
+      "sharePct": 0.56,
+      "bucketsCovered": 23,
+      "bucketTotal": 35,
+      "buckets": [
+        {
+          "wave": 1,
+          "grade": "1",
+          "clears": 7,
+          "bucketClears": 4228
+        },
+        {
+          "wave": 1,
+          "grade": "2",
+          "clears": 9,
+          "bucketClears": 3405
+        },
+        {
+          "wave": 1,
+          "grade": "3",
+          "clears": 11,
+          "bucketClears": 4481
+        },
+        {
+          "wave": 1,
+          "grade": "4",
+          "clears": 6,
+          "bucketClears": 2420
+        },
+        {
+          "wave": 2,
+          "grade": "1",
+          "clears": 5,
+          "bucketClears": 2358
+        },
+        {
+          "wave": 2,
+          "grade": "2",
+          "clears": 3,
+          "bucketClears": 2575
+        },
+        {
+          "wave": 2,
+          "grade": "3",
+          "clears": 17,
+          "bucketClears": 3343
+        },
+        {
+          "wave": 2,
+          "grade": "4",
+          "clears": 4,
+          "bucketClears": 2102
+        },
+        {
+          "wave": 2,
+          "grade": "5",
+          "clears": 5,
+          "bucketClears": 1394
+        },
+        {
+          "wave": 2,
+          "grade": "7",
+          "clears": 1,
+          "bucketClears": 319
+        },
+        {
+          "wave": 3,
+          "grade": "1",
+          "clears": 7,
+          "bucketClears": 2382
+        },
+        {
+          "wave": 3,
+          "grade": "2",
+          "clears": 6,
+          "bucketClears": 2174
+        },
+        {
+          "wave": 3,
+          "grade": "3",
+          "clears": 13,
+          "bucketClears": 3477
+        },
+        {
+          "wave": 3,
+          "grade": "4",
+          "clears": 7,
+          "bucketClears": 2983
+        },
+        {
+          "wave": 3,
+          "grade": "5",
+          "clears": 3,
+          "bucketClears": 2479
+        },
+        {
+          "wave": 4,
+          "grade": "1",
+          "clears": 13,
+          "bucketClears": 1983
+        },
+        {
+          "wave": 4,
+          "grade": "2",
+          "clears": 16,
+          "bucketClears": 2449
+        },
+        {
+          "wave": 4,
+          "grade": "3",
+          "clears": 30,
+          "bucketClears": 3475
+        },
+        {
+          "wave": 4,
+          "grade": "4",
+          "clears": 39,
+          "bucketClears": 2108
+        },
+        {
+          "wave": 4,
+          "grade": "5",
+          "clears": 56,
+          "bucketClears": 1477
+        },
+        {
+          "wave": 4,
+          "grade": "6",
+          "clears": 9,
+          "bucketClears": 527
+        },
+        {
+          "wave": 4,
+          "grade": "7",
+          "clears": 25,
+          "bucketClears": 423
+        },
+        {
+          "wave": 5,
+          "grade": "3",
+          "clears": 4,
+          "bucketClears": 3538
+        }
+      ],
+      "planLine": "방어막·반격으로 버티며 깎는다",
+      "guideId": null
+    },
+    {
+      "id": "caraboo-murphy-saya-vortice",
+      "rank": 14,
+      "key": "caraboo|murphy|saya|vortice",
+      "members": ["caraboo", "murphy", "saya", "vortice"],
+      "clears": 216,
+      "sharePct": 0.52,
+      "bucketsCovered": 19,
+      "bucketTotal": 35,
+      "buckets": [
+        {
+          "wave": 1,
+          "grade": "3",
+          "clears": 5,
+          "bucketClears": 4481
+        },
+        {
+          "wave": 1,
+          "grade": "4",
+          "clears": 4,
+          "bucketClears": 2420
+        },
+        {
+          "wave": 1,
+          "grade": "6",
+          "clears": 2,
+          "bucketClears": 625
+        },
+        {
+          "wave": 2,
+          "grade": "2",
+          "clears": 3,
+          "bucketClears": 2575
+        },
+        {
+          "wave": 2,
+          "grade": "3",
+          "clears": 16,
+          "bucketClears": 3343
+        },
+        {
+          "wave": 2,
+          "grade": "4",
+          "clears": 42,
+          "bucketClears": 2102
+        },
+        {
+          "wave": 2,
+          "grade": "5",
+          "clears": 75,
+          "bucketClears": 1394
+        },
+        {
+          "wave": 2,
+          "grade": "6",
+          "clears": 14,
+          "bucketClears": 352
+        },
+        {
+          "wave": 2,
+          "grade": "7",
+          "clears": 9,
+          "bucketClears": 319
+        },
+        {
+          "wave": 3,
+          "grade": "3",
+          "clears": 16,
+          "bucketClears": 3477
+        },
+        {
+          "wave": 4,
+          "grade": "3",
+          "clears": 5,
+          "bucketClears": 3475
+        },
+        {
+          "wave": 4,
+          "grade": "4",
+          "clears": 5,
+          "bucketClears": 2108
+        },
+        {
+          "wave": 4,
+          "grade": "5",
+          "clears": 3,
+          "bucketClears": 1477
+        },
+        {
+          "wave": 4,
+          "grade": "6",
+          "clears": 1,
+          "bucketClears": 527
+        },
+        {
+          "wave": 5,
+          "grade": "1",
+          "clears": 2,
+          "bucketClears": 1630
+        },
+        {
+          "wave": 5,
+          "grade": "2",
+          "clears": 5,
+          "bucketClears": 2049
+        },
+        {
+          "wave": 5,
+          "grade": "4",
+          "clears": 3,
+          "bucketClears": 2001
+        },
+        {
+          "wave": 5,
+          "grade": "5",
+          "clears": 3,
+          "bucketClears": 1415
+        },
+        {
+          "wave": 5,
+          "grade": "6",
+          "clears": 3,
+          "bucketClears": 385
+        }
+      ],
+      "planLine": "희생을 쌓아 한 번에 터뜨린다",
+      "guideId": null
+    },
+    {
+      "id": "celeste-murphy-saya-vortice",
+      "rank": 15,
+      "key": "celeste|murphy|saya|vortice",
+      "members": ["celeste", "murphy", "saya", "vortice"],
+      "clears": 214,
+      "sharePct": 0.48,
+      "bucketsCovered": 27,
+      "bucketTotal": 35,
+      "buckets": [
+        {
+          "wave": 1,
+          "grade": "3",
+          "clears": 4,
+          "bucketClears": 4481
+        },
+        {
+          "wave": 1,
+          "grade": "4",
+          "clears": 4,
+          "bucketClears": 2420
+        },
+        {
+          "wave": 1,
+          "grade": "5",
+          "clears": 9,
+          "bucketClears": 1649
+        },
+        {
+          "wave": 1,
+          "grade": "6",
+          "clears": 2,
+          "bucketClears": 625
+        },
+        {
+          "wave": 1,
+          "grade": "7",
+          "clears": 3,
+          "bucketClears": 457
+        },
+        {
+          "wave": 2,
+          "grade": "2",
+          "clears": 14,
+          "bucketClears": 2575
+        },
+        {
+          "wave": 2,
+          "grade": "3",
+          "clears": 16,
+          "bucketClears": 3343
+        },
+        {
+          "wave": 2,
+          "grade": "4",
+          "clears": 20,
+          "bucketClears": 2102
+        },
+        {
+          "wave": 2,
+          "grade": "5",
+          "clears": 21,
+          "bucketClears": 1394
+        },
+        {
+          "wave": 2,
+          "grade": "6",
+          "clears": 3,
+          "bucketClears": 352
+        },
+        {
+          "wave": 2,
+          "grade": "7",
+          "clears": 6,
+          "bucketClears": 319
+        },
+        {
+          "wave": 3,
+          "grade": "2",
+          "clears": 3,
+          "bucketClears": 2174
+        },
+        {
+          "wave": 3,
+          "grade": "3",
+          "clears": 9,
+          "bucketClears": 3477
+        },
+        {
+          "wave": 3,
+          "grade": "4",
+          "clears": 8,
+          "bucketClears": 2983
+        },
+        {
+          "wave": 3,
+          "grade": "5",
+          "clears": 8,
+          "bucketClears": 2479
+        },
+        {
+          "wave": 4,
+          "grade": "1",
+          "clears": 2,
+          "bucketClears": 1983
+        },
+        {
+          "wave": 4,
+          "grade": "3",
+          "clears": 16,
+          "bucketClears": 3475
+        },
+        {
+          "wave": 4,
+          "grade": "4",
+          "clears": 9,
+          "bucketClears": 2108
+        },
+        {
+          "wave": 4,
+          "grade": "5",
+          "clears": 9,
+          "bucketClears": 1477
+        },
+        {
+          "wave": 4,
+          "grade": "6",
+          "clears": 3,
+          "bucketClears": 527
+        },
+        {
+          "wave": 4,
+          "grade": "7",
+          "clears": 2,
+          "bucketClears": 423
+        },
+        {
+          "wave": 5,
+          "grade": "1",
+          "clears": 2,
+          "bucketClears": 1630
+        },
+        {
+          "wave": 5,
+          "grade": "3",
+          "clears": 7,
+          "bucketClears": 3538
+        },
+        {
+          "wave": 5,
+          "grade": "4",
+          "clears": 12,
+          "bucketClears": 2001
+        },
+        {
+          "wave": 5,
+          "grade": "5",
+          "clears": 12,
+          "bucketClears": 1415
+        },
+        {
+          "wave": 5,
+          "grade": "6",
+          "clears": 1,
+          "bucketClears": 385
+        },
+        {
+          "wave": 5,
+          "grade": "7",
+          "clears": 9,
+          "bucketClears": 292
+        }
+      ],
+      "planLine": "희생을 쌓아 한 번에 터뜨린다",
+      "guideId": null
+    }
+  ]
+}

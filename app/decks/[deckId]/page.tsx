@@ -33,7 +33,7 @@ export default async function DeckGuidePage({ params }: PageProps<'/decks/[deckI
   return (
     <>
       <p>
-        <Link href="/">← 덱 목록</Link>
+        <Link href="/decks">← 위기 대응 예시</Link>
       </p>
       <p className="muted small">
         {boss?.nameKo} · {guide.stageIds.map((id) => stages.get(id)?.title).join(' / ')}
@@ -41,7 +41,14 @@ export default async function DeckGuidePage({ params }: PageProps<'/decks/[deckI
 
       {/* ① 3초: 덱 1개 + 승리 플랜 + 확신도 */}
       <section className="card answer">
-        <h1>{deck.members.map((m) => name(m.awakenerId)).join(' · ')}</h1>
+        <h1>{guide.name}</h1>
+        <ul className="mini-slots" aria-label="4인 조합">
+          {deck.members.map((m) => (
+            <li key={m.awakenerId}>
+              <span className="mini-slot">{name(m.awakenerId)}</span>
+            </li>
+          ))}
+        </ul>
         <p className="big">{deck.winPlan}</p>
         <p>
           <span className="badge strong">{deck.confidence}</span>{' '}

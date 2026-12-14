@@ -107,7 +107,7 @@ export function comboKey(members: string[]): string {
 }
 
 /** 같은 exclusiveGroup(예: 라모나·회귀 라모나)이 둘 이상이면 true */
-function hasExclusiveConflict(data: GameData, ids: string[]): boolean {
+export function hasExclusiveConflict(data: GameData, ids: string[]): boolean {
   const groups = ids.map((id) => data.awakeners.get(id)?.exclusiveGroup).filter(Boolean);
   return new Set(groups).size < groups.length;
 }
@@ -182,6 +182,40 @@ const PART_CHIP: Record<ScorePart, string> = {
   counter: '보스 카운터',
 };
 
+/**
+ * 미보유 1인 대체: 같은 1순위 역할의 보유자 중에서 동시 편성 불가가 아닌 사람.
+ * `sameRealmFirst`면 같은 영역을 먼저 본다. 그다음 개인 사용 건수 → id 순 (결정론)
+ */
+export function pickSubstitute(
+  data: GameData,
+  members: string[],
+  from: string,
+  candidates: string[],
+  individual: Map<string, number>,
+  sameRealmFirst = false,
+): string | undefined {
+  const origin = data.awakeners.get(from);
+  const role = origin?.roles[0];
+  if (!role) return undefined;
+  const rest = members.filter((x) => x !== from);
+  return candidates
+    .filter(
+      (id) =>
+        !members.includes(id) &&
+        data.awakeners.get(id)?.roles.includes(role) &&
+        !hasExclusiveConflict(data, [...rest, id]),
+    )
+    .sort(
+      (a, b) =>
+        (sameRealmFirst
+          ? Number(data.awakeners.get(b)!.realm === origin.realm) -
+            Number(data.awakeners.get(a)!.realm === origin.realm)
+          : 0) ||
+        (individual.get(b) ?? 0) - (individual.get(a) ?? 0) ||
+        a.localeCompare(b),
+    )[0];
+}
+
 export function recommend(data: GameData, roster: Roster, stageId: string): RecommendResult {
   const stage = data.stages.get(stageId);
   if (!stage) throw new Error(`알 수 없는 대상: ${stageId}`);
@@ -254,16 +288,7 @@ export function recommend(data: GameData, roster: Roster, stageId: string): Reco
     }
     if (missing.length > 1) continue;
     const from = missing[0]!;
-    const role = data.awakeners.get(from)?.roles[0];
-    const pick = [...usable.keys()]
-      .filter(
-        (id) =>
-          !d.members.includes(id) &&
-          role &&
-          data.awakeners.get(id)?.roles.includes(role) &&
-          !hasExclusiveConflict(data, [...d.members.filter((x) => x !== from), id]),
-      )
-      .sort((a, b) => (individual.get(b) ?? 0) - (individual.get(a) ?? 0) || a.localeCompare(b))[0];
+    const pick = pickSubstitute(data, d.members, from, [...usable.keys()], individual);
     if (pick) {
       resolved.push({
         ...d,
@@ -444,7 +469,7 @@ export function recommend(data: GameData, roster: Roster, stageId: string): Reco
   return result;
 }
 
-function winPlanFor(members: Awakener[]): string {
+export function winPlanFor(members: Awakener[]): string {
   const tags = new Set(members.flatMap((m) => m.synergyTags));
   const plan =
     ['tentacle', 'counter', 'sacrifice', 'poison', 'bleed', 'corrosion', 'crit'].find((t) =>
