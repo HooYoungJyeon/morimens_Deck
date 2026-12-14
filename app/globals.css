@@ -62,3 +62,86 @@ footer {
   color: var(--muted);
   border-top: 1px solid var(--border);
 }
+
+body {
+  font-size: 18px;
+}
+
+.plain {
+  list-style: none;
+  padding: 0;
+}
+
+.small {
+  font-size: 14px;
+}
+
+.big {
+  font-size: 22px;
+  font-weight: 600;
+}
+
+.badge.strong {
+  border-color: var(--accent);
+  color: var(--accent);
+  font-weight: 700;
+}
+
+.badge {
+  margin-right: 4px;
+}
+
+.ev-verified {
+  border-color: #4caf7d;
+}
+
+.ev-reference {
+  border-color: #4c8daf;
+}
+
+.ev-theory {
+  border-color: #8a8f99;
+}
+
+.warn {
+  color: #e0a05a;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 12px;
+}
+
+.turn p {
+  margin: 4px 0;
+}
+
+.cue {
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.action {
+  font-size: 20px;
+  color: var(--accent);
+}
+
+.cheat {
+  padding-left: 20px;
+}
+
+summary {
+  cursor: pointer;
+}
+
+.answer h1 {
+  font-size: 26px;
+  line-height: 1.3;
+  margin: 0 0 8px;
+}
+
+.cheat {
+  list-style: none;
+  padding-left: 0;
+}

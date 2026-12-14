@@ -119,6 +119,7 @@ npm run dev        # http://localhost:3000
 | `npm run lint` | ESLint |
 | `npm run typecheck` | 라우트 타입 생성 후 `tsc --noEmit` (strict) |
 | `npm run format` / `format:check` | Prettier 적용 / 검사 |
+| `npm run validate:guides` | `data/`의 카탈로그·보스·덱 가이드를 스키마 + 참조 + 문구 린트 7종으로 검사 |
 | `npm test` | Vitest (`.gitignore`가 게임 아트·개인 기록을 실제로 막는지도 검사) |
 | `npm run check` | lint + typecheck + format:check + test 한 번에 |
 
@@ -130,7 +131,7 @@ PR과 `main` 푸시마다 GitHub Actions가 lint·typecheck·format·test·build
 
 - ✅ 저장소 재개설(공개) 및 제품 정의 — **PRD v0.2**(로스터·공개 집계 기반 답 중심, 결정 카드, 손입력 `%` 어드바이저)
 - ✅ 기술 스택 확정 및 스캐폴딩 — Next.js + TypeScript, 기록은 브라우저 로컬 저장, Vercel 배포 ([ADR-001](docs/decisions/ADR-001-stack.md))
-- ⬜ 덱 운용 가이드 데이터 모델 확정(이슈 #2)
+- ✅ 덱 운용 가이드 데이터 모델 확정(이슈 #2) — Zod 스키마, 린트 7종, 「산의 기생충」 × 덱 2개 수직 슬라이스 ([작성법](docs/guide-authoring.md))
 - ⬜ 덱 추천·유사 데이터 참조 로직(이슈 #3)
 - ⬜ 실시간 손입력 `%` 어드바이저
 

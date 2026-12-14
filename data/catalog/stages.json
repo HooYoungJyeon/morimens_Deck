@@ -1,0 +1,26 @@
+{
+  "$meta": {
+    "source": "Morimens.Info.kr data/story_boss_mountain_parasite.json (https://github.com/Morimenz-kr/Morimens.Info.kr, commit dd6a15a)",
+    "license": "CC BY-NC-SA 4.0",
+    "retrievedAt": "2026-12-14",
+    "transformNote": "보스 파일의 difficulties에서 스테이지 이름·id·레벨만 옮김(변경됨). arc는 원본에 없어 비워 둠."
+  },
+  "items": [
+    {
+      "id": "story-6-16",
+      "kind": "STORY",
+      "title": "6-16 소망 없는 첨탑",
+      "difficultyLabel": "일반 Lv.75",
+      "rules": [],
+      "monsterIds": ["mountain-parasite"]
+    },
+    {
+      "id": "story-h6-10",
+      "kind": "STORY",
+      "title": "H6-10 소원 없는 첨탑",
+      "difficultyLabel": "어려움 Lv.85",
+      "rules": [],
+      "monsterIds": ["mountain-parasite"]
+    }
+  ]
+}

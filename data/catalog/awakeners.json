@@ -1,0 +1,98 @@
+{
+  "$meta": {
+    "source": "Morimens.Info.kr data/ (https://github.com/Morimenz-kr/Morimens.Info.kr, commit dd6a15a)",
+    "license": "CC BY-NC-SA 4.0",
+    "retrievedAt": "2026-12-14",
+    "transformNote": "character_manifest.json에서 id·이름·영역·등급, wheel_list.json에서 전용 명륜을 골라 옮김(변경됨). roles·synergyTags는 스킬 설명을 읽고 이 프로젝트가 붙인 값(이론). viabilityFloor·breakpoints는 미검수 기본값(E0/빈 값)."
+  },
+  "items": [
+    {
+      "id": "tulu",
+      "nameKo": "툴루",
+      "realm": "AEQUOR",
+      "rarity": "SSR",
+      "roles": ["main_dps"],
+      "synergyTags": ["tentacle", "madness"],
+      "viabilityFloor": "E0",
+      "breakpoints": [],
+      "signatureWheelIds": ["wheel_blue_stone_seat", "wheel_hymn_of_godking"]
+    },
+    {
+      "id": "tulu_godking",
+      "nameKo": "신왕·툴루",
+      "realm": "AEQUOR",
+      "rarity": "UR",
+      "roles": ["sub_dps", "madness_battery"],
+      "synergyTags": ["tentacle", "silver_key"],
+      "viabilityFloor": "E0",
+      "breakpoints": [],
+      "signatureWheelIds": ["wheel_tulu_godking_sr", "wheel_tulu_godking_ssr"]
+    },
+    {
+      "id": "miryam",
+      "nameKo": "미리암",
+      "realm": "AEQUOR",
+      "rarity": "SSR",
+      "roles": ["buffer", "madness_battery"],
+      "synergyTags": ["tentacle", "poison", "strength"],
+      "viabilityFloor": "E0",
+      "breakpoints": [],
+      "signatureWheelIds": ["wheel_power_of_faith"]
+    },
+    {
+      "id": "Murphy_Fauxborn",
+      "nameKo": "탄망 · 머피",
+      "realm": "AEQUOR",
+      "rarity": "SSR",
+      "roles": ["utility", "sub_dps"],
+      "synergyTags": ["tentacle", "draw", "silver_key"],
+      "viabilityFloor": "E0",
+      "breakpoints": [],
+      "signatureWheelIds": ["wheel_blue_ring_poison", "wheel_peace_sleep_in_dark"]
+    },
+    {
+      "id": "24",
+      "nameKo": "「24」",
+      "realm": "CHAOS",
+      "rarity": "SSR",
+      "roles": ["main_dps"],
+      "synergyTags": ["crit", "pierce", "madness"],
+      "viabilityFloor": "E0",
+      "breakpoints": [],
+      "signatureWheelIds": ["wheel_heteromorph_mark", "wheel_silver_fish"]
+    },
+    {
+      "id": "nautila",
+      "nameKo": "노틸라",
+      "realm": "CHAOS",
+      "rarity": "SSR",
+      "roles": ["tank", "madness_battery"],
+      "synergyTags": ["shield", "counter"],
+      "viabilityFloor": "E0",
+      "breakpoints": [],
+      "signatureWheelIds": ["wheel_voltex_of_memory"]
+    },
+    {
+      "id": "ogier",
+      "nameKo": "오지에",
+      "realm": "CHAOS",
+      "rarity": "SR",
+      "roles": ["debuffer", "sub_dps"],
+      "synergyTags": ["vulnerable", "strength", "shield"],
+      "viabilityFloor": "E0",
+      "breakpoints": [],
+      "signatureWheelIds": ["wheel_auth_of_knight"]
+    },
+    {
+      "id": "tawil",
+      "nameKo": "타비",
+      "realm": "CHAOS",
+      "rarity": "SSR",
+      "roles": ["utility"],
+      "synergyTags": ["silver_key", "card_copy", "strength"],
+      "viabilityFloor": "E0",
+      "breakpoints": [],
+      "signatureWheelIds": ["wheel_wheel_of_seclusion"]
+    }
+  ]
+}

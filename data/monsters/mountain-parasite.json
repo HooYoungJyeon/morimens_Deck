@@ -1,0 +1,140 @@
+{
+  "$meta": {
+    "source": "Morimens.Info.kr data/story_boss_mountain_parasite.json (https://github.com/Morimenz-kr/Morimens.Info.kr, commit dd6a15a)",
+    "license": "CC BY-NC-SA 4.0",
+    "retrievedAt": "2026-12-14",
+    "transformNote": "Info.kr 보스 정리 데이터를 읽고 이 프로젝트가 패턴·기믹을 짧게 다시 씀(변경됨). 의도 분류(intent)·위협·카운터 태그는 이 프로젝트가 붙인 값. 수치 원문과 코드는 옮기지 않음."
+  },
+  "pattern": {
+    "id": "mountain-parasite",
+    "nameKo": "「산의 기생충」",
+    "monsterTid": 150109,
+    "hpBars": [
+      { "index": 1, "hpMultiplier": 1, "note": "1페이즈. 소진되면 피해 면역 후 탐식 공양" },
+      { "index": 2, "hpMultiplier": 3, "note": "2페이즈 최대 HP는 1페이즈의 약 3배" }
+    ],
+    "cycle": [
+      {
+        "ord": 1,
+        "phase": "opening",
+        "intent": "ATTACK",
+        "skillId": "150122",
+        "skillNameKo": "유인 포획",
+        "note": "내 현재 HP 50% 피해 + 힘 강탈"
+      },
+      {
+        "ord": 2,
+        "phase": "opening",
+        "intent": "ATTACK_MULTI",
+        "skillId": "149842",
+        "skillNameKo": "창백한 홍류",
+        "note": "서리 방패 + 3연타 + 작열"
+      },
+      {
+        "ord": 3,
+        "phase": "phase1",
+        "intent": "ATTACK",
+        "skillId": "149843",
+        "skillNameKo": "유인 포획",
+        "note": "2턴 반복 시작. 첫 전환 때 카라부 지원 카드 7장"
+      },
+      {
+        "ord": 4,
+        "phase": "phase1",
+        "intent": "ATTACK_MULTI",
+        "skillId": "149842",
+        "skillNameKo": "창백한 홍류"
+      },
+      {
+        "ord": 5,
+        "phase": "transition",
+        "intent": "SPECIAL",
+        "skillNameKo": "탐식 공양",
+        "note": "실행 전까지 피해 면역. 다섯 보물 해방"
+      },
+      {
+        "ord": 6,
+        "phase": "phase2",
+        "intent": "ATTACK_MULTI",
+        "skillId": "149846",
+        "skillNameKo": "빙식",
+        "note": "2연타. 이번 턴 피해 1위 각성체에 만물 질식(행동 봉인)"
+      },
+      {
+        "ord": 7,
+        "phase": "phase2",
+        "intent": "ATTACK_MULTI",
+        "skillId": "149844",
+        "skillNameKo": "토납지보",
+        "note": "보물 수만큼 타수 증가. 파손 보물 수리"
+      },
+      {
+        "ord": 8,
+        "phase": "phase2",
+        "intent": "ATTACK_MULTI",
+        "skillId": "149845",
+        "skillNameKo": "초승달 홍류",
+        "note": "서리 방패 + 허약·손상 + 손패 명령 카드 전부 버림"
+      }
+    ],
+    "conditional": [
+      {
+        "ifState": "첫 체력바 소진",
+        "replaceWith": "다음 의도를 탐식 공양으로 강제, 실행 전까지 피해 면역",
+        "sourceSkillId": "transition"
+      },
+      {
+        "ifState": "2페이즈 빙식 3회 사용 후",
+        "replaceWith": "분리: 매 턴 내 최대 HP 15% 감소",
+        "sourceSkillId": "separation"
+      }
+    ],
+    "mechanics": [
+      {
+        "key": "old-remnant",
+        "nameKo": "옛날 잔재",
+        "visibleCue": "보스 잔재 수치",
+        "summary": "능동·촉수 피해가 잔재를 깎으면 그 3배만큼 HP를 더 잃음. 고정·지속 피해는 절반만 반응"
+      },
+      {
+        "key": "temptation-fruit",
+        "nameKo": "유혹의 열매",
+        "visibleCue": "내 중독 수치",
+        "summary": "막지 못한 피해의 5%가 내 중독으로. 보스 최대 HP도 조금씩 늘어남"
+      },
+      {
+        "key": "frenzy",
+        "nameKo": "극통 광란 · 임시 열광",
+        "visibleCue": "보스 열광 스택",
+        "summary": "10스택에서 카드를 쓰면 보스가 즉시 행동. 시작 10스택, 능동 피해마다 +1. 1페이즈 한정"
+      },
+      {
+        "key": "frost-shield",
+        "nameKo": "서리 방패",
+        "visibleCue": "보스 방패 표시",
+        "summary": "방패가 있는 동안 능동 피해를 받을 때마다 내 손패 1장에 임시 둔화(턴당 최대 5회)"
+      },
+      {
+        "key": "caraboo-support",
+        "nameKo": "카라부 지원",
+        "visibleCue": "지원 카드 7장 생성",
+        "summary": "1페이즈 첫 유인 포획 전환 때 비용 1 지원 카드 7장(행동력·힘·은열쇠·고갈·광기·드로우·피해 증폭)"
+      },
+      {
+        "key": "five-treasures",
+        "nameKo": "다섯 보물",
+        "visibleCue": "보스 보물 아이콘 5개",
+        "summary": "2페이즈 강화 5종. 조건을 채우면 영구 파손되고 윌리엄 지원 카드가 생김"
+      },
+      {
+        "key": "suffocation",
+        "nameKo": "만물 질식",
+        "visibleCue": "각성체 질식 아이콘",
+        "summary": "빙식 턴에 피해 1위 각성체가 1턴 행동·카드 봉인"
+      }
+    ],
+    "threats": ["multi_hit", "poison", "shield", "phase_shift", "buff_strip", "bleed", "reflect"],
+    "counters": ["shield", "burst", "sustain", "single_target"],
+    "sourceRef": "Morimens.Info.kr data/story_boss_mountain_parasite.json (schemaVersion 1, 원본 빌드 res140-build51-20260828-2119)"
+  }
+}
