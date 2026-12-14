@@ -68,3 +68,5 @@ desktop.ini
 
 # next.js generated
 next-env.d.ts
+# next dev가 첫 실행 때 만드는 에이전트 안내 파일(개발자별로 생성됨)
+AGENTS.md
