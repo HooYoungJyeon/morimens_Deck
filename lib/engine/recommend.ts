@@ -106,6 +106,12 @@ export function comboKey(members: string[]): string {
   return [...members].sort().join('|');
 }
 
+/** 같은 exclusiveGroup(예: 라모나·회귀 라모나)이 둘 이상이면 true */
+function hasExclusiveConflict(data: GameData, ids: string[]): boolean {
+  const groups = ids.map((id) => data.awakeners.get(id)?.exclusiveGroup).filter(Boolean);
+  return new Set(groups).size < groups.length;
+}
+
 function bucketFor(data: GameData, stage: Stage): AggregateBucket | undefined {
   if (stage.kind !== 'DZONE') return undefined;
   return data.aggregate.buckets.find((b) => b.wave === stage.wave && b.grade === stage.grade);
@@ -191,6 +197,20 @@ export function recommend(data: GameData, roster: Roster, stageId: string): Reco
     result.emptyReason = `이 대상에 쓸 수 있는 보유 각성체가 ${usable.size}명입니다. 4명 이상 필요합니다.`;
     return result;
   }
+  // 동시에 편성할 수 없는 각성체는 한 명으로 센다 (이슈 #10)
+  const exclusive = new Map<string, string[]>();
+  for (const id of usable.keys()) {
+    const g = data.awakeners.get(id)!.exclusiveGroup;
+    if (g) exclusive.set(g, [...(exclusive.get(g) ?? []), id]);
+  }
+  const fieldable = usable.size - [...exclusive.values()].reduce((n, ids) => n + ids.length - 1, 0);
+  if (fieldable < 4) {
+    const names = [...exclusive.values()]
+      .filter((ids) => ids.length > 1)
+      .map((ids) => ids.map((id) => data.awakeners.get(id)!.nameKo).join('·'));
+    result.emptyReason = `동시에 편성할 수 없는 각성체(${names.join(', ')})를 함께 보유하고 있어 4인 조합을 만들지 못했습니다. 이 중 한 명만 세면 ${fieldable}명입니다. 각성체를 더 보유로 표시하면 추천이 나옵니다.`;
+    return result;
+  }
 
   const bucket = bucketFor(data, stage);
   const counts = new Map<string, number>();
@@ -237,7 +257,11 @@ export function recommend(data: GameData, roster: Roster, stageId: string): Reco
     const role = data.awakeners.get(from)?.roles[0];
     const pick = [...usable.keys()]
       .filter(
-        (id) => !d.members.includes(id) && role && data.awakeners.get(id)?.roles.includes(role),
+        (id) =>
+          !d.members.includes(id) &&
+          role &&
+          data.awakeners.get(id)?.roles.includes(role) &&
+          !hasExclusiveConflict(data, [...d.members.filter((x) => x !== from), id]),
       )
       .sort((a, b) => (individual.get(b) ?? 0) - (individual.get(a) ?? 0) || a.localeCompare(b))[0];
     if (pick) {
@@ -257,26 +281,39 @@ export function recommend(data: GameData, roster: Roster, stageId: string): Reco
   const skeleton: string[] = [];
   for (const group of [DPS, SUPPORT, SURVIVAL]) {
     const id = byUse.find(
-      (x) => !skeleton.includes(x) && data.awakeners.get(x)!.roles.some((r) => group.includes(r)),
+      (x) =>
+        !skeleton.includes(x) &&
+        !hasExclusiveConflict(data, [...skeleton, x]) &&
+        data.awakeners.get(x)!.roles.some((r) => group.includes(r)),
     );
     if (id) skeleton.push(id);
   }
-  for (const id of byUse) if (skeleton.length < 4 && !skeleton.includes(id)) skeleton.push(id);
+  for (const id of byUse)
+    if (
+      skeleton.length < 4 &&
+      !skeleton.includes(id) &&
+      !hasExclusiveConflict(data, [...skeleton, id])
+    )
+      skeleton.push(id);
   resolved.push({ members: skeleton, origin: 'skeleton', substitutions: [] });
 
   // ---- 점수화 ----
+  // 가이드 덱과 같은 4인 조합이면 대상과 무관하게 가이드를 연결한다 (이슈 #11 B)
+  const guideByKey = new Map<string, string>();
+  for (const g of data.guides) {
+    const k = comboKey(g.deck.members.map((m) => m.awakenerId));
+    if (!guideByKey.has(k)) guideByKey.set(k, g.id);
+  }
   const seen = new Set<string>();
-  const scored: Recommendation[] = [];
+  const scored: (Recommendation & { stageGuide: boolean })[] = [];
   for (const d of resolved) {
     const key = comboKey(d.members);
+    if (d.members.length < 4 || hasExclusiveConflict(data, d.members)) continue;
     if (seen.has(key)) continue;
     seen.add(key);
     const members = d.members.map((id) => data.awakeners.get(id)!);
-    if (
-      new Set(members.map((m) => m.exclusiveGroup).filter(Boolean)).size <
-      members.filter((m) => m.exclusiveGroup).length
-    )
-      continue;
+    const guideId = guideByKey.get(key) ?? d.guideId;
+    const guide = guideId ? data.guides.find((g) => g.id === guideId) : undefined;
     const belowFloor = members
       .filter((m) => !enlightenAtLeast(usable.get(m.id)!, m.viabilityFloor))
       .map((m) => m.id);
@@ -337,11 +374,7 @@ export function recommend(data: GameData, roster: Roster, stageId: string): Reco
     const candidate: DeckCandidate = {
       deckId: `combo-${key.replace(/\|/g, '-')}`,
       members: members.map((m) => {
-        const guideMember = d.guideId
-          ? data.guides
-              .find((g) => g.id === d.guideId)
-              ?.deck.members.find((x) => x.awakenerId === m.id)
-          : undefined;
+        const guideMember = guide?.deck.members.find((x) => x.awakenerId === m.id);
         return {
           awakenerId: m.id,
           role: m.roles[0]!,
@@ -349,10 +382,7 @@ export function recommend(data: GameData, roster: Roster, stageId: string): Reco
           ...(guideMember?.covenantSetId ? { covenantSetId: guideMember.covenantSetId } : {}),
         };
       }),
-      winPlan:
-        data.guides.find(
-          (g) => g.id === d.guideId || comboKey(g.deck.members.map((m) => m.awakenerId)) === key,
-        )?.deck.winPlan ?? winPlanFor(members),
+      winPlan: guide?.deck.winPlan ?? winPlanFor(members),
       reasonChips,
       confidence,
       evidence,
@@ -366,7 +396,9 @@ export function recommend(data: GameData, roster: Roster, stageId: string): Reco
       comboCount: exactCount,
       substitutions: d.substitutions,
       belowFloor,
-      guideId: d.guideId,
+      guideId,
+      // 이 대상용 큐레이션 가이드 그대로(대체 없음)
+      stageGuide: d.origin === 'guide' && d.substitutions.length === 0,
       factLine: factLine(
         data,
         stage,
@@ -378,12 +410,16 @@ export function recommend(data: GameData, roster: Roster, stageId: string): Reco
   }
 
   // ---- 정렬·중복 제거 ----
+  // 정책 (이슈 #11 A): 이 대상의 큐레이션 가이드 덱(대체 없음)이 먼저, 그다음 점수, 그다음 deckId.
+  // 가이드가 여럿이면 가이드끼리 점수 → deckId 순.
   scored.sort(
     (a, b) =>
-      b.candidate.score - a.candidate.score || a.candidate.deckId.localeCompare(b.candidate.deckId),
+      Number(b.stageGuide) - Number(a.stageGuide) ||
+      b.candidate.score - a.candidate.score ||
+      a.candidate.deckId.localeCompare(b.candidate.deckId),
   );
   const picked: Recommendation[] = [];
-  for (const r of scored) {
+  for (const r of scored.map(({ stageGuide, ...rest }) => (void stageGuide, rest))) {
     const ids = r.candidate.members.map((m) => m.awakenerId);
     const overlaps = picked.some(
       (p) => p.candidate.members.filter((m) => ids.includes(m.awakenerId)).length >= 3,
@@ -394,6 +430,11 @@ export function recommend(data: GameData, roster: Roster, stageId: string): Reco
 
   result.top = picked[0];
   result.alternatives = picked.slice(1);
+  if (!result.top) {
+    // 안전망: 후보가 모두 걸러졌을 때도 이유를 남긴다 (이슈 #10 B)
+    result.emptyReason =
+      '보유 각성체로 만들 수 있는 4인 조합이 모두 걸러졌습니다(동시 편성 불가 또는 깨달음 부족). 보유·깨달음 단계를 확인해 주세요.';
+  }
   if (result.top && result.top.candidate.confidence !== '확실') {
     result.warning =
       result.top.candidate.confidence === '실험'
