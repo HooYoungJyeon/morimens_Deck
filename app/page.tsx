@@ -7,8 +7,25 @@ export default function DeckListPage() {
 
   return (
     <>
-      <h1>덱 목록</h1>
-      <p className="muted">보스를 고르고 덱 카드를 누르면 턴 카드가 나옵니다.</p>
+      <div className="tap-grid home-links">
+        <Link className="card" href="/plan">
+          <b>덱 추천</b>
+          <br />
+          <span className="small muted">대상을 고르면 1순위 덱</span>
+        </Link>
+        <Link className="card" href="/live">
+          <b>전투 중</b>
+          <br />
+          <span className="small muted">손패를 누르면 카드별 비중</span>
+        </Link>
+        <Link className="card" href="/roster">
+          <b>내 로스터</b>
+          <br />
+          <span className="small muted">보유 각성체 입력</span>
+        </Link>
+      </div>
+      <h1>덱 가이드</h1>
+      <p className="muted">덱 카드를 누르면 턴 카드가 나옵니다.</p>
       <ul className="plain">
         {guides.map((g) => (
           <li key={g.id} className="card">

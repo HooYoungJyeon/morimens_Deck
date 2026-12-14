@@ -16,6 +16,7 @@
     "format:check": "prettier --check .",
     "test": "vitest run",
     "validate:guides": "tsx scripts/validate-guides.ts",
+    "snapshot": "tsx scripts/build-snapshot.ts",
     "test:watch": "vitest",
     "check": "npm run lint && npm run typecheck && npm run format:check && npm run validate:guides && npm run test"
   },

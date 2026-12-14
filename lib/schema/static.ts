@@ -22,6 +22,12 @@ export const AwakenerSchema = z.object({
   /** 체감이 크게 바뀌는 돌파 단계 */
   breakpoints: z.array(EnlightenSchema),
   signatureWheelIds: z.array(IdSchema),
+  /** 게임 내부 tid (집계 매핑용) */
+  clientId: z.number().int().optional(),
+  /** true면 역할을 자동 추정한 값(손검수 전) */
+  rolesAuto: z.boolean().optional(),
+  /** 같은 그룹끼리는 한 덱에 같이 넣을 수 없다 */
+  exclusiveGroup: z.string().optional(),
 });
 export type Awakener = z.infer<typeof AwakenerSchema>;
 
@@ -91,3 +97,32 @@ export function toStageContext(stage: Stage): StageContext {
     ruleLabels: stage.rules.map((r) => r.label),
   };
 }
+
+/** 손입력 % 어드바이저가 쓰는 카드 태그 */
+export const CardTagSchema = z.enum([
+  'attack',
+  'multi_hit',
+  'shield',
+  'buff',
+  'madness',
+  'draw',
+  'energy',
+  'debuff',
+  'heal',
+  'pierce',
+  'aoe',
+  'cleanse',
+]);
+export type CardTag = z.infer<typeof CardTagSchema>;
+
+export const CardSchema = z.object({
+  id: IdSchema,
+  ownerId: IdSchema,
+  nameKo: z.string().min(1),
+  kind: z.enum(['command', 'exalt', 'burst']),
+  /** 산출력 비용. 광기 폭발은 null, X 비용은 'X' */
+  cost: z.union([z.number().int().nonnegative(), z.literal('X')]).nullable(),
+  tags: z.array(CardTagSchema),
+  tagsAuto: z.boolean().optional(),
+});
+export type Card = z.infer<typeof CardSchema>;

@@ -18,6 +18,12 @@ export default function RootLayout({ children }: { children: ReactNode }) {
             <Link href="/">
               <strong>망각전야 덱 운용 가이드</strong>
             </Link>
+            <nav className="nav">
+              <Link href="/plan">덱 추천</Link>
+              <Link href="/live">전투 중</Link>
+              <Link href="/roster">내 로스터</Link>
+              <Link href="/">가이드</Link>
+            </nav>
           </header>
           {children}
         </main>

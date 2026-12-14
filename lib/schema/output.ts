@@ -13,8 +13,8 @@ import { IntentKindSchema } from './monster';
 export const DeckMemberSchema = z.object({
   awakenerId: IdSchema,
   role: RoleTagSchema,
-  /** 1순위 명륜(최대 2) */
-  wheelIds: z.array(IdSchema).min(1).max(2),
+  /** 1순위 명륜(최대 2). 엔진 출력은 정보가 없으면 비어 있을 수 있다. 가이드는 1개 이상(참조 검사) */
+  wheelIds: z.array(IdSchema).max(2),
   /** 명륜 대체 후보 */
   altWheelIds: z.array(IdSchema).optional(),
   covenantSetId: IdSchema.optional(),
@@ -87,7 +87,8 @@ export const LiveRecommendationSchema = z.object({
   cardId: IdSchema,
   /** 0~100 정수. 합 = 100. 승률 아님 */
   weightPct: z.number().int().min(0).max(100),
-  rank: z.union([z.literal(1), z.literal(2), z.literal(3)]),
+  /** 1부터. 화면에는 1순위만 크게, 3순위까지 보인다 */
+  rank: z.number().int().positive(),
   reasonChips: z.array(z.string()).max(3),
   avoid: z.string().optional(),
   evidence: EvidenceSchema,

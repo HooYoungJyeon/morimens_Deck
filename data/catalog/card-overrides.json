@@ -1,0 +1,22 @@
+{
+  "note": "자동 태그를 손검수로 고친 카드. 여기 있는 카드는 자동 태그 대신 이 값을 쓴다(이 프로젝트 작성, theory).",
+  "items": {
+    "tulu-c3": ["aoe", "attack", "pierce"],
+    "tulu-c4": ["buff", "cleanse", "debuff"],
+    "tulu-c5": ["buff", "madness"],
+    "tulu-c6": ["buff"],
+    "tulu_godking-c3": ["energy", "shield"],
+    "tulu_godking-c4": ["aoe", "attack", "madness"],
+    "tulu_godking-c6": ["attack", "multi_hit"],
+    "miryam-c3": ["attack", "buff"],
+    "miryam-c4": ["madness"],
+    "Murphy_Fauxborn-c3": ["attack", "multi_hit", "shield"],
+    "nautila-c3": ["buff", "shield"],
+    "nautila-c4": ["madness", "shield"],
+    "nautila-c6": ["attack", "shield"],
+    "ogier-c4": ["attack", "debuff", "pierce"],
+    "tawil-c3": ["madness"],
+    "tawil-c4": ["buff"],
+    "tawil-c6": ["buff", "draw"]
+  }
+}
