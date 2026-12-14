@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest';
-import { validateAll } from '@/lib/guides/load';
+import { turnLabel } from '@/lib/guides/format';
+import { refIssues, validateAll } from '@/lib/guides/load';
 import {
   charLength,
   lintGuide,
@@ -86,6 +87,12 @@ describe('린트 7종', () => {
     }
   });
 
+  it('R5 순위 표현도 금지', () => {
+    for (const word of ['가장 많이', '최다', '1위']) {
+      expect(rules(mutate((g) => (g.identity[2]!.text = `${word} 관측된 조합`)))).toContain('R5');
+    }
+  });
+
   it('R6 오프닝 1~2턴 카드 필수', () => {
     expect(rules(mutate((g) => (g.playCards = g.playCards.filter((c) => c.turn !== 2))))).toContain(
       'R6',
@@ -125,6 +132,24 @@ describe('린트 7종', () => {
 
   it('글자 수는 코드 포인트 기준', () => {
     expect(charLength('「24」 광기 폭발')).toBe(10);
+  });
+});
+
+describe('참조 검사', () => {
+  it('roleNotes는 덱 멤버마다 정확히 1개 (중복·누락 금지)', () => {
+    const dup = mutate((g) => (g.roleNotes[3] = { ...g.roleNotes[0]! }));
+    const messages = refIssues(dup, catalog).map((i) => i.message);
+    expect(messages.some((m) => m.includes('두 번'))).toBe(true);
+    expect(messages.some((m) => m.includes('역할 설명이 없습니다'))).toBe(true);
+    expect(refIssues(base, catalog)).toEqual([]);
+  });
+});
+
+describe('턴 표기', () => {
+  it('turnLabel', () => {
+    expect(turnLabel(1)).toBe('1턴');
+    expect(turnLabel('4~6')).toBe('4턴~6턴');
+    expect(turnLabel('7~')).toBe('7턴~');
   });
 });
 

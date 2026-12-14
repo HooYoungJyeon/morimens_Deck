@@ -16,7 +16,17 @@ export interface LintIssue {
 
 export const LIMITS = { cue: 20, action: 20, fallback: 20, why: 12, reasonChip: 12, winPlan: 40 };
 
-export const FORBIDDEN_WORDS = ['최적', '정답', '승률', '무조건', '100%'];
+/** 금지 표현. 순위 표현(PRD F6 "건수만")도 포함한다 */
+export const FORBIDDEN_WORDS = [
+  '최적',
+  '정답',
+  '승률',
+  '무조건',
+  '100%',
+  '가장 많이',
+  '최다',
+  '1위',
+];
 
 /** cue에 쓰면 안 되는 계산 불가 표현 */
 export const UNCOMPUTABLE_CUE = ['% 저항', '저항 %', 'DPS', '기대값', '확률'];

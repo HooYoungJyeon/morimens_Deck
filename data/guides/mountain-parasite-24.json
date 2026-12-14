@@ -7,7 +7,7 @@
   },
   "id": "mountain-parasite-24",
   "name": "「산의 기생충」 · 「24」 노틸라덱",
-  "version": "0.1",
+  "version": "0.2",
   "updatedAt": "2026-12-14",
   "stageIds": ["story-6-16", "story-h6-10"],
   "bossId": "mountain-parasite",
@@ -103,7 +103,7 @@
       "sourceIds": ["src-infokr-skills"]
     },
     {
-      "text": "4인 구성은 75기 융재금구에서 혼돈 쪽으로 가장 많이 관측된 조합이다(1,164회, 이 보스 기록 아님).",
+      "text": "75기 융재금구 혼돈 쪽에서 이 4인 조합으로 1,164회 클리어 기록(이 보스 기록 아님).",
       "evidence": "reference",
       "sourceIds": ["src-infokr-usage-75"]
     }
@@ -141,7 +141,7 @@
       "sourceIds": ["src-infokr-settings"]
     },
     {
-      "text": "「24」 비밀계약은 혼돈편에 없어 심해편 세팅을 가져왔고, 오지에 비밀계약은 출처가 없어 비워 두었다.",
+      "text": "「24」 비밀계약은 혼돈편 원문 계약 묶음이 비어 있어 혼돈편 제안 세팅의 대체(황야의 늑대)를 따랐다. 오지에 비밀계약은 출처가 없어 비워 두었다.",
       "evidence": "theory",
       "sourceIds": ["src-infokr-settings", "src-own-rule"]
     },
@@ -198,7 +198,7 @@
       "turn": 3,
       "phase": "opening",
       "cue": "지원 카드 7장 생성",
-      "action": "광기 지원 카드 사용",
+      "action": "타비 광기 지원 카드 사용",
       "why": "폭발 앞당김",
       "fallback": "지원 없으면 타비 날개",
       "evidence": "theory",
@@ -221,9 +221,9 @@
       "turn": "7~",
       "phase": "closing",
       "cue": "빙식 의도 3번째",
-      "action": "남은 광기 폭발 사용",
+      "action": "「24」 남은 광기 폭발",
       "why": "분리 전 마무리",
-      "avoid": "회복 카드에 산출력",
+      "avoid": "회복 카드에 산출력 쓰지 않기",
       "evidence": "theory",
       "sourceIds": ["src-infokr-boss", "src-infokr-skills", "src-own-rule"]
     }
@@ -232,7 +232,7 @@
     {
       "id": "b-c1",
       "symptom": "보스 열광 9스택",
-      "action": "다음 카드는 방어막",
+      "action": "노틸라 단기 기억 먼저",
       "recover": "맞았으면 회복 우선",
       "evidence": "theory",
       "sourceIds": ["src-infokr-boss", "src-own-rule"]
@@ -266,6 +266,6 @@
     "투자 하한(viabilityFloor)은 미검수 기본값 E0",
     "포세 데이터를 아직 확보하지 못해 posseId를 비워 둠",
     "오지에 비밀계약 세팅 출처가 없음",
-    "「24」 비밀계약(황야의 늑대)은 심해편 세팅에서 가져옴"
+    "「24」 비밀계약: 혼돈편 제안 세팅의 주 계약은 「4월의 찬가」, 대체가 「황야의 늑대」. 지금은 대체를 씀"
   ]
 }
