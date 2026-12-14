@@ -27,7 +27,8 @@ const write = (rel: string, value: unknown, compact = false) =>
   writeFileSync(path.join(OUT, rel), JSON.stringify(value, null, compact ? 0 : 2) + '\n');
 
 const commit = execFileSync('git', ['-C', root, 'rev-parse', '--short', 'HEAD']).toString().trim();
-const today = new Date().toISOString().slice(0, 10);
+// 취득일 = Info.kr 커밋 날짜. 원본이 그대로면 다시 돌려도 파일이 바뀌지 않는다(자동 갱신 PR이 헛돌지 않게)
+const today = execFileSync('git', ['-C', root, 'log', '-1', '--format=%cs']).toString().trim();
 const SOURCE = `Morimens.Info.kr data/ (https://github.com/Morimenz-kr/Morimens.Info.kr, commit ${commit})`;
 const meta = (transformNote: string) => ({
   source: SOURCE,
@@ -298,6 +299,17 @@ write('catalog/stages.json', {
   },
   items: [...kept, ...dzone],
 });
+
+// 저장소 포맷(Prettier)에 맞춰, 내용이 같으면 diff가 생기지 않게 한다
+execFileSync(
+  'npx',
+  [
+    'prettier',
+    '--write',
+    ...['awakeners', 'cards', 'stages'].map((n) => path.join(OUT, 'catalog', `${n}.json`)),
+  ],
+  { stdio: 'ignore' },
+);
 
 console.log(
   `각성체 ${awakeners.length} · 카드 ${cards.length} · 구간 ${buckets.length} · 기록 ${usage.data.recordCount} (Info.kr ${commit})`,

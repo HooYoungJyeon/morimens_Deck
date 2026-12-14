@@ -2,7 +2,7 @@
   "$meta": {
     "source": "Morimens.Info.kr data/ (https://github.com/Morimenz-kr/Morimens.Info.kr, commit dd6a15a)",
     "license": "CC BY-NC-SA 4.0",
-    "retrievedAt": "2026-12-14",
+    "retrievedAt": "2026-12-13",
     "transformNote": "character_effects.json의 스킬 이름·종류·비용을 옮기고, 효과 문장의 키워드로 태그를 자동으로 붙임(변경됨). 효과 원문·수치는 옮기지 않음."
   },
   "items": [
