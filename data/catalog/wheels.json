@@ -1,0 +1,114 @@
+{
+  "$meta": {
+    "source": "Morimens.Info.kr data/ (https://github.com/Morimenz-kr/Morimens.Info.kr, commit dd6a15a)",
+    "license": "CC BY-NC-SA 4.0",
+    "retrievedAt": "2026-12-14",
+    "transformNote": "wheel_list.json에서 가이드에 쓰는 명륜만 골라 id·이름·등급·전용 각성체를 옮김(변경됨). 효과 원문은 옮기지 않음."
+  },
+  "items": [
+    {
+      "id": "wheel_hymn_of_godking",
+      "nameKo": "신왕의 찬송가",
+      "rarity": "SSR",
+      "ownerAwakenerId": "tulu"
+    },
+    {
+      "id": "wheel_never_ending_calculation",
+      "nameKo": "끝나지 않는 계산",
+      "rarity": "SSR",
+      "ownerAwakenerId": "winkle"
+    },
+    {
+      "id": "wheel_alice_lily",
+      "nameKo": "이상한 나라의 릴리",
+      "rarity": "SSR"
+    },
+    {
+      "id": "wheel_tulu_godking_ssr",
+      "nameKo": "잠들지 않는 소망",
+      "rarity": "SSR",
+      "ownerAwakenerId": "tulu_godking"
+    },
+    {
+      "id": "wheel_tulu_godking_sr",
+      "nameKo": "불멸의 꿈",
+      "rarity": "SR",
+      "ownerAwakenerId": "tulu_godking"
+    },
+    {
+      "id": "wheel_peace_sleep_in_dark",
+      "nameKo": "어둠 속의 안식",
+      "rarity": "SSR",
+      "ownerAwakenerId": "Murphy_Fauxborn"
+    },
+    {
+      "id": "wheel_spring_of_yakut",
+      "nameKo": "아쿠트의 봄",
+      "rarity": "SSR"
+    },
+    {
+      "id": "wheel_power_of_faith",
+      "nameKo": "신앙의 힘",
+      "rarity": "SSR",
+      "ownerAwakenerId": "miryam"
+    },
+    {
+      "id": "wheel_wheel_of_seclusion",
+      "nameKo": "감춰진 수레바퀴",
+      "rarity": "SSR",
+      "ownerAwakenerId": "tawil"
+    },
+    {
+      "id": "wheel_eternal_requiem",
+      "nameKo": "영원한 진혼곡",
+      "rarity": "SSR",
+      "ownerAwakenerId": "hameln"
+    },
+    {
+      "id": "wheel_backward_clock",
+      "nameKo": "거꾸로 가는 시계",
+      "rarity": "SSR",
+      "ownerAwakenerId": "ramona_timeworn"
+    },
+    {
+      "id": "wheel_heteromorph_mark",
+      "nameKo": "이형체의 포식",
+      "rarity": "SSR",
+      "ownerAwakenerId": "24"
+    },
+    {
+      "id": "wheel_star_beast",
+      "nameKo": "별하늘의 짐승",
+      "rarity": "SSR",
+      "ownerAwakenerId": "lotan"
+    },
+    {
+      "id": "wheel_falling_sun",
+      "nameKo": "태양의 추락",
+      "rarity": "SSR"
+    },
+    {
+      "id": "wheel_voltex_of_memory",
+      "nameKo": "기억의 나선",
+      "rarity": "SSR",
+      "ownerAwakenerId": "nautila"
+    },
+    {
+      "id": "wheel_auth_of_knight",
+      "nameKo": "기사의 맹세",
+      "rarity": "SSR",
+      "ownerAwakenerId": "ogier"
+    },
+    {
+      "id": "wheel_dusk_and_dawn",
+      "nameKo": "극야와 새벽",
+      "rarity": "SSR"
+    },
+    {
+      "id": "wheel_guide_in_the_torch",
+      "nameKo": "성화 속 길잡이",
+      "rarity": "SSR",
+      "ownerAwakenerId": "coporsant"
+    }
+  ]
+}

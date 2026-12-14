@@ -12,7 +12,12 @@ const MUST_IGNORE = [
   '.env.local',
 ];
 
-const MUST_TRACK = ['data/sample/decks.json', 'docs/PRD.md', 'lib/decks.ts'];
+const MUST_TRACK = [
+  'data/guides/mountain-parasite-tulu.json',
+  'data/catalog/awakeners.json',
+  'docs/PRD.md',
+  'lib/decks.ts',
+];
 
 function isIgnored(path: string): boolean {
   try {

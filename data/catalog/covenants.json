@@ -1,0 +1,52 @@
+{
+  "$meta": {
+    "source": "Morimens.Info.kr data/ (https://github.com/Morimenz-kr/Morimens.Info.kr, commit dd6a15a)",
+    "license": "CC BY-NC-SA 4.0",
+    "retrievedAt": "2026-12-14",
+    "transformNote": "covenant_list.json에서 가이드에 쓰는 세트만 골라 id·이름·태그를 옮김(변경됨)."
+  },
+  "items": [
+    {
+      "id": "covenant_reEvolve",
+      "nameKo": "재진화",
+      "parts": 6,
+      "tags": ["광기 회복", "광기 획득"]
+    },
+    {
+      "id": "covenant_deus",
+      "nameKo": "기계장치의 신",
+      "parts": 6,
+      "tags": ["산출력 획득"]
+    },
+    {
+      "id": "covenant_ocean",
+      "nameKo": "바다에서 돌아오는 길",
+      "parts": 6,
+      "tags": ["힘 획득", "촉수 집결"]
+    },
+    {
+      "id": "covenant_medicine",
+      "nameKo": "약재의 꿈",
+      "parts": 6,
+      "tags": ["피해 증폭", "명령 카드 복제"]
+    },
+    {
+      "id": "covenant_vampire",
+      "nameKo": "생명력 착취",
+      "parts": 6,
+      "tags": ["은열쇠 충전", "은열쇠 게이지", "배아 융합"]
+    },
+    {
+      "id": "covenant_wolf",
+      "nameKo": "황야의 늑대",
+      "parts": 6,
+      "tags": ["피해 증폭", "중독", "반격"]
+    },
+    {
+      "id": "covenant_party",
+      "nameKo": "먼 곳의 잔치",
+      "parts": 6,
+      "tags": ["검은 인장 드롭율", "방어막 증가"]
+    }
+  ]
+}

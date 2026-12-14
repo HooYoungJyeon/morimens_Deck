@@ -1,0 +1,271 @@
+{
+  "$meta": {
+    "source": "Morimens.Info.kr data/ (https://github.com/Morimenz-kr/Morimens.Info.kr, commit dd6a15a) + 이 프로젝트의 규칙",
+    "license": "CC BY-NC-SA 4.0",
+    "retrievedAt": "2026-12-14",
+    "transformNote": "Info.kr 보스 정리·스킬 설명·세팅 정리·75기 집계를 읽고 이 프로젝트가 덱 가이드로 새로 씀(변경됨). 턴 카드는 실제 클리어 기록 없이 세운 규칙(이론)이며 소유자 검수 전 초안."
+  },
+  "id": "mountain-parasite-24",
+  "name": "「산의 기생충」 · 「24」 노틸라덱",
+  "version": "0.1",
+  "updatedAt": "2026-12-14",
+  "stageIds": ["story-6-16", "story-h6-10"],
+  "bossId": "mountain-parasite",
+  "deck": {
+    "deckId": "24-nautila",
+    "members": [
+      {
+        "awakenerId": "24",
+        "role": "main_dps",
+        "wheelIds": ["wheel_heteromorph_mark", "wheel_star_beast"],
+        "altWheelIds": ["wheel_falling_sun"],
+        "covenantSetId": "covenant_wolf"
+      },
+      {
+        "awakenerId": "nautila",
+        "role": "tank",
+        "wheelIds": ["wheel_voltex_of_memory"],
+        "covenantSetId": "covenant_party"
+      },
+      {
+        "awakenerId": "ogier",
+        "role": "debuffer",
+        "wheelIds": ["wheel_auth_of_knight", "wheel_dusk_and_dawn"],
+        "altWheelIds": ["wheel_guide_in_the_torch"]
+      },
+      {
+        "awakenerId": "tawil",
+        "role": "utility",
+        "wheelIds": ["wheel_wheel_of_seclusion", "wheel_eternal_requiem"],
+        "altWheelIds": ["wheel_backward_clock"],
+        "covenantSetId": "covenant_medicine"
+      }
+    ],
+    "winPlan": "노틸라가 버티는 동안 취약을 걸고 「24」로 끝낸다",
+    "reasonChips": ["융재 1,164회", "방어막 탱킹", "취약 관통딜"],
+    "confidence": "실험",
+    "evidence": "theory",
+    "sources": [
+      {
+        "id": "src-infokr-boss",
+        "kind": "infokr-data",
+        "title": "Info.kr 보스 정리: 「산의 기생충」 (data/story_boss_mountain_parasite.json)",
+        "url": "https://github.com/Morimenz-kr/Morimens.Info.kr",
+        "license": "CC BY-NC-SA 4.0",
+        "retrievedAt": "2026-12-14"
+      },
+      {
+        "id": "src-infokr-skills",
+        "kind": "infokr-data",
+        "title": "Info.kr 각성체 스킬 정리 (data/character_effects.json)",
+        "url": "https://github.com/Morimenz-kr/Morimens.Info.kr",
+        "license": "CC BY-NC-SA 4.0",
+        "retrievedAt": "2026-12-14"
+      },
+      {
+        "id": "src-infokr-settings",
+        "kind": "community-guide",
+        "title": "Info.kr 세팅 정리 (data/character_settings_latest.json, 원문: 아카라이브 망각전야 채널 세팅 정리 글)",
+        "url": "https://github.com/Morimenz-kr/Morimens.Info.kr",
+        "license": "CC BY-NC-SA 4.0",
+        "retrievedAt": "2026-12-14",
+        "note": "원문 글은 인용만 하고 재배포하지 않음"
+      },
+      {
+        "id": "src-infokr-usage-75",
+        "kind": "infokr-usage",
+        "title": "Info.kr 융재금구 75기 클리어 집계 (data/dzone_usage_current.json)",
+        "url": "https://github.com/Morimenz-kr/Morimens.Info.kr",
+        "license": "CC BY-NC-SA 4.0",
+        "retrievedAt": "2026-12-14",
+        "period": "75기, 2026-12-07~2026-12-13 (KST)",
+        "sampleSize": 1164,
+        "note": "35개 구간(구역×등급)의 상위 파티 목록에서 같은 4인 조합 건수를 합산. 이 보스의 기록이 아님. 클리어 기록이므로 실패는 포함되지 않음"
+      },
+      {
+        "id": "src-own-rule",
+        "kind": "own-rule",
+        "title": "이 프로젝트 규칙: 보스 기믹 × 스킬 설명으로 세운 턴 순서",
+        "license": "CC BY-NC-SA 4.0",
+        "retrievedAt": "2026-12-14"
+      }
+    ]
+  },
+  "identity": [
+    {
+      "text": "노틸라의 방어막·반격이 보스의 다단 히트와 중독 부여를 받아 낸다.",
+      "evidence": "theory",
+      "sourceIds": ["src-infokr-boss", "src-infokr-skills"]
+    },
+    {
+      "text": "오지에 관통의 창으로 취약을 건 뒤 「24」 광기 폭발의 관통 피해를 몰아준다.",
+      "evidence": "theory",
+      "sourceIds": ["src-infokr-skills"]
+    },
+    {
+      "text": "4인 구성은 75기 융재금구에서 혼돈 쪽으로 가장 많이 관측된 조합이다(1,164회, 이 보스 기록 아님).",
+      "evidence": "reference",
+      "sourceIds": ["src-infokr-usage-75"]
+    }
+  ],
+  "roleNotes": [
+    {
+      "text": "주딜러. 광기 폭발 「뒤틀린 시체의 광연」으로 관통 피해를 준다.",
+      "evidence": "theory",
+      "sourceIds": ["src-infokr-skills"],
+      "awakenerId": "24"
+    },
+    {
+      "text": "탱커. 고열구역 출입금지는 보스전에서 반격이 3배가 된다.",
+      "evidence": "theory",
+      "sourceIds": ["src-infokr-skills"],
+      "awakenerId": "nautila"
+    },
+    {
+      "text": "디버퍼. 관통의 창으로 1턴 취약을 건다.",
+      "evidence": "theory",
+      "sourceIds": ["src-infokr-skills"],
+      "awakenerId": "ogier"
+    },
+    {
+      "text": "유틸. 은열쇠 에너지를 모으고 명령 카드를 복사한다.",
+      "evidence": "theory",
+      "sourceIds": ["src-infokr-skills"],
+      "awakenerId": "tawil"
+    }
+  ],
+  "gearNotes": [
+    {
+      "text": "명륜은 Info.kr 세팅 정리(혼돈편)의 첫 묶음을 따랐다.",
+      "evidence": "reference",
+      "sourceIds": ["src-infokr-settings"]
+    },
+    {
+      "text": "「24」 비밀계약은 혼돈편에 없어 심해편 세팅을 가져왔고, 오지에 비밀계약은 출처가 없어 비워 두었다.",
+      "evidence": "theory",
+      "sourceIds": ["src-infokr-settings", "src-own-rule"]
+    },
+    {
+      "text": "포세는 데이터가 없어 비워 두었다.",
+      "evidence": "theory",
+      "sourceIds": ["src-own-rule"]
+    }
+  ],
+  "checklist": [
+    {
+      "text": "4인 모두 보유: 「24」 · 노틸라 · 오지에 · 타비",
+      "evidence": "theory",
+      "sourceIds": ["src-own-rule"]
+    },
+    {
+      "text": "노틸라 전용 명륜 「기억의 나선」 1개",
+      "evidence": "reference",
+      "sourceIds": ["src-infokr-settings"]
+    },
+    {
+      "text": "1턴에 쓸 노틸라 단기 기억 1장을 손에 남긴다",
+      "evidence": "theory",
+      "sourceIds": ["src-infokr-boss"]
+    }
+  ],
+  "playCards": [
+    {
+      "id": "b1",
+      "turn": 1,
+      "phase": "opening",
+      "cue": "보스 열광 10스택",
+      "action": "노틸라 단기 기억",
+      "why": "즉시 행동 대비",
+      "fallback": "열광 없음이면 출입금지",
+      "avoid": "첫 카드로 딜 넣기",
+      "evidence": "theory",
+      "sourceIds": ["src-infokr-boss", "src-infokr-skills", "src-own-rule"]
+    },
+    {
+      "id": "b2",
+      "turn": 2,
+      "phase": "opening",
+      "cue": "보스 방패 표시",
+      "action": "노틸라 고열구역 출입금지",
+      "why": "보스전 반격 3배",
+      "fallback": "방패 없으면 관통의 창",
+      "avoid": "「24」 혼돈의 절단",
+      "evidence": "theory",
+      "sourceIds": ["src-infokr-boss", "src-infokr-skills", "src-own-rule"]
+    },
+    {
+      "id": "b3",
+      "turn": 3,
+      "phase": "opening",
+      "cue": "지원 카드 7장 생성",
+      "action": "광기 지원 카드 사용",
+      "why": "폭발 앞당김",
+      "fallback": "지원 없으면 타비 날개",
+      "evidence": "theory",
+      "sourceIds": ["src-infokr-boss", "src-infokr-skills", "src-own-rule"]
+    },
+    {
+      "id": "b4",
+      "turn": "4~6",
+      "phase": "peak",
+      "cue": "보스 취약 표시",
+      "action": "「24」 광기 폭발",
+      "why": "취약 중 관통딜",
+      "fallback": "취약 없으면 관통의 창",
+      "avoid": "보스 방패 중 폭발",
+      "evidence": "theory",
+      "sourceIds": ["src-infokr-boss", "src-infokr-skills", "src-own-rule"]
+    },
+    {
+      "id": "b5",
+      "turn": "7~",
+      "phase": "closing",
+      "cue": "빙식 의도 3번째",
+      "action": "남은 광기 폭발 사용",
+      "why": "분리 전 마무리",
+      "avoid": "회복 카드에 산출력",
+      "evidence": "theory",
+      "sourceIds": ["src-infokr-boss", "src-infokr-skills", "src-own-rule"]
+    }
+  ],
+  "crisisCards": [
+    {
+      "id": "b-c1",
+      "symptom": "보스 열광 9스택",
+      "action": "다음 카드는 방어막",
+      "recover": "맞았으면 회복 우선",
+      "evidence": "theory",
+      "sourceIds": ["src-infokr-boss", "src-own-rule"]
+    },
+    {
+      "id": "b-c2",
+      "symptom": "빙식 의도 표시",
+      "action": "「24」 딜 보류",
+      "recover": "질식되면 오지에로 딜",
+      "evidence": "theory",
+      "sourceIds": ["src-infokr-boss", "src-own-rule"]
+    },
+    {
+      "id": "b-c3",
+      "symptom": "체력바 1줄 소진",
+      "action": "면역 중 반격 쌓기",
+      "evidence": "theory",
+      "sourceIds": ["src-infokr-boss", "src-own-rule"]
+    },
+    {
+      "id": "b-c4",
+      "symptom": "초승달 홍류 의도",
+      "action": "명령 카드 먼저 소진",
+      "recover": "버린 뒤 드로우 카드",
+      "evidence": "theory",
+      "sourceIds": ["src-infokr-boss", "src-own-rule"]
+    }
+  ],
+  "openQuestions": [
+    "이 보스의 실제 클리어 기록이 없어 턴 카드는 모두 이론(theory)이다. 직접 깨 보고 맞는지 확인 필요",
+    "투자 하한(viabilityFloor)은 미검수 기본값 E0",
+    "포세 데이터를 아직 확보하지 못해 posseId를 비워 둠",
+    "오지에 비밀계약 세팅 출처가 없음",
+    "「24」 비밀계약(황야의 늑대)은 심해편 세팅에서 가져옴"
+  ]
+}

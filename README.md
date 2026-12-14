@@ -64,14 +64,14 @@
 
 | 역할 | 담당 | 하는 일 |
 | --- | --- | --- |
-| 방향·검수 | 저장소 소유자(@HooYoungJyeon) | 목표와 우선순위 결정, 실제 플레이 데이터 제공, 머지 전 최종 승인 |
-| 구현 | Claude Code | 이슈를 스펙으로 삼아 브랜치에서 구현, PR 제출 |
+| 방향·검수 | 저장소 소유자(@HooYoungJyeon) | 목표와 우선순위 결정, 실제 플레이 검수 |
+| 구현·머지 | Claude Code | 이슈를 스펙으로 구현, PR 제출, 설계 결정은 ADR로 기록, 조건 충족 시 머지 ([ADR-002](docs/decisions/ADR-002-autonomous-merge.md)) |
 | 검증·리뷰 | Pickle | PR 리뷰, 데이터 정합성·출처 표기 점검, 문서 최신성 유지, 이슈 정리 |
 
 **흐름**
 
 ```
-이슈(Issue) → 브랜치 → 구현 → PR → Pickle 검증 코멘트 → 소유자 승인 → main 머지
+이슈(Issue) → 브랜치 → 구현 → PR → CI 통과 + Pickle 리뷰 반영 → Claude Code가 main 머지
 ```
 
 - `main`은 항상 동작하는 상태로 유지합니다. 직접 푸시 대신 PR을 씁니다.
@@ -119,6 +119,7 @@ npm run dev        # http://localhost:3000
 | `npm run lint` | ESLint |
 | `npm run typecheck` | 라우트 타입 생성 후 `tsc --noEmit` (strict) |
 | `npm run format` / `format:check` | Prettier 적용 / 검사 |
+| `npm run validate:guides` | `data/`의 카탈로그·보스·덱 가이드를 스키마 + 참조 + 문구 린트 7종으로 검사 |
 | `npm test` | Vitest (`.gitignore`가 게임 아트·개인 기록을 실제로 막는지도 검사) |
 | `npm run check` | lint + typecheck + format:check + test 한 번에 |
 
@@ -130,7 +131,7 @@ PR과 `main` 푸시마다 GitHub Actions가 lint·typecheck·format·test·build
 
 - ✅ 저장소 재개설(공개) 및 제품 정의 — **PRD v0.2**(로스터·공개 집계 기반 답 중심, 결정 카드, 손입력 `%` 어드바이저)
 - ✅ 기술 스택 확정 및 스캐폴딩 — Next.js + TypeScript, 기록은 브라우저 로컬 저장, Vercel 배포 ([ADR-001](docs/decisions/ADR-001-stack.md))
-- ⬜ 덱 운용 가이드 데이터 모델 확정(이슈 #2)
+- ✅ 덱 운용 가이드 데이터 모델 확정(이슈 #2) — Zod 스키마, 린트 7종, 「산의 기생충」 × 덱 2개 수직 슬라이스 ([작성법](docs/guide-authoring.md))
 - ⬜ 덱 추천·유사 데이터 참조 로직(이슈 #3)
 - ⬜ 실시간 손입력 `%` 어드바이저
 

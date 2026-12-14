@@ -15,13 +15,15 @@
     "format": "prettier --write .",
     "format:check": "prettier --check .",
     "test": "vitest run",
+    "validate:guides": "tsx scripts/validate-guides.ts",
     "test:watch": "vitest",
-    "check": "npm run lint && npm run typecheck && npm run format:check && npm run test"
+    "check": "npm run lint && npm run typecheck && npm run format:check && npm run validate:guides && npm run test"
   },
   "dependencies": {
     "next": "^16.5.1",
     "react": "^19.3.1",
-    "react-dom": "^19.3.1"
+    "react-dom": "^19.3.1",
+    "zod": "^4.6.7"
   },
   "devDependencies": {
     "@testing-library/dom": "^10.4.2",
@@ -35,6 +37,7 @@
     "eslint-config-prettier": "^10.2.0",
     "jsdom": "^31.3.0",
     "prettier": "^3.10.2",
+    "tsx": "^4.23.16",
     "typescript": "^5.9.3",
     "vitest": "^5.1.2"
   }
