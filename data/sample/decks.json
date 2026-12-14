@@ -1,0 +1,10 @@
+[
+  {
+    "id": "sample-placeholder",
+    "name": "샘플 덱 (자리표시자)",
+    "winPlan": "화면 뼈대 확인용 가상 덱입니다. 실제 게임 데이터가 아닙니다.",
+    "members": ["각성체 A", "각성체 B", "각성체 C", "각성체 D"],
+    "evidence": "theory",
+    "updatedAt": "2026-12-14"
+  }
+]
