@@ -96,13 +96,39 @@
 ## 문서
 
 - [`docs/PRD.md`](docs/PRD.md) — 제품 정의, 데이터 모델 초안, 운용 순서 표기 규칙, 유사 데이터 참조 방식, 협업 규칙, 마일스톤
+- [`docs/decisions/ADR-001-stack.md`](docs/decisions/ADR-001-stack.md) — 기술 스택·기록 저장 위치·배포 결정
+
+---
+
+## 실행 방법
+
+필요한 것: Node.js 22 LTS(`.nvmrc`), npm.
+
+```bash
+git clone https://github.com/HooYoungJyeon/morimens_Deck.git
+cd morimens_Deck
+npm ci
+npm run dev        # http://localhost:3000
+```
+
+| 명령 | 하는 일 |
+| --- | --- |
+| `npm run dev` | 개발 서버 |
+| `npm run build` / `npm start` | 프로덕션 빌드 / 실행 |
+| `npm run lint` | ESLint |
+| `npm run typecheck` | 라우트 타입 생성 후 `tsc --noEmit` (strict) |
+| `npm run format` / `format:check` | Prettier 적용 / 검사 |
+| `npm test` | Vitest (`.gitignore`가 게임 아트·개인 기록을 실제로 막는지도 검사) |
+| `npm run check` | lint + typecheck + format:check + test 한 번에 |
+
+PR과 `main` 푸시마다 GitHub Actions가 lint·typecheck·format·test·build를 돌립니다.
 
 ---
 
 ## 현재 상태
 
 - ✅ 저장소 재개설(공개) 및 제품 정의(PRD v0.1)
-- ⬜ 기술 스택 확정 및 스캐폴딩
+- ✅ 기술 스택 확정 및 스캐폴딩 — Next.js + TypeScript, 기록은 브라우저 로컬 저장, Vercel 배포 ([ADR-001](docs/decisions/ADR-001-stack.md))
 - ⬜ 덱 운용 가이드 데이터 모델 확정
 - ⬜ 사용자 히스토리 기반 유사 덱 참조 로직
 

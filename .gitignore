@@ -65,3 +65,6 @@ pnpm-debug.log*
 ehthumbs.db
 Thumbs.db
 desktop.ini
+
+# next.js generated
+next-env.d.ts
