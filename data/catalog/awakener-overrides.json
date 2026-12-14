@@ -1,0 +1,37 @@
+{
+  "note": "손검수한 역할·시너지 태그. 여기 있는 각성체는 자동 추정 대신 이 값을 쓴다(이 프로젝트 작성, theory).",
+  "items": {
+    "tulu": {
+      "roles": ["main_dps"],
+      "synergyTags": ["tentacle", "madness"]
+    },
+    "tulu_godking": {
+      "roles": ["sub_dps", "madness_battery"],
+      "synergyTags": ["tentacle", "silver_key"]
+    },
+    "miryam": {
+      "roles": ["buffer", "madness_battery"],
+      "synergyTags": ["tentacle", "poison", "strength"]
+    },
+    "Murphy_Fauxborn": {
+      "roles": ["utility", "sub_dps"],
+      "synergyTags": ["tentacle", "draw", "silver_key"]
+    },
+    "24": {
+      "roles": ["main_dps"],
+      "synergyTags": ["crit", "pierce", "madness"]
+    },
+    "nautila": {
+      "roles": ["tank", "madness_battery"],
+      "synergyTags": ["shield", "counter"]
+    },
+    "ogier": {
+      "roles": ["debuffer", "sub_dps"],
+      "synergyTags": ["vulnerable", "strength", "shield"]
+    },
+    "tawil": {
+      "roles": ["utility"],
+      "synergyTags": ["silver_key", "card_copy", "strength"]
+    }
+  }
+}

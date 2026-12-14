@@ -1,0 +1,3430 @@
+{
+  "$meta": {
+    "source": "Morimens.Info.kr data/ (https://github.com/Morimenz-kr/Morimens.Info.kr, commit dd6a15a)",
+    "license": "CC BY-NC-SA 4.0",
+    "retrievedAt": "2026-12-14",
+    "transformNote": "character_effects.json의 스킬 이름·종류·비용을 옮기고, 효과 문장의 키워드로 태그를 자동으로 붙임(변경됨). 효과 원문·수치는 옮기지 않음."
+  },
+  "items": [
+    {
+      "id": "24-c1",
+      "ownerId": "24",
+      "nameKo": "타격",
+      "kind": "command",
+      "cost": 1,
+      "tags": ["attack", "madness"],
+      "tagsAuto": true
+    },
+    {
+      "id": "24-c2",
+      "ownerId": "24",
+      "nameKo": "방어",
+      "kind": "command",
+      "cost": 1,
+      "tags": ["madness", "shield"],
+      "tagsAuto": true
+    },
+    {
+      "id": "24-c3",
+      "ownerId": "24",
+      "nameKo": "이종 공생",
+      "kind": "command",
+      "cost": 2,
+      "tags": ["aoe", "attack", "madness"],
+      "tagsAuto": true
+    },
+    {
+      "id": "24-c4",
+      "ownerId": "24",
+      "nameKo": "혼돈의 절단",
+      "kind": "command",
+      "cost": 3,
+      "tags": ["attack", "multi_hit"],
+      "tagsAuto": true
+    },
+    {
+      "id": "24-c5",
+      "ownerId": "24",
+      "nameKo": "인격 조정",
+      "kind": "exalt",
+      "cost": 2,
+      "tags": ["attack", "buff", "madness"],
+      "tagsAuto": true
+    },
+    {
+      "id": "24-c6",
+      "ownerId": "24",
+      "nameKo": "뒤틀린 시체의 광연",
+      "kind": "burst",
+      "cost": null,
+      "tags": ["attack", "multi_hit", "pierce"],
+      "tagsAuto": true
+    },
+    {
+      "id": "nautila-c1",
+      "ownerId": "nautila",
+      "nameKo": "타격",
+      "kind": "command",
+      "cost": 1,
+      "tags": ["attack", "madness"],
+      "tagsAuto": true
+    },
+    {
+      "id": "nautila-c2",
+      "ownerId": "nautila",
+      "nameKo": "방어",
+      "kind": "command",
+      "cost": 1,
+      "tags": ["madness", "shield"],
+      "tagsAuto": true
+    },
+    {
+      "id": "nautila-c3",
+      "ownerId": "nautila",
+      "nameKo": "고열구역 출입금지",
+      "kind": "command",
+      "cost": 3,
+      "tags": ["buff", "shield"],
+      "tagsAuto": false
+    },
+    {
+      "id": "nautila-c4",
+      "ownerId": "nautila",
+      "nameKo": "단기 기억",
+      "kind": "command",
+      "cost": 1,
+      "tags": ["madness", "shield"],
+      "tagsAuto": false
+    },
+    {
+      "id": "nautila-c5",
+      "ownerId": "nautila",
+      "nameKo": "수리 전문가",
+      "kind": "exalt",
+      "cost": 2,
+      "tags": ["madness", "shield"],
+      "tagsAuto": true
+    },
+    {
+      "id": "nautila-c6",
+      "ownerId": "nautila",
+      "nameKo": "출전 준비 완료",
+      "kind": "burst",
+      "cost": null,
+      "tags": ["attack", "shield"],
+      "tagsAuto": false
+    },
+    {
+      "id": "nymphaea-c1",
+      "ownerId": "nymphaea",
+      "nameKo": "타격",
+      "kind": "command",
+      "cost": 1,
+      "tags": ["attack", "madness"],
+      "tagsAuto": true
+    },
+    {
+      "id": "nymphaea-c2",
+      "ownerId": "nymphaea",
+      "nameKo": "방어",
+      "kind": "command",
+      "cost": 1,
+      "tags": ["madness", "shield"],
+      "tagsAuto": true
+    },
+    {
+      "id": "nymphaea-c3",
+      "ownerId": "nymphaea",
+      "nameKo": "요동치는 밤물결",
+      "kind": "command",
+      "cost": 2,
+      "tags": ["attack"],
+      "tagsAuto": true
+    },
+    {
+      "id": "nymphaea-c4",
+      "ownerId": "nymphaea",
+      "nameKo": "장례의 종소리",
+      "kind": "command",
+      "cost": 3,
+      "tags": ["aoe", "debuff"],
+      "tagsAuto": true
+    },
+    {
+      "id": "nymphaea-c5",
+      "ownerId": "nymphaea",
+      "nameKo": "잊혀진 고난의 바다",
+      "kind": "exalt",
+      "cost": 1,
+      "tags": ["madness"],
+      "tagsAuto": true
+    },
+    {
+      "id": "nymphaea-c6",
+      "ownerId": "nymphaea",
+      "nameKo": "자아의 장례식",
+      "kind": "burst",
+      "cost": null,
+      "tags": ["aoe", "buff"],
+      "tagsAuto": true
+    },
+    {
+      "id": "ryker-c1",
+      "ownerId": "ryker",
+      "nameKo": "타격",
+      "kind": "command",
+      "cost": 1,
+      "tags": ["attack", "madness"],
+      "tagsAuto": true
+    },
+    {
+      "id": "ryker-c2",
+      "ownerId": "ryker",
+      "nameKo": "방어",
+      "kind": "command",
+      "cost": 1,
+      "tags": ["madness", "shield"],
+      "tagsAuto": true
+    },
+    {
+      "id": "ryker-c3",
+      "ownerId": "ryker",
+      "nameKo": "의외의 수확",
+      "kind": "command",
+      "cost": 1,
+      "tags": ["attack", "draw"],
+      "tagsAuto": true
+    },
+    {
+      "id": "ryker-c4",
+      "ownerId": "ryker",
+      "nameKo": "승부의 순간",
+      "kind": "command",
+      "cost": 2,
+      "tags": ["attack", "madness", "multi_hit"],
+      "tagsAuto": true
+    },
+    {
+      "id": "ryker-c5",
+      "ownerId": "ryker",
+      "nameKo": "최고의 운",
+      "kind": "exalt",
+      "cost": 2,
+      "tags": ["attack", "buff", "madness"],
+      "tagsAuto": true
+    },
+    {
+      "id": "ryker-c6",
+      "ownerId": "ryker",
+      "nameKo": "무모한 도박",
+      "kind": "burst",
+      "cost": null,
+      "tags": ["aoe", "attack", "buff", "draw"],
+      "tagsAuto": true
+    },
+    {
+      "id": "lily-c1",
+      "ownerId": "lily",
+      "nameKo": "타격",
+      "kind": "command",
+      "cost": 1,
+      "tags": ["attack", "madness"],
+      "tagsAuto": true
+    },
+    {
+      "id": "lily-c2",
+      "ownerId": "lily",
+      "nameKo": "방어",
+      "kind": "command",
+      "cost": 1,
+      "tags": ["madness", "shield"],
+      "tagsAuto": true
+    },
+    {
+      "id": "lily-c3",
+      "ownerId": "lily",
+      "nameKo": "보복의 일격",
+      "kind": "command",
+      "cost": 4,
+      "tags": ["attack"],
+      "tagsAuto": true
+    },
+    {
+      "id": "lily-c4",
+      "ownerId": "lily",
+      "nameKo": "금지된 검은 늪",
+      "kind": "command",
+      "cost": 2,
+      "tags": ["aoe", "shield"],
+      "tagsAuto": true
+    },
+    {
+      "id": "lily-c5",
+      "ownerId": "lily",
+      "nameKo": "점액 응집",
+      "kind": "exalt",
+      "cost": 2,
+      "tags": ["aoe", "madness", "shield"],
+      "tagsAuto": true
+    },
+    {
+      "id": "lily-c6",
+      "ownerId": "lily",
+      "nameKo": "시들지 않는 진흙 속의 꽃",
+      "kind": "burst",
+      "cost": null,
+      "tags": ["heal", "shield"],
+      "tagsAuto": true
+    },
+    {
+      "id": "mouchette-c1",
+      "ownerId": "mouchette",
+      "nameKo": "타격",
+      "kind": "command",
+      "cost": 1,
+      "tags": ["attack", "madness"],
+      "tagsAuto": true
+    },
+    {
+      "id": "mouchette-c2",
+      "ownerId": "mouchette",
+      "nameKo": "방어",
+      "kind": "command",
+      "cost": 1,
+      "tags": ["madness", "shield"],
+      "tagsAuto": true
+    },
+    {
+      "id": "mouchette-c3",
+      "ownerId": "mouchette",
+      "nameKo": "인간 폭발",
+      "kind": "command",
+      "cost": 1,
+      "tags": ["aoe", "attack", "multi_hit"],
+      "tagsAuto": true
+    },
+    {
+      "id": "mouchette-c4",
+      "ownerId": "mouchette",
+      "nameKo": "샤이닝☆크러시",
+      "kind": "command",
+      "cost": 3,
+      "tags": ["attack", "madness", "multi_hit"],
+      "tagsAuto": true
+    },
+    {
+      "id": "mouchette-c5",
+      "ownerId": "mouchette",
+      "nameKo": "무경의 잔재",
+      "kind": "exalt",
+      "cost": 2,
+      "tags": ["attack", "madness"],
+      "tagsAuto": true
+    },
+    {
+      "id": "mouchette-c6",
+      "ownerId": "mouchette",
+      "nameKo": "샤이닝☆토네이도",
+      "kind": "burst",
+      "cost": null,
+      "tags": ["aoe", "attack"],
+      "tagsAuto": true
+    },
+    {
+      "id": "vivian-c1",
+      "ownerId": "vivian",
+      "nameKo": "타격",
+      "kind": "command",
+      "cost": 1,
+      "tags": ["attack", "madness"],
+      "tagsAuto": true
+    },
+    {
+      "id": "vivian-c2",
+      "ownerId": "vivian",
+      "nameKo": "방어",
+      "kind": "command",
+      "cost": 1,
+      "tags": ["madness", "shield"],
+      "tagsAuto": true
+    },
+    {
+      "id": "vivian-c3",
+      "ownerId": "vivian",
+      "nameKo": "하늘에서 쏟아진 수프",
+      "kind": "command",
+      "cost": 2,
+      "tags": [],
+      "tagsAuto": true
+    },
+    {
+      "id": "vivian-c4",
+      "ownerId": "vivian",
+      "nameKo": "있는 거 아무거나",
+      "kind": "command",
+      "cost": 1,
+      "tags": ["madness"],
+      "tagsAuto": true
+    },
+    {
+      "id": "vivian-c5",
+      "ownerId": "vivian",
+      "nameKo": "양피지 두루마리",
+      "kind": "exalt",
+      "cost": 2,
+      "tags": ["draw", "madness"],
+      "tagsAuto": true
+    },
+    {
+      "id": "vivian-c6",
+      "ownerId": "vivian",
+      "nameKo": "황무지에 잠든 자",
+      "kind": "burst",
+      "cost": null,
+      "tags": ["buff", "heal"],
+      "tagsAuto": true
+    },
+    {
+      "id": "GOgier-c1",
+      "ownerId": "GOgier",
+      "nameKo": "타격",
+      "kind": "command",
+      "cost": 1,
+      "tags": ["attack", "madness"],
+      "tagsAuto": true
+    },
+    {
+      "id": "GOgier-c2",
+      "ownerId": "GOgier",
+      "nameKo": "방어",
+      "kind": "command",
+      "cost": 1,
+      "tags": ["madness", "shield"],
+      "tagsAuto": true
+    },
+    {
+      "id": "GOgier-c3",
+      "ownerId": "GOgier",
+      "nameKo": "죄로 물든 창끝",
+      "kind": "command",
+      "cost": 2,
+      "tags": ["attack", "buff"],
+      "tagsAuto": true
+    },
+    {
+      "id": "GOgier-c4",
+      "ownerId": "GOgier",
+      "nameKo": "끝없는 황야의 그림자",
+      "kind": "command",
+      "cost": "X",
+      "tags": ["buff"],
+      "tagsAuto": true
+    },
+    {
+      "id": "GOgier-c5",
+      "ownerId": "GOgier",
+      "nameKo": "몸을 방패 삼아",
+      "kind": "exalt",
+      "cost": 3,
+      "tags": ["attack", "draw", "madness", "shield"],
+      "tagsAuto": true
+    },
+    {
+      "id": "GOgier-c6",
+      "ownerId": "GOgier",
+      "nameKo": "시들지 않는 기사의 마음",
+      "kind": "burst",
+      "cost": null,
+      "tags": ["buff", "shield"],
+      "tagsAuto": true
+    },
+    {
+      "id": "alva-c1",
+      "ownerId": "alva",
+      "nameKo": "타격",
+      "kind": "command",
+      "cost": 1,
+      "tags": ["attack", "madness"],
+      "tagsAuto": true
+    },
+    {
+      "id": "alva-c2",
+      "ownerId": "alva",
+      "nameKo": "방어",
+      "kind": "command",
+      "cost": 1,
+      "tags": ["madness", "shield"],
+      "tagsAuto": true
+    },
+    {
+      "id": "alva-c3",
+      "ownerId": "alva",
+      "nameKo": "임전 태세",
+      "kind": "command",
+      "cost": 0,
+      "tags": ["cleanse", "shield"],
+      "tagsAuto": true
+    },
+    {
+      "id": "alva-c4",
+      "ownerId": "alva",
+      "nameKo": "심안의 칼날",
+      "kind": "command",
+      "cost": 3,
+      "tags": ["attack", "shield"],
+      "tagsAuto": true
+    },
+    {
+      "id": "alva-c5",
+      "ownerId": "alva",
+      "nameKo": "전장의 통찰",
+      "kind": "exalt",
+      "cost": 2,
+      "tags": ["attack", "madness", "shield"],
+      "tagsAuto": true
+    },
+    {
+      "id": "alva-c6",
+      "ownerId": "alva",
+      "nameKo": "무한한 정의",
+      "kind": "burst",
+      "cost": null,
+      "tags": ["aoe", "debuff", "draw", "shield"],
+      "tagsAuto": true
+    },
+    {
+      "id": "doll_inferno-c1",
+      "ownerId": "doll_inferno",
+      "nameKo": "타격",
+      "kind": "command",
+      "cost": 1,
+      "tags": ["attack", "madness"],
+      "tagsAuto": true
+    },
+    {
+      "id": "doll_inferno-c2",
+      "ownerId": "doll_inferno",
+      "nameKo": "방어",
+      "kind": "command",
+      "cost": 1,
+      "tags": ["madness", "shield"],
+      "tagsAuto": true
+    },
+    {
+      "id": "doll_inferno-c3",
+      "ownerId": "doll_inferno",
+      "nameKo": "자폭 개조",
+      "kind": "command",
+      "cost": 2,
+      "tags": ["aoe", "attack"],
+      "tagsAuto": true
+    },
+    {
+      "id": "doll_inferno-c4",
+      "ownerId": "doll_inferno",
+      "nameKo": "운명의 붕괴",
+      "kind": "command",
+      "cost": 3,
+      "tags": ["aoe", "heal", "madness"],
+      "tagsAuto": true
+    },
+    {
+      "id": "doll_inferno-c5",
+      "ownerId": "doll_inferno",
+      "nameKo": "영혼의 역병",
+      "kind": "exalt",
+      "cost": 2,
+      "tags": ["aoe", "heal", "madness"],
+      "tagsAuto": true
+    },
+    {
+      "id": "doll_inferno-c6",
+      "ownerId": "doll_inferno",
+      "nameKo": "종점, 진리와 심연의 문",
+      "kind": "burst",
+      "cost": null,
+      "tags": ["aoe", "attack", "draw", "madness", "multi_hit"],
+      "tagsAuto": true
+    },
+    {
+      "id": "lotan_cetarchon-c1",
+      "ownerId": "lotan_cetarchon",
+      "nameKo": "타격",
+      "kind": "command",
+      "cost": 1,
+      "tags": ["attack", "madness"],
+      "tagsAuto": true
+    },
+    {
+      "id": "lotan_cetarchon-c2",
+      "ownerId": "lotan_cetarchon",
+      "nameKo": "방어",
+      "kind": "command",
+      "cost": 1,
+      "tags": ["madness", "shield"],
+      "tagsAuto": true
+    },
+    {
+      "id": "lotan_cetarchon-c3",
+      "ownerId": "lotan_cetarchon",
+      "nameKo": "장검·낙",
+      "kind": "command",
+      "cost": 4,
+      "tags": ["aoe", "attack"],
+      "tagsAuto": true
+    },
+    {
+      "id": "lotan_cetarchon-c4",
+      "ownerId": "lotan_cetarchon",
+      "nameKo": "단검·식",
+      "kind": "command",
+      "cost": 2,
+      "tags": ["attack", "buff", "draw", "multi_hit"],
+      "tagsAuto": true
+    },
+    {
+      "id": "lotan_cetarchon-c5",
+      "ownerId": "lotan_cetarchon",
+      "nameKo": "고대 근원으로의 회귀",
+      "kind": "exalt",
+      "cost": 3,
+      "tags": ["attack", "madness"],
+      "tagsAuto": true
+    },
+    {
+      "id": "lotan_cetarchon-c6",
+      "ownerId": "lotan_cetarchon",
+      "nameKo": "경계를 베는 검",
+      "kind": "burst",
+      "cost": null,
+      "tags": ["attack", "madness"],
+      "tagsAuto": true
+    },
+    {
+      "id": "karen-c1",
+      "ownerId": "karen",
+      "nameKo": "타격",
+      "kind": "command",
+      "cost": 1,
+      "tags": ["attack", "madness"],
+      "tagsAuto": true
+    },
+    {
+      "id": "karen-c2",
+      "ownerId": "karen",
+      "nameKo": "방어",
+      "kind": "command",
+      "cost": 1,
+      "tags": ["madness", "shield"],
+      "tagsAuto": true
+    },
+    {
+      "id": "karen-c3",
+      "ownerId": "karen",
+      "nameKo": "개구리 스튜",
+      "kind": "command",
+      "cost": 3,
+      "tags": ["aoe", "debuff", "heal"],
+      "tagsAuto": true
+    },
+    {
+      "id": "karen-c4",
+      "ownerId": "karen",
+      "nameKo": "은밀한 헌신",
+      "kind": "command",
+      "cost": 0,
+      "tags": ["heal", "multi_hit", "shield"],
+      "tagsAuto": true
+    },
+    {
+      "id": "karen-c5",
+      "ownerId": "karen",
+      "nameKo": "상현달의 춤",
+      "kind": "exalt",
+      "cost": 2,
+      "tags": ["aoe", "heal", "madness"],
+      "tagsAuto": true
+    },
+    {
+      "id": "karen-c6",
+      "ownerId": "karen",
+      "nameKo": "손님, 천천히 드세요!",
+      "kind": "burst",
+      "cost": null,
+      "tags": ["aoe", "heal"],
+      "tagsAuto": true
+    },
+    {
+      "id": "kathigu-ra-c1",
+      "ownerId": "kathigu-ra",
+      "nameKo": "타격",
+      "kind": "command",
+      "cost": 1,
+      "tags": ["attack", "madness"],
+      "tagsAuto": true
+    },
+    {
+      "id": "kathigu-ra-c2",
+      "ownerId": "kathigu-ra",
+      "nameKo": "방어",
+      "kind": "command",
+      "cost": 1,
+      "tags": ["madness", "shield"],
+      "tagsAuto": true
+    },
+    {
+      "id": "kathigu-ra-c3",
+      "ownerId": "kathigu-ra",
+      "nameKo": "테라 플레어",
+      "kind": "command",
+      "cost": 2,
+      "tags": ["aoe", "attack"],
+      "tagsAuto": true
+    },
+    {
+      "id": "kathigu-ra-c4",
+      "ownerId": "kathigu-ra",
+      "nameKo": "마지막 총성",
+      "kind": "command",
+      "cost": 2,
+      "tags": ["attack", "buff", "multi_hit"],
+      "tagsAuto": true
+    },
+    {
+      "id": "kathigu-ra-c5",
+      "ownerId": "kathigu-ra",
+      "nameKo": "다시 타오르는 업화",
+      "kind": "exalt",
+      "cost": 2,
+      "tags": ["madness"],
+      "tagsAuto": true
+    },
+    {
+      "id": "kathigu-ra-c6",
+      "ownerId": "kathigu-ra",
+      "nameKo": "세계를 태우는 폭염",
+      "kind": "burst",
+      "cost": null,
+      "tags": ["aoe", "attack", "draw", "pierce"],
+      "tagsAuto": true
+    },
+    {
+      "id": "tawil-c1",
+      "ownerId": "tawil",
+      "nameKo": "타격",
+      "kind": "command",
+      "cost": 1,
+      "tags": ["attack", "madness"],
+      "tagsAuto": true
+    },
+    {
+      "id": "tawil-c2",
+      "ownerId": "tawil",
+      "nameKo": "방어",
+      "kind": "command",
+      "cost": 1,
+      "tags": ["madness", "shield"],
+      "tagsAuto": true
+    },
+    {
+      "id": "tawil-c3",
+      "ownerId": "tawil",
+      "nameKo": "만물을 꿰뚫는 이치",
+      "kind": "command",
+      "cost": null,
+      "tags": ["madness"],
+      "tagsAuto": false
+    },
+    {
+      "id": "tawil-c4",
+      "ownerId": "tawil",
+      "nameKo": "시공을 가르는 날개",
+      "kind": "command",
+      "cost": 2,
+      "tags": ["buff"],
+      "tagsAuto": false
+    },
+    {
+      "id": "tawil-c5",
+      "ownerId": "tawil",
+      "nameKo": "은빛 열쇠의 문",
+      "kind": "exalt",
+      "cost": 1,
+      "tags": ["madness"],
+      "tagsAuto": true
+    },
+    {
+      "id": "tawil-c6",
+      "ownerId": "tawil",
+      "nameKo": "만물귀일",
+      "kind": "burst",
+      "cost": null,
+      "tags": ["buff", "draw"],
+      "tagsAuto": false
+    },
+    {
+      "id": "pandia-c1",
+      "ownerId": "pandia",
+      "nameKo": "타격",
+      "kind": "command",
+      "cost": 1,
+      "tags": ["attack", "madness"],
+      "tagsAuto": true
+    },
+    {
+      "id": "pandia-c2",
+      "ownerId": "pandia",
+      "nameKo": "방어",
+      "kind": "command",
+      "cost": 1,
+      "tags": ["madness", "shield"],
+      "tagsAuto": true
+    },
+    {
+      "id": "pandia-c3",
+      "ownerId": "pandia",
+      "nameKo": "광기의 채찍",
+      "kind": "command",
+      "cost": 3,
+      "tags": ["attack", "multi_hit"],
+      "tagsAuto": true
+    },
+    {
+      "id": "pandia-c4",
+      "ownerId": "pandia",
+      "nameKo": "뜨거운 밀랍의 욕망",
+      "kind": "command",
+      "cost": 2,
+      "tags": ["aoe"],
+      "tagsAuto": true
+    },
+    {
+      "id": "pandia-c5",
+      "ownerId": "pandia",
+      "nameKo": "기브 앤 테이크",
+      "kind": "exalt",
+      "cost": 2,
+      "tags": ["attack", "madness"],
+      "tagsAuto": true
+    },
+    {
+      "id": "pandia-c6",
+      "ownerId": "pandia",
+      "nameKo": "꿀빛 비극의 환상",
+      "kind": "burst",
+      "cost": null,
+      "tags": ["aoe", "buff", "multi_hit"],
+      "tagsAuto": true
+    },
+    {
+      "id": "hameln-c1",
+      "ownerId": "hameln",
+      "nameKo": "타격",
+      "kind": "command",
+      "cost": 1,
+      "tags": ["attack", "madness"],
+      "tagsAuto": true
+    },
+    {
+      "id": "hameln-c2",
+      "ownerId": "hameln",
+      "nameKo": "방어",
+      "kind": "command",
+      "cost": 1,
+      "tags": ["madness", "shield"],
+      "tagsAuto": true
+    },
+    {
+      "id": "hameln-c3",
+      "ownerId": "hameln",
+      "nameKo": "영혼의 서곡",
+      "kind": "command",
+      "cost": 3,
+      "tags": ["attack", "multi_hit", "pierce"],
+      "tagsAuto": true
+    },
+    {
+      "id": "hameln-c4",
+      "ownerId": "hameln",
+      "nameKo": "추억의 회전곡",
+      "kind": "command",
+      "cost": 3,
+      "tags": ["buff", "draw"],
+      "tagsAuto": true
+    },
+    {
+      "id": "hameln-c5",
+      "ownerId": "hameln",
+      "nameKo": "칭송받아 마땅한 곡",
+      "kind": "exalt",
+      "cost": 3,
+      "tags": ["madness"],
+      "tagsAuto": true
+    },
+    {
+      "id": "hameln-c6",
+      "ownerId": "hameln",
+      "nameKo": "원초의 음률",
+      "kind": "burst",
+      "cost": null,
+      "tags": ["attack", "multi_hit", "pierce"],
+      "tagsAuto": true
+    },
+    {
+      "id": "ramona_timeworn-c1",
+      "ownerId": "ramona_timeworn",
+      "nameKo": "타격",
+      "kind": "command",
+      "cost": 1,
+      "tags": ["attack", "madness", "multi_hit"],
+      "tagsAuto": true
+    },
+    {
+      "id": "ramona_timeworn-c2",
+      "ownerId": "ramona_timeworn",
+      "nameKo": "방어",
+      "kind": "command",
+      "cost": 1,
+      "tags": ["aoe", "draw", "madness", "shield"],
+      "tagsAuto": true
+    },
+    {
+      "id": "ramona_timeworn-c3",
+      "ownerId": "ramona_timeworn",
+      "nameKo": "운명의 검",
+      "kind": "command",
+      "cost": 3,
+      "tags": ["attack", "energy"],
+      "tagsAuto": true
+    },
+    {
+      "id": "ramona_timeworn-c4",
+      "ownerId": "ramona_timeworn",
+      "nameKo": "초월의 눈",
+      "kind": "command",
+      "cost": 2,
+      "tags": ["buff", "draw"],
+      "tagsAuto": true
+    },
+    {
+      "id": "ramona_timeworn-c5",
+      "ownerId": "ramona_timeworn",
+      "nameKo": "엔트로피 역전",
+      "kind": "exalt",
+      "cost": 3,
+      "tags": ["madness", "multi_hit"],
+      "tagsAuto": true
+    },
+    {
+      "id": "ramona_timeworn-c6",
+      "ownerId": "ramona_timeworn",
+      "nameKo": "패러독스 수렴",
+      "kind": "burst",
+      "cost": null,
+      "tags": ["draw"],
+      "tagsAuto": true
+    },
+    {
+      "id": "goliath-c1",
+      "ownerId": "goliath",
+      "nameKo": "타격",
+      "kind": "command",
+      "cost": 1,
+      "tags": ["attack", "madness"],
+      "tagsAuto": true
+    },
+    {
+      "id": "goliath-c2",
+      "ownerId": "goliath",
+      "nameKo": "방어",
+      "kind": "command",
+      "cost": 1,
+      "tags": ["madness", "shield"],
+      "tagsAuto": true
+    },
+    {
+      "id": "goliath-c3",
+      "ownerId": "goliath",
+      "nameKo": "참수의 일격",
+      "kind": "command",
+      "cost": 3,
+      "tags": ["attack"],
+      "tagsAuto": true
+    },
+    {
+      "id": "goliath-c4",
+      "ownerId": "goliath",
+      "nameKo": "강자의 법칙",
+      "kind": "command",
+      "cost": 1,
+      "tags": ["aoe", "buff"],
+      "tagsAuto": true
+    },
+    {
+      "id": "goliath-c5",
+      "ownerId": "goliath",
+      "nameKo": "복수 예고",
+      "kind": "exalt",
+      "cost": 3,
+      "tags": ["attack", "buff", "madness"],
+      "tagsAuto": true
+    },
+    {
+      "id": "goliath-c6",
+      "ownerId": "goliath",
+      "nameKo": "해연의 힘",
+      "kind": "burst",
+      "cost": null,
+      "tags": ["attack", "buff"],
+      "tagsAuto": true
+    },
+    {
+      "id": "murphy-c1",
+      "ownerId": "murphy",
+      "nameKo": "타격",
+      "kind": "command",
+      "cost": 1,
+      "tags": ["attack", "madness"],
+      "tagsAuto": true
+    },
+    {
+      "id": "murphy-c2",
+      "ownerId": "murphy",
+      "nameKo": "방어",
+      "kind": "command",
+      "cost": 1,
+      "tags": ["madness", "shield"],
+      "tagsAuto": true
+    },
+    {
+      "id": "murphy-c3",
+      "ownerId": "murphy",
+      "nameKo": "레무리아의 역류",
+      "kind": "command",
+      "cost": 3,
+      "tags": ["aoe", "attack", "debuff"],
+      "tagsAuto": true
+    },
+    {
+      "id": "murphy-c4",
+      "ownerId": "murphy",
+      "nameKo": "성녀의 탄생",
+      "kind": "command",
+      "cost": 0,
+      "tags": ["attack", "energy", "shield"],
+      "tagsAuto": true
+    },
+    {
+      "id": "murphy-c5",
+      "ownerId": "murphy",
+      "nameKo": "만들어진 존재",
+      "kind": "exalt",
+      "cost": 3,
+      "tags": ["madness", "multi_hit"],
+      "tagsAuto": true
+    },
+    {
+      "id": "murphy-c6",
+      "ownerId": "murphy",
+      "nameKo": "망상의 계승자",
+      "kind": "burst",
+      "cost": null,
+      "tags": ["aoe", "attack", "shield"],
+      "tagsAuto": true
+    },
+    {
+      "id": "vortice-c1",
+      "ownerId": "vortice",
+      "nameKo": "타격",
+      "kind": "command",
+      "cost": 1,
+      "tags": ["attack", "madness"],
+      "tagsAuto": true
+    },
+    {
+      "id": "vortice-c2",
+      "ownerId": "vortice",
+      "nameKo": "방어",
+      "kind": "command",
+      "cost": 1,
+      "tags": ["madness", "shield"],
+      "tagsAuto": true
+    },
+    {
+      "id": "vortice-c3",
+      "ownerId": "vortice",
+      "nameKo": "차지!",
+      "kind": "command",
+      "cost": 3,
+      "tags": ["buff", "madness"],
+      "tagsAuto": true
+    },
+    {
+      "id": "vortice-c4",
+      "ownerId": "vortice",
+      "nameKo": "장전!",
+      "kind": "command",
+      "cost": 2,
+      "tags": ["multi_hit"],
+      "tagsAuto": true
+    },
+    {
+      "id": "vortice-c5",
+      "ownerId": "vortice",
+      "nameKo": "소용돌이 왔어!",
+      "kind": "exalt",
+      "cost": 2,
+      "tags": ["attack", "draw", "madness", "multi_hit"],
+      "tagsAuto": true
+    },
+    {
+      "id": "vortice-c6",
+      "ownerId": "vortice",
+      "nameKo": "심연! 소용돌이! 대포!",
+      "kind": "burst",
+      "cost": null,
+      "tags": ["aoe", "attack", "buff", "cleanse", "madness"],
+      "tagsAuto": true
+    },
+    {
+      "id": "miryam-c1",
+      "ownerId": "miryam",
+      "nameKo": "타격",
+      "kind": "command",
+      "cost": 1,
+      "tags": ["attack", "madness"],
+      "tagsAuto": true
+    },
+    {
+      "id": "miryam-c2",
+      "ownerId": "miryam",
+      "nameKo": "방어",
+      "kind": "command",
+      "cost": 1,
+      "tags": ["aoe", "madness", "shield"],
+      "tagsAuto": true
+    },
+    {
+      "id": "miryam-c3",
+      "ownerId": "miryam",
+      "nameKo": "무상의 제례",
+      "kind": "command",
+      "cost": 2,
+      "tags": ["attack", "buff"],
+      "tagsAuto": false
+    },
+    {
+      "id": "miryam-c4",
+      "ownerId": "miryam",
+      "nameKo": "선택받은 자",
+      "kind": "command",
+      "cost": 3,
+      "tags": ["madness"],
+      "tagsAuto": false
+    },
+    {
+      "id": "miryam-c5",
+      "ownerId": "miryam",
+      "nameKo": "신앙의 증거",
+      "kind": "exalt",
+      "cost": 3,
+      "tags": ["aoe", "buff", "debuff", "madness"],
+      "tagsAuto": true
+    },
+    {
+      "id": "miryam-c6",
+      "ownerId": "miryam",
+      "nameKo": "깊은 심연에 기도를",
+      "kind": "burst",
+      "cost": null,
+      "tags": ["aoe", "attack", "buff", "madness"],
+      "tagsAuto": true
+    },
+    {
+      "id": "sanga-c1",
+      "ownerId": "sanga",
+      "nameKo": "타격",
+      "kind": "command",
+      "cost": 1,
+      "tags": ["attack", "madness"],
+      "tagsAuto": true
+    },
+    {
+      "id": "sanga-c2",
+      "ownerId": "sanga",
+      "nameKo": "방어",
+      "kind": "command",
+      "cost": 1,
+      "tags": ["madness", "shield"],
+      "tagsAuto": true
+    },
+    {
+      "id": "sanga-c3",
+      "ownerId": "sanga",
+      "nameKo": "미적 연민",
+      "kind": "command",
+      "cost": 4,
+      "tags": ["madness", "shield"],
+      "tagsAuto": true
+    },
+    {
+      "id": "sanga-c4",
+      "ownerId": "sanga",
+      "nameKo": "폐쇄적 창작",
+      "kind": "command",
+      "cost": 2,
+      "tags": ["cleanse", "shield"],
+      "tagsAuto": true
+    },
+    {
+      "id": "sanga-c5",
+      "ownerId": "sanga",
+      "nameKo": "무아의 경지",
+      "kind": "exalt",
+      "cost": 2,
+      "tags": ["attack", "madness", "shield"],
+      "tagsAuto": true
+    },
+    {
+      "id": "sanga-c6",
+      "ownerId": "sanga",
+      "nameKo": "잊혀진 예술",
+      "kind": "burst",
+      "cost": null,
+      "tags": ["aoe", "attack", "buff", "shield"],
+      "tagsAuto": true
+    },
+    {
+      "id": "celeste-c1",
+      "ownerId": "celeste",
+      "nameKo": "타격",
+      "kind": "command",
+      "cost": 1,
+      "tags": ["attack", "madness"],
+      "tagsAuto": true
+    },
+    {
+      "id": "celeste-c2",
+      "ownerId": "celeste",
+      "nameKo": "방어",
+      "kind": "command",
+      "cost": 1,
+      "tags": ["madness", "shield"],
+      "tagsAuto": true
+    },
+    {
+      "id": "celeste-c3",
+      "ownerId": "celeste",
+      "nameKo": "순백의 꿈",
+      "kind": "command",
+      "cost": 0,
+      "tags": ["energy", "heal"],
+      "tagsAuto": true
+    },
+    {
+      "id": "celeste-c4",
+      "ownerId": "celeste",
+      "nameKo": "영원한 환영",
+      "kind": "command",
+      "cost": 3,
+      "tags": ["aoe", "attack", "debuff", "heal"],
+      "tagsAuto": true
+    },
+    {
+      "id": "celeste-c5",
+      "ownerId": "celeste",
+      "nameKo": "보호의 힘",
+      "kind": "exalt",
+      "cost": 1,
+      "tags": ["attack", "heal", "madness"],
+      "tagsAuto": true
+    },
+    {
+      "id": "celeste-c6",
+      "ownerId": "celeste",
+      "nameKo": "불멸의 극락조",
+      "kind": "burst",
+      "cost": null,
+      "tags": ["attack", "cleanse", "energy", "heal"],
+      "tagsAuto": true
+    },
+    {
+      "id": "tulu_godking-c1",
+      "ownerId": "tulu_godking",
+      "nameKo": "타격",
+      "kind": "command",
+      "cost": 2,
+      "tags": ["aoe", "attack", "debuff", "madness"],
+      "tagsAuto": true
+    },
+    {
+      "id": "tulu_godking-c2",
+      "ownerId": "tulu_godking",
+      "nameKo": "방어",
+      "kind": "command",
+      "cost": 2,
+      "tags": ["aoe", "debuff", "madness", "shield"],
+      "tagsAuto": true
+    },
+    {
+      "id": "tulu_godking-c3",
+      "ownerId": "tulu_godking",
+      "nameKo": "불멸의 비문",
+      "kind": "command",
+      "cost": 3,
+      "tags": ["energy", "shield"],
+      "tagsAuto": false
+    },
+    {
+      "id": "tulu_godking-c4",
+      "ownerId": "tulu_godking",
+      "nameKo": "옛 신의 칙령",
+      "kind": "command",
+      "cost": 5,
+      "tags": ["aoe", "attack", "madness"],
+      "tagsAuto": false
+    },
+    {
+      "id": "tulu_godking-c5",
+      "ownerId": "tulu_godking",
+      "nameKo": "옥좌에 군림하다",
+      "kind": "exalt",
+      "cost": 5,
+      "tags": ["madness"],
+      "tagsAuto": true
+    },
+    {
+      "id": "tulu_godking-c6",
+      "ownerId": "tulu_godking",
+      "nameKo": "세상을 뒤덮는 광란의 파도",
+      "kind": "burst",
+      "cost": null,
+      "tags": ["attack", "multi_hit"],
+      "tagsAuto": false
+    },
+    {
+      "id": "aurita-c1",
+      "ownerId": "aurita",
+      "nameKo": "타격",
+      "kind": "command",
+      "cost": 1,
+      "tags": ["attack", "madness"],
+      "tagsAuto": true
+    },
+    {
+      "id": "aurita-c2",
+      "ownerId": "aurita",
+      "nameKo": "방어",
+      "kind": "command",
+      "cost": 1,
+      "tags": ["madness", "shield"],
+      "tagsAuto": true
+    },
+    {
+      "id": "aurita-c3",
+      "ownerId": "aurita",
+      "nameKo": "선체 분열",
+      "kind": "command",
+      "cost": 0,
+      "tags": ["attack", "madness"],
+      "tagsAuto": true
+    },
+    {
+      "id": "aurita-c4",
+      "ownerId": "aurita",
+      "nameKo": "동료의 힘",
+      "kind": "command",
+      "cost": 2,
+      "tags": ["draw"],
+      "tagsAuto": true
+    },
+    {
+      "id": "aurita-c5",
+      "ownerId": "aurita",
+      "nameKo": "자가 증식",
+      "kind": "exalt",
+      "cost": 3,
+      "tags": ["attack", "madness"],
+      "tagsAuto": true
+    },
+    {
+      "id": "aurita-c6",
+      "ownerId": "aurita",
+      "nameKo": "소란스러운 바다",
+      "kind": "burst",
+      "cost": null,
+      "tags": ["attack", "draw"],
+      "tagsAuto": true
+    },
+    {
+      "id": "caecus-c1",
+      "ownerId": "caecus",
+      "nameKo": "타격",
+      "kind": "command",
+      "cost": 1,
+      "tags": ["attack", "madness"],
+      "tagsAuto": true
+    },
+    {
+      "id": "caecus-c2",
+      "ownerId": "caecus",
+      "nameKo": "방어",
+      "kind": "command",
+      "cost": 1,
+      "tags": ["madness", "shield"],
+      "tagsAuto": true
+    },
+    {
+      "id": "caecus-c3",
+      "ownerId": "caecus",
+      "nameKo": "역린의 수호",
+      "kind": "command",
+      "cost": 3,
+      "tags": ["attack", "buff", "shield"],
+      "tagsAuto": true
+    },
+    {
+      "id": "caecus-c4",
+      "ownerId": "caecus",
+      "nameKo": "파쇄의 장창",
+      "kind": "command",
+      "cost": 2,
+      "tags": ["attack"],
+      "tagsAuto": true
+    },
+    {
+      "id": "caecus-c5",
+      "ownerId": "caecus",
+      "nameKo": "변형의 육체",
+      "kind": "exalt",
+      "cost": 2,
+      "tags": ["heal", "madness"],
+      "tagsAuto": true
+    },
+    {
+      "id": "caecus-c6",
+      "ownerId": "caecus",
+      "nameKo": "이단의 혈통",
+      "kind": "burst",
+      "cost": null,
+      "tags": ["aoe", "attack", "cleanse", "debuff", "heal"],
+      "tagsAuto": true
+    },
+    {
+      "id": "coporsant-c1",
+      "ownerId": "coporsant",
+      "nameKo": "타격",
+      "kind": "command",
+      "cost": 1,
+      "tags": ["attack", "madness"],
+      "tagsAuto": true
+    },
+    {
+      "id": "coporsant-c2",
+      "ownerId": "coporsant",
+      "nameKo": "방어",
+      "kind": "command",
+      "cost": 1,
+      "tags": ["madness", "shield"],
+      "tagsAuto": true
+    },
+    {
+      "id": "coporsant-c3",
+      "ownerId": "coporsant",
+      "nameKo": "징벌의 천둥",
+      "kind": "command",
+      "cost": 4,
+      "tags": ["attack", "draw", "multi_hit"],
+      "tagsAuto": true
+    },
+    {
+      "id": "coporsant-c4",
+      "ownerId": "coporsant",
+      "nameKo": "혼돈의 깃발 신호",
+      "kind": "command",
+      "cost": 2,
+      "tags": ["madness"],
+      "tagsAuto": true
+    },
+    {
+      "id": "coporsant-c5",
+      "ownerId": "coporsant",
+      "nameKo": "먼 바다에서의 침몰",
+      "kind": "exalt",
+      "cost": 1,
+      "tags": ["madness", "shield"],
+      "tagsAuto": true
+    },
+    {
+      "id": "coporsant-c6",
+      "ownerId": "coporsant",
+      "nameKo": "심해를 비추는 인도",
+      "kind": "burst",
+      "cost": null,
+      "tags": ["draw", "shield"],
+      "tagsAuto": true
+    },
+    {
+      "id": "Murphy_Fauxborn-c1",
+      "ownerId": "Murphy_Fauxborn",
+      "nameKo": "타격",
+      "kind": "command",
+      "cost": 1,
+      "tags": ["attack", "madness"],
+      "tagsAuto": true
+    },
+    {
+      "id": "Murphy_Fauxborn-c2",
+      "ownerId": "Murphy_Fauxborn",
+      "nameKo": "방어",
+      "kind": "command",
+      "cost": 1,
+      "tags": ["madness", "shield"],
+      "tagsAuto": true
+    },
+    {
+      "id": "Murphy_Fauxborn-c3",
+      "ownerId": "Murphy_Fauxborn",
+      "nameKo": "레무리아의 왈츠",
+      "kind": "command",
+      "cost": 3,
+      "tags": ["attack", "multi_hit", "shield"],
+      "tagsAuto": false
+    },
+    {
+      "id": "Murphy_Fauxborn-c4",
+      "ownerId": "Murphy_Fauxborn",
+      "nameKo": "심해의 성가",
+      "kind": "command",
+      "cost": 0,
+      "tags": ["draw", "energy"],
+      "tagsAuto": true
+    },
+    {
+      "id": "Murphy_Fauxborn-c5",
+      "ownerId": "Murphy_Fauxborn",
+      "nameKo": "바다의 성례",
+      "kind": "exalt",
+      "cost": 2,
+      "tags": ["attack", "madness"],
+      "tagsAuto": true
+    },
+    {
+      "id": "Murphy_Fauxborn-c6",
+      "ownerId": "Murphy_Fauxborn",
+      "nameKo": "허망의 왕녀",
+      "kind": "burst",
+      "cost": null,
+      "tags": ["aoe", "attack", "multi_hit", "shield"],
+      "tagsAuto": true
+    },
+    {
+      "id": "tulu-c1",
+      "ownerId": "tulu",
+      "nameKo": "타격",
+      "kind": "command",
+      "cost": 1,
+      "tags": ["attack", "madness"],
+      "tagsAuto": true
+    },
+    {
+      "id": "tulu-c2",
+      "ownerId": "tulu",
+      "nameKo": "방어",
+      "kind": "command",
+      "cost": 1,
+      "tags": ["madness", "shield"],
+      "tagsAuto": true
+    },
+    {
+      "id": "tulu-c3",
+      "ownerId": "tulu",
+      "nameKo": "심연의 호령",
+      "kind": "command",
+      "cost": 4,
+      "tags": ["aoe", "attack", "pierce"],
+      "tagsAuto": false
+    },
+    {
+      "id": "tulu-c4",
+      "ownerId": "tulu",
+      "nameKo": "레무리아의 재림",
+      "kind": "command",
+      "cost": 3,
+      "tags": ["buff", "cleanse", "debuff"],
+      "tagsAuto": false
+    },
+    {
+      "id": "tulu-c5",
+      "ownerId": "tulu",
+      "nameKo": "불멸의 위엄",
+      "kind": "exalt",
+      "cost": 3,
+      "tags": ["buff", "madness"],
+      "tagsAuto": false
+    },
+    {
+      "id": "tulu-c6",
+      "ownerId": "tulu",
+      "nameKo": "별들이 교차하는 순간",
+      "kind": "burst",
+      "cost": null,
+      "tags": ["buff"],
+      "tagsAuto": false
+    },
+    {
+      "id": "faros-c1",
+      "ownerId": "faros",
+      "nameKo": "타격",
+      "kind": "command",
+      "cost": 1,
+      "tags": ["attack", "madness"],
+      "tagsAuto": true
+    },
+    {
+      "id": "faros-c2",
+      "ownerId": "faros",
+      "nameKo": "방어",
+      "kind": "command",
+      "cost": 1,
+      "tags": ["madness", "shield"],
+      "tagsAuto": true
+    },
+    {
+      "id": "faros-c3",
+      "ownerId": "faros",
+      "nameKo": "광열의 바다",
+      "kind": "command",
+      "cost": 2,
+      "tags": ["attack"],
+      "tagsAuto": true
+    },
+    {
+      "id": "faros-c4",
+      "ownerId": "faros",
+      "nameKo": "깊은 암류",
+      "kind": "command",
+      "cost": 1,
+      "tags": ["aoe", "attack"],
+      "tagsAuto": true
+    },
+    {
+      "id": "faros-c5",
+      "ownerId": "faros",
+      "nameKo": "잊혀진 집념",
+      "kind": "exalt",
+      "cost": 2,
+      "tags": ["aoe", "draw", "madness", "multi_hit"],
+      "tagsAuto": true
+    },
+    {
+      "id": "faros-c6",
+      "ownerId": "faros",
+      "nameKo": "잃어버린 고대의 도시",
+      "kind": "burst",
+      "cost": null,
+      "tags": ["cleanse", "debuff", "draw", "shield"],
+      "tagsAuto": true
+    },
+    {
+      "id": "pontos-c1",
+      "ownerId": "pontos",
+      "nameKo": "타격",
+      "kind": "command",
+      "cost": 1,
+      "tags": ["attack", "madness"],
+      "tagsAuto": true
+    },
+    {
+      "id": "pontos-c2",
+      "ownerId": "pontos",
+      "nameKo": "방어",
+      "kind": "command",
+      "cost": 1,
+      "tags": ["madness", "shield"],
+      "tagsAuto": true
+    },
+    {
+      "id": "pontos-c3",
+      "ownerId": "pontos",
+      "nameKo": "요마 습격",
+      "kind": "command",
+      "cost": "X",
+      "tags": ["aoe", "attack", "madness"],
+      "tagsAuto": true
+    },
+    {
+      "id": "pontos-c4",
+      "ownerId": "pontos",
+      "nameKo": "건트지기의 호각",
+      "kind": "command",
+      "cost": 2,
+      "tags": ["draw", "shield"],
+      "tagsAuto": true
+    },
+    {
+      "id": "pontos-c5",
+      "ownerId": "pontos",
+      "nameKo": "심연의 분노",
+      "kind": "exalt",
+      "cost": 3,
+      "tags": ["buff", "debuff", "madness", "multi_hit"],
+      "tagsAuto": true
+    },
+    {
+      "id": "pontos-c6",
+      "ownerId": "pontos",
+      "nameKo": "끝없는 사냥",
+      "kind": "burst",
+      "cost": null,
+      "tags": ["aoe", "attack", "cleanse", "debuff"],
+      "tagsAuto": true
+    },
+    {
+      "id": "doresain-c1",
+      "ownerId": "doresain",
+      "nameKo": "타격",
+      "kind": "command",
+      "cost": 1,
+      "tags": ["attack", "madness"],
+      "tagsAuto": true
+    },
+    {
+      "id": "doresain-c2",
+      "ownerId": "doresain",
+      "nameKo": "방어",
+      "kind": "command",
+      "cost": 1,
+      "tags": ["madness", "shield"],
+      "tagsAuto": true
+    },
+    {
+      "id": "doresain-c3",
+      "ownerId": "doresain",
+      "nameKo": "유골 제사",
+      "kind": "command",
+      "cost": 3,
+      "tags": ["attack", "buff"],
+      "tagsAuto": true
+    },
+    {
+      "id": "doresain-c4",
+      "ownerId": "doresain",
+      "nameKo": "저승의 길",
+      "kind": "command",
+      "cost": 1,
+      "tags": ["aoe", "attack", "debuff"],
+      "tagsAuto": true
+    },
+    {
+      "id": "doresain-c5",
+      "ownerId": "doresain",
+      "nameKo": "궁전의 초대장",
+      "kind": "exalt",
+      "cost": 3,
+      "tags": ["aoe", "attack", "buff", "madness"],
+      "tagsAuto": true
+    },
+    {
+      "id": "doresain-c6",
+      "ownerId": "doresain",
+      "nameKo": "생령의 성찬",
+      "kind": "burst",
+      "cost": null,
+      "tags": ["attack", "heal", "madness"],
+      "tagsAuto": true
+    },
+    {
+      "id": "leigh-c1",
+      "ownerId": "leigh",
+      "nameKo": "타격",
+      "kind": "command",
+      "cost": 1,
+      "tags": ["attack", "madness"],
+      "tagsAuto": true
+    },
+    {
+      "id": "leigh-c2",
+      "ownerId": "leigh",
+      "nameKo": "방어",
+      "kind": "command",
+      "cost": 1,
+      "tags": ["madness", "shield"],
+      "tagsAuto": true
+    },
+    {
+      "id": "leigh-c3",
+      "ownerId": "leigh",
+      "nameKo": "채워지지 않은 고통",
+      "kind": "command",
+      "cost": 0,
+      "tags": ["buff"],
+      "tagsAuto": true
+    },
+    {
+      "id": "leigh-c4",
+      "ownerId": "leigh",
+      "nameKo": "고통과 환희",
+      "kind": "command",
+      "cost": 3,
+      "tags": ["attack", "multi_hit", "shield"],
+      "tagsAuto": true
+    },
+    {
+      "id": "leigh-c5",
+      "ownerId": "leigh",
+      "nameKo": "피를 갈망하는 자",
+      "kind": "exalt",
+      "cost": 1,
+      "tags": ["madness"],
+      "tagsAuto": true
+    },
+    {
+      "id": "leigh-c6",
+      "ownerId": "leigh",
+      "nameKo": "아첨의 포옹",
+      "kind": "burst",
+      "cost": null,
+      "tags": ["buff", "cleanse", "debuff", "heal"],
+      "tagsAuto": true
+    },
+    {
+      "id": "saya-c1",
+      "ownerId": "saya",
+      "nameKo": "타격",
+      "kind": "command",
+      "cost": 1,
+      "tags": ["attack", "madness"],
+      "tagsAuto": true
+    },
+    {
+      "id": "saya-c2",
+      "ownerId": "saya",
+      "nameKo": "방어",
+      "kind": "command",
+      "cost": 1,
+      "tags": ["madness", "shield"],
+      "tagsAuto": true
+    },
+    {
+      "id": "saya-c3",
+      "ownerId": "saya",
+      "nameKo": "피어나는 살점",
+      "kind": "command",
+      "cost": 0,
+      "tags": ["aoe", "draw"],
+      "tagsAuto": true
+    },
+    {
+      "id": "saya-c4",
+      "ownerId": "saya",
+      "nameKo": "유전자 복제",
+      "kind": "command",
+      "cost": 2,
+      "tags": [],
+      "tagsAuto": true
+    },
+    {
+      "id": "saya-c5",
+      "ownerId": "saya",
+      "nameKo": "인지 개조",
+      "kind": "exalt",
+      "cost": 3,
+      "tags": ["madness"],
+      "tagsAuto": true
+    },
+    {
+      "id": "saya-c6",
+      "ownerId": "saya",
+      "nameKo": "사야의 노래",
+      "kind": "burst",
+      "cost": null,
+      "tags": ["shield"],
+      "tagsAuto": true
+    },
+    {
+      "id": "salvador-c1",
+      "ownerId": "salvador",
+      "nameKo": "타격",
+      "kind": "command",
+      "cost": 1,
+      "tags": ["attack", "madness"],
+      "tagsAuto": true
+    },
+    {
+      "id": "salvador-c2",
+      "ownerId": "salvador",
+      "nameKo": "방어",
+      "kind": "command",
+      "cost": 1,
+      "tags": ["madness", "shield"],
+      "tagsAuto": true
+    },
+    {
+      "id": "salvador-c3",
+      "ownerId": "salvador",
+      "nameKo": "축복받은 뼈와 피",
+      "kind": "command",
+      "cost": 3,
+      "tags": ["aoe", "debuff"],
+      "tagsAuto": true
+    },
+    {
+      "id": "salvador-c4",
+      "ownerId": "salvador",
+      "nameKo": "고통의 해소",
+      "kind": "command",
+      "cost": 2,
+      "tags": ["aoe", "attack", "madness", "shield"],
+      "tagsAuto": true
+    },
+    {
+      "id": "salvador-c5",
+      "ownerId": "salvador",
+      "nameKo": "\"축복\"",
+      "kind": "exalt",
+      "cost": 3,
+      "tags": ["buff", "madness"],
+      "tagsAuto": true
+    },
+    {
+      "id": "salvador-c6",
+      "ownerId": "salvador",
+      "nameKo": "창조주의 은총",
+      "kind": "burst",
+      "cost": null,
+      "tags": ["aoe", "attack", "buff", "debuff", "shield"],
+      "tagsAuto": true
+    },
+    {
+      "id": "xu-c1",
+      "ownerId": "xu",
+      "nameKo": "타격",
+      "kind": "command",
+      "cost": 1,
+      "tags": ["attack", "madness"],
+      "tagsAuto": true
+    },
+    {
+      "id": "xu-c2",
+      "ownerId": "xu",
+      "nameKo": "방어",
+      "kind": "command",
+      "cost": 1,
+      "tags": ["madness", "shield"],
+      "tagsAuto": true
+    },
+    {
+      "id": "xu-c3",
+      "ownerId": "xu",
+      "nameKo": "잊지 못할 그리움",
+      "kind": "command",
+      "cost": 3,
+      "tags": ["aoe", "attack"],
+      "tagsAuto": true
+    },
+    {
+      "id": "xu-c4",
+      "ownerId": "xu",
+      "nameKo": "부채에 머문 입맞춤",
+      "kind": "command",
+      "cost": 2,
+      "tags": ["aoe", "buff"],
+      "tagsAuto": true
+    },
+    {
+      "id": "xu-c5",
+      "ownerId": "xu",
+      "nameKo": "꿈 없는 땅의 주인",
+      "kind": "exalt",
+      "cost": 3,
+      "tags": ["madness"],
+      "tagsAuto": true
+    },
+    {
+      "id": "xu-c6",
+      "ownerId": "xu",
+      "nameKo": "밤안개 속의 서약",
+      "kind": "burst",
+      "cost": null,
+      "tags": ["aoe", "attack", "energy"],
+      "tagsAuto": true
+    },
+    {
+      "id": "sorel-c1",
+      "ownerId": "sorel",
+      "nameKo": "타격",
+      "kind": "command",
+      "cost": 1,
+      "tags": ["attack", "madness"],
+      "tagsAuto": true
+    },
+    {
+      "id": "sorel-c2",
+      "ownerId": "sorel",
+      "nameKo": "방어",
+      "kind": "command",
+      "cost": 1,
+      "tags": ["madness", "shield"],
+      "tagsAuto": true
+    },
+    {
+      "id": "sorel-c3",
+      "ownerId": "sorel",
+      "nameKo": "장미의 아름다움",
+      "kind": "command",
+      "cost": 2,
+      "tags": ["attack", "heal", "multi_hit"],
+      "tagsAuto": true
+    },
+    {
+      "id": "sorel-c4",
+      "ownerId": "sorel",
+      "nameKo": "진주옥란",
+      "kind": "command",
+      "cost": 1,
+      "tags": ["attack", "heal"],
+      "tagsAuto": true
+    },
+    {
+      "id": "sorel-c5",
+      "ownerId": "sorel",
+      "nameKo": "환영 특권",
+      "kind": "exalt",
+      "cost": 2,
+      "tags": ["attack", "buff", "madness"],
+      "tagsAuto": true
+    },
+    {
+      "id": "sorel-c6",
+      "ownerId": "sorel",
+      "nameKo": "욕망의 난무",
+      "kind": "burst",
+      "cost": null,
+      "tags": ["heal", "multi_hit"],
+      "tagsAuto": true
+    },
+    {
+      "id": "agrippa-c1",
+      "ownerId": "agrippa",
+      "nameKo": "타격",
+      "kind": "command",
+      "cost": 1,
+      "tags": ["attack", "madness"],
+      "tagsAuto": true
+    },
+    {
+      "id": "agrippa-c2",
+      "ownerId": "agrippa",
+      "nameKo": "방어",
+      "kind": "command",
+      "cost": 1,
+      "tags": ["madness", "shield"],
+      "tagsAuto": true
+    },
+    {
+      "id": "agrippa-c3",
+      "ownerId": "agrippa",
+      "nameKo": "마지못한 자비",
+      "kind": "command",
+      "cost": 2,
+      "tags": ["shield"],
+      "tagsAuto": true
+    },
+    {
+      "id": "agrippa-c4",
+      "ownerId": "agrippa",
+      "nameKo": "창백한 선회",
+      "kind": "command",
+      "cost": 2,
+      "tags": ["attack"],
+      "tagsAuto": true
+    },
+    {
+      "id": "agrippa-c5",
+      "ownerId": "agrippa",
+      "nameKo": "방황의 길",
+      "kind": "exalt",
+      "cost": 1,
+      "tags": ["madness", "shield"],
+      "tagsAuto": true
+    },
+    {
+      "id": "agrippa-c6",
+      "ownerId": "agrippa",
+      "nameKo": "창백한 보호",
+      "kind": "burst",
+      "cost": null,
+      "tags": ["buff"],
+      "tagsAuto": true
+    },
+    {
+      "id": "aigis-c1",
+      "ownerId": "aigis",
+      "nameKo": "타격",
+      "kind": "command",
+      "cost": 1,
+      "tags": ["attack", "madness"],
+      "tagsAuto": true
+    },
+    {
+      "id": "aigis-c2",
+      "ownerId": "aigis",
+      "nameKo": "방어",
+      "kind": "command",
+      "cost": 1,
+      "tags": ["madness", "shield"],
+      "tagsAuto": true
+    },
+    {
+      "id": "aigis-c3",
+      "ownerId": "aigis",
+      "nameKo": "작은 소원",
+      "kind": "command",
+      "cost": 1,
+      "tags": ["attack", "debuff"],
+      "tagsAuto": true
+    },
+    {
+      "id": "aigis-c4",
+      "ownerId": "aigis",
+      "nameKo": "석질 분해",
+      "kind": "command",
+      "cost": 3,
+      "tags": ["attack", "debuff", "draw"],
+      "tagsAuto": true
+    },
+    {
+      "id": "aigis-c5",
+      "ownerId": "aigis",
+      "nameKo": "정체의 저주",
+      "kind": "exalt",
+      "cost": 2,
+      "tags": ["aoe", "debuff", "madness"],
+      "tagsAuto": true
+    },
+    {
+      "id": "aigis-c6",
+      "ownerId": "aigis",
+      "nameKo": "영겁의 눈",
+      "kind": "burst",
+      "cost": null,
+      "tags": ["aoe", "attack", "debuff", "madness"],
+      "tagsAuto": true
+    },
+    {
+      "id": "uvhash-c1",
+      "ownerId": "uvhash",
+      "nameKo": "타격",
+      "kind": "command",
+      "cost": 1,
+      "tags": ["attack", "madness"],
+      "tagsAuto": true
+    },
+    {
+      "id": "uvhash-c2",
+      "ownerId": "uvhash",
+      "nameKo": "방어",
+      "kind": "command",
+      "cost": 1,
+      "tags": ["madness", "shield"],
+      "tagsAuto": true
+    },
+    {
+      "id": "uvhash-c3",
+      "ownerId": "uvhash",
+      "nameKo": "피여, 끓어올라라!",
+      "kind": "command",
+      "cost": 3,
+      "tags": ["attack", "madness", "multi_hit"],
+      "tagsAuto": true
+    },
+    {
+      "id": "uvhash-c4",
+      "ownerId": "uvhash",
+      "nameKo": "피여, 소리 질러라!",
+      "kind": "command",
+      "cost": 0,
+      "tags": ["aoe", "attack", "buff"],
+      "tagsAuto": true
+    },
+    {
+      "id": "uvhash-c5",
+      "ownerId": "uvhash",
+      "nameKo": "붉은 제례",
+      "kind": "exalt",
+      "cost": 1,
+      "tags": ["attack", "buff", "madness"],
+      "tagsAuto": true
+    },
+    {
+      "id": "uvhash-c6",
+      "ownerId": "uvhash",
+      "nameKo": "피와 모래의 찬가",
+      "kind": "burst",
+      "cost": null,
+      "tags": ["aoe", "attack", "buff", "heal", "madness"],
+      "tagsAuto": true
+    },
+    {
+      "id": "caraboo-c1",
+      "ownerId": "caraboo",
+      "nameKo": "타격",
+      "kind": "command",
+      "cost": 1,
+      "tags": ["attack", "madness"],
+      "tagsAuto": true
+    },
+    {
+      "id": "caraboo-c2",
+      "ownerId": "caraboo",
+      "nameKo": "방어",
+      "kind": "command",
+      "cost": 1,
+      "tags": ["madness", "shield"],
+      "tagsAuto": true
+    },
+    {
+      "id": "caraboo-c3",
+      "ownerId": "caraboo",
+      "nameKo": "기적의 축복",
+      "kind": "command",
+      "cost": 3,
+      "tags": ["draw", "shield"],
+      "tagsAuto": true
+    },
+    {
+      "id": "caraboo-c4",
+      "ownerId": "caraboo",
+      "nameKo": "흩날리는 눈의 저주",
+      "kind": "command",
+      "cost": 2,
+      "tags": ["attack", "debuff"],
+      "tagsAuto": true
+    },
+    {
+      "id": "caraboo-c5",
+      "ownerId": "caraboo",
+      "nameKo": "유혹하는 달콤한 열매",
+      "kind": "exalt",
+      "cost": 1,
+      "tags": ["draw", "madness"],
+      "tagsAuto": true
+    },
+    {
+      "id": "caraboo-c6",
+      "ownerId": "caraboo",
+      "nameKo": "짜잔☆요정님 등장!",
+      "kind": "burst",
+      "cost": null,
+      "tags": ["attack", "cleanse", "madness", "multi_hit", "shield"],
+      "tagsAuto": true
+    },
+    {
+      "id": "thais-c1",
+      "ownerId": "thais",
+      "nameKo": "타격",
+      "kind": "command",
+      "cost": 1,
+      "tags": ["attack", "madness"],
+      "tagsAuto": true
+    },
+    {
+      "id": "thais-c2",
+      "ownerId": "thais",
+      "nameKo": "방어",
+      "kind": "command",
+      "cost": 1,
+      "tags": ["madness", "shield"],
+      "tagsAuto": true
+    },
+    {
+      "id": "thais-c3",
+      "ownerId": "thais",
+      "nameKo": "고대의 애무",
+      "kind": "command",
+      "cost": 2,
+      "tags": ["buff", "madness"],
+      "tagsAuto": true
+    },
+    {
+      "id": "thais-c4",
+      "ownerId": "thais",
+      "nameKo": "성혈의 본능",
+      "kind": "command",
+      "cost": 2,
+      "tags": ["aoe", "debuff"],
+      "tagsAuto": true
+    },
+    {
+      "id": "thais-c5",
+      "ownerId": "thais",
+      "nameKo": "어머니의 부름",
+      "kind": "exalt",
+      "cost": 3,
+      "tags": ["madness"],
+      "tagsAuto": true
+    },
+    {
+      "id": "thais-c6",
+      "ownerId": "thais",
+      "nameKo": "풍요의 의식",
+      "kind": "burst",
+      "cost": null,
+      "tags": ["aoe", "attack", "madness"],
+      "tagsAuto": true
+    },
+    {
+      "id": "faint-c1",
+      "ownerId": "faint",
+      "nameKo": "타격",
+      "kind": "command",
+      "cost": 1,
+      "tags": ["attack", "madness"],
+      "tagsAuto": true
+    },
+    {
+      "id": "faint-c2",
+      "ownerId": "faint",
+      "nameKo": "방어",
+      "kind": "command",
+      "cost": 1,
+      "tags": ["madness", "shield"],
+      "tagsAuto": true
+    },
+    {
+      "id": "faint-c3",
+      "ownerId": "faint",
+      "nameKo": "양분 흡수",
+      "kind": "command",
+      "cost": 2,
+      "tags": ["aoe", "buff"],
+      "tagsAuto": true
+    },
+    {
+      "id": "faint-c4",
+      "ownerId": "faint",
+      "nameKo": "돋아나는 새싹",
+      "kind": "command",
+      "cost": 3,
+      "tags": ["heal", "shield"],
+      "tagsAuto": true
+    },
+    {
+      "id": "faint-c5",
+      "ownerId": "faint",
+      "nameKo": "무한한 별빛",
+      "kind": "exalt",
+      "cost": 2,
+      "tags": ["aoe", "attack", "buff", "madness"],
+      "tagsAuto": true
+    },
+    {
+      "id": "faint-c6",
+      "ownerId": "faint",
+      "nameKo": "별의 요람",
+      "kind": "burst",
+      "cost": null,
+      "tags": ["aoe", "cleanse", "debuff"],
+      "tagsAuto": true
+    },
+    {
+      "id": "pickman-c1",
+      "ownerId": "pickman",
+      "nameKo": "타격",
+      "kind": "command",
+      "cost": 1,
+      "tags": ["attack", "madness"],
+      "tagsAuto": true
+    },
+    {
+      "id": "pickman-c2",
+      "ownerId": "pickman",
+      "nameKo": "방어",
+      "kind": "command",
+      "cost": 1,
+      "tags": ["madness", "shield"],
+      "tagsAuto": true
+    },
+    {
+      "id": "pickman-c3",
+      "ownerId": "pickman",
+      "nameKo": "침식하는 색채",
+      "kind": "command",
+      "cost": 4,
+      "tags": ["aoe", "attack", "multi_hit"],
+      "tagsAuto": true
+    },
+    {
+      "id": "pickman-c4",
+      "ownerId": "pickman",
+      "nameKo": "그림자 모사",
+      "kind": "command",
+      "cost": 2,
+      "tags": ["cleanse"],
+      "tagsAuto": true
+    },
+    {
+      "id": "pickman-c5",
+      "ownerId": "pickman",
+      "nameKo": "묘지의 화실",
+      "kind": "exalt",
+      "cost": 2,
+      "tags": ["madness"],
+      "tagsAuto": true
+    },
+    {
+      "id": "pickman-c6",
+      "ownerId": "pickman",
+      "nameKo": "진실, 그것은 환상",
+      "kind": "burst",
+      "cost": null,
+      "tags": ["attack", "heal", "madness", "shield"],
+      "tagsAuto": true
+    },
+    {
+      "id": "helot_catena-c1",
+      "ownerId": "helot_catena",
+      "nameKo": "타격",
+      "kind": "command",
+      "cost": 1,
+      "tags": ["attack", "madness"],
+      "tagsAuto": true
+    },
+    {
+      "id": "helot_catena-c2",
+      "ownerId": "helot_catena",
+      "nameKo": "방어",
+      "kind": "command",
+      "cost": 1,
+      "tags": ["madness", "shield"],
+      "tagsAuto": true
+    },
+    {
+      "id": "helot_catena-c3",
+      "ownerId": "helot_catena",
+      "nameKo": "원한 발산",
+      "kind": "command",
+      "cost": 1,
+      "tags": ["aoe", "attack", "buff"],
+      "tagsAuto": true
+    },
+    {
+      "id": "helot_catena-c4",
+      "ownerId": "helot_catena",
+      "nameKo": "피의 사슬",
+      "kind": "command",
+      "cost": 1,
+      "tags": ["attack", "multi_hit"],
+      "tagsAuto": true
+    },
+    {
+      "id": "helot_catena-c5",
+      "ownerId": "helot_catena",
+      "nameKo": "피에 굶주린 철구",
+      "kind": "command",
+      "cost": 4,
+      "tags": ["attack", "heal"],
+      "tagsAuto": true
+    },
+    {
+      "id": "helot_catena-c6",
+      "ownerId": "helot_catena",
+      "nameKo": "영혼 사냥 선언",
+      "kind": "exalt",
+      "cost": 2,
+      "tags": ["attack", "madness"],
+      "tagsAuto": true
+    },
+    {
+      "id": "helot_catena-c7",
+      "ownerId": "helot_catena",
+      "nameKo": "구속의 사슬",
+      "kind": "burst",
+      "cost": null,
+      "tags": ["attack", "draw"],
+      "tagsAuto": true
+    },
+    {
+      "id": "helot-c1",
+      "ownerId": "helot",
+      "nameKo": "타격",
+      "kind": "command",
+      "cost": 1,
+      "tags": ["attack", "madness"],
+      "tagsAuto": true
+    },
+    {
+      "id": "helot-c2",
+      "ownerId": "helot",
+      "nameKo": "방어",
+      "kind": "command",
+      "cost": 1,
+      "tags": ["madness", "shield"],
+      "tagsAuto": true
+    },
+    {
+      "id": "helot-c3",
+      "ownerId": "helot",
+      "nameKo": "사슬을 끊는 일격",
+      "kind": "command",
+      "cost": 4,
+      "tags": ["attack"],
+      "tagsAuto": true
+    },
+    {
+      "id": "helot-c4",
+      "ownerId": "helot",
+      "nameKo": "끝없는 원한",
+      "kind": "command",
+      "cost": 1,
+      "tags": ["aoe", "attack"],
+      "tagsAuto": true
+    },
+    {
+      "id": "helot-c5",
+      "ownerId": "helot",
+      "nameKo": "복수 선언",
+      "kind": "exalt",
+      "cost": 1,
+      "tags": ["attack", "madness"],
+      "tagsAuto": true
+    },
+    {
+      "id": "helot-c6",
+      "ownerId": "helot",
+      "nameKo": "절망 속의 생존",
+      "kind": "burst",
+      "cost": null,
+      "tags": ["cleanse", "debuff", "draw"],
+      "tagsAuto": true
+    },
+    {
+      "id": "dafoodil-c1",
+      "ownerId": "dafoodil",
+      "nameKo": "타격",
+      "kind": "command",
+      "cost": 1,
+      "tags": ["attack", "madness"],
+      "tagsAuto": true
+    },
+    {
+      "id": "dafoodil-c2",
+      "ownerId": "dafoodil",
+      "nameKo": "방어",
+      "kind": "command",
+      "cost": 1,
+      "tags": ["madness", "shield"],
+      "tagsAuto": true
+    },
+    {
+      "id": "dafoodil-c3",
+      "ownerId": "dafoodil",
+      "nameKo": "목을 자르는 일격",
+      "kind": "command",
+      "cost": 3,
+      "tags": ["attack"],
+      "tagsAuto": true
+    },
+    {
+      "id": "dafoodil-c4",
+      "ownerId": "dafoodil",
+      "nameKo": "이질적 파도",
+      "kind": "command",
+      "cost": 1,
+      "tags": ["aoe", "buff", "debuff"],
+      "tagsAuto": true
+    },
+    {
+      "id": "dafoodil-c5",
+      "ownerId": "dafoodil",
+      "nameKo": "차원 투영",
+      "kind": "exalt",
+      "cost": 3,
+      "tags": ["madness", "multi_hit"],
+      "tagsAuto": true
+    },
+    {
+      "id": "dafoodil-c6",
+      "ownerId": "dafoodil",
+      "nameKo": "원질의 바다",
+      "kind": "burst",
+      "cost": null,
+      "tags": ["aoe", "attack"],
+      "tagsAuto": true
+    },
+    {
+      "id": "liz-c1",
+      "ownerId": "liz",
+      "nameKo": "타격",
+      "kind": "command",
+      "cost": 1,
+      "tags": ["attack", "madness"],
+      "tagsAuto": true
+    },
+    {
+      "id": "liz-c2",
+      "ownerId": "liz",
+      "nameKo": "방어",
+      "kind": "command",
+      "cost": 1,
+      "tags": ["madness", "shield"],
+      "tagsAuto": true
+    },
+    {
+      "id": "liz-c3",
+      "ownerId": "liz",
+      "nameKo": "유혹의 불꽃",
+      "kind": "command",
+      "cost": 2,
+      "tags": ["shield"],
+      "tagsAuto": true
+    },
+    {
+      "id": "liz-c4",
+      "ownerId": "liz",
+      "nameKo": "녹염",
+      "kind": "command",
+      "cost": 2,
+      "tags": ["attack", "madness", "pierce"],
+      "tagsAuto": true
+    },
+    {
+      "id": "liz-c5",
+      "ownerId": "liz",
+      "nameKo": "에메랄드빛 환영",
+      "kind": "exalt",
+      "cost": 1,
+      "tags": ["attack", "madness", "multi_hit"],
+      "tagsAuto": true
+    },
+    {
+      "id": "liz-c6",
+      "ownerId": "liz",
+      "nameKo": "죽음을 고하는 춤",
+      "kind": "burst",
+      "cost": null,
+      "tags": ["buff"],
+      "tagsAuto": true
+    },
+    {
+      "id": "arachne-c1",
+      "ownerId": "arachne",
+      "nameKo": "타격",
+      "kind": "command",
+      "cost": 1,
+      "tags": ["attack", "madness"],
+      "tagsAuto": true
+    },
+    {
+      "id": "arachne-c2",
+      "ownerId": "arachne",
+      "nameKo": "방어",
+      "kind": "command",
+      "cost": 1,
+      "tags": ["madness", "shield"],
+      "tagsAuto": true
+    },
+    {
+      "id": "arachne-c3",
+      "ownerId": "arachne",
+      "nameKo": "영겁의 베틀",
+      "kind": "command",
+      "cost": 1,
+      "tags": ["aoe"],
+      "tagsAuto": true
+    },
+    {
+      "id": "arachne-c4",
+      "ownerId": "arachne",
+      "nameKo": "운명을 얽는 실",
+      "kind": "command",
+      "cost": 3,
+      "tags": ["madness", "shield"],
+      "tagsAuto": true
+    },
+    {
+      "id": "arachne-c5",
+      "ownerId": "arachne",
+      "nameKo": "인형극 개막",
+      "kind": "exalt",
+      "cost": 2,
+      "tags": ["madness"],
+      "tagsAuto": true
+    },
+    {
+      "id": "arachne-c6",
+      "ownerId": "arachne",
+      "nameKo": "운명, 이로써 고하노라",
+      "kind": "burst",
+      "cost": null,
+      "tags": ["shield"],
+      "tagsAuto": true
+    },
+    {
+      "id": "erica-c1",
+      "ownerId": "erica",
+      "nameKo": "타격",
+      "kind": "command",
+      "cost": 1,
+      "tags": ["attack", "madness"],
+      "tagsAuto": true
+    },
+    {
+      "id": "erica-c2",
+      "ownerId": "erica",
+      "nameKo": "방어",
+      "kind": "command",
+      "cost": 1,
+      "tags": ["madness", "shield"],
+      "tagsAuto": true
+    },
+    {
+      "id": "erica-c3",
+      "ownerId": "erica",
+      "nameKo": "기계 무장-전개",
+      "kind": "command",
+      "cost": 0,
+      "tags": ["buff", "cleanse", "debuff"],
+      "tagsAuto": true
+    },
+    {
+      "id": "erica-c4",
+      "ownerId": "erica",
+      "nameKo": "기계 무장-회수",
+      "kind": "command",
+      "cost": 0,
+      "tags": ["cleanse"],
+      "tagsAuto": true
+    },
+    {
+      "id": "erica-c5",
+      "ownerId": "erica",
+      "nameKo": "기능 과부하",
+      "kind": "command",
+      "cost": "X",
+      "tags": ["attack", "multi_hit", "shield"],
+      "tagsAuto": true
+    },
+    {
+      "id": "erica-c6",
+      "ownerId": "erica",
+      "nameKo": "매개변수 조정",
+      "kind": "exalt",
+      "cost": 2,
+      "tags": ["attack", "buff", "madness", "shield"],
+      "tagsAuto": true
+    },
+    {
+      "id": "erica-c7",
+      "ownerId": "erica",
+      "nameKo": "전자기 폭발",
+      "kind": "burst",
+      "cost": null,
+      "tags": ["aoe", "attack", "debuff", "shield"],
+      "tagsAuto": true
+    },
+    {
+      "id": "horla-c1",
+      "ownerId": "horla",
+      "nameKo": "광상의 시편",
+      "kind": "command",
+      "cost": 1,
+      "tags": ["attack", "buff", "madness", "multi_hit"],
+      "tagsAuto": true
+    },
+    {
+      "id": "horla-c2",
+      "ownerId": "horla",
+      "nameKo": "애통의 시편",
+      "kind": "command",
+      "cost": 1,
+      "tags": ["debuff", "heal", "madness", "shield"],
+      "tagsAuto": true
+    },
+    {
+      "id": "horla-c3",
+      "ownerId": "horla",
+      "nameKo": "환몽의 시편",
+      "kind": "command",
+      "cost": 0,
+      "tags": ["madness"],
+      "tagsAuto": true
+    },
+    {
+      "id": "horla-c4",
+      "ownerId": "horla",
+      "nameKo": "기묘한 시편",
+      "kind": "command",
+      "cost": 2,
+      "tags": ["aoe", "buff"],
+      "tagsAuto": true
+    },
+    {
+      "id": "horla-c5",
+      "ownerId": "horla",
+      "nameKo": "시집 서문",
+      "kind": "exalt",
+      "cost": 2,
+      "tags": ["madness"],
+      "tagsAuto": true
+    },
+    {
+      "id": "horla-c6",
+      "ownerId": "horla",
+      "nameKo": "화려한 장편",
+      "kind": "burst",
+      "cost": null,
+      "tags": ["attack", "buff", "heal", "madness"],
+      "tagsAuto": true
+    },
+    {
+      "id": "wanda-c1",
+      "ownerId": "wanda",
+      "nameKo": "타격",
+      "kind": "command",
+      "cost": 1,
+      "tags": ["attack", "madness"],
+      "tagsAuto": true
+    },
+    {
+      "id": "wanda-c2",
+      "ownerId": "wanda",
+      "nameKo": "방어",
+      "kind": "command",
+      "cost": 1,
+      "tags": ["madness", "shield"],
+      "tagsAuto": true
+    },
+    {
+      "id": "wanda-c3",
+      "ownerId": "wanda",
+      "nameKo": "방황의 수호자",
+      "kind": "command",
+      "cost": 4,
+      "tags": ["aoe", "debuff"],
+      "tagsAuto": true
+    },
+    {
+      "id": "wanda-c4",
+      "ownerId": "wanda",
+      "nameKo": "가시 사슬",
+      "kind": "command",
+      "cost": 3,
+      "tags": ["attack", "multi_hit"],
+      "tagsAuto": true
+    },
+    {
+      "id": "wanda-c5",
+      "ownerId": "wanda",
+      "nameKo": "망자의 헛소리",
+      "kind": "exalt",
+      "cost": 1,
+      "tags": ["madness", "shield"],
+      "tagsAuto": true
+    },
+    {
+      "id": "wanda-c6",
+      "ownerId": "wanda",
+      "nameKo": "꿈속 죽음의 도시",
+      "kind": "burst",
+      "cost": null,
+      "tags": ["aoe", "attack", "madness", "shield"],
+      "tagsAuto": true
+    },
+    {
+      "id": "winkle-c1",
+      "ownerId": "winkle",
+      "nameKo": "타격",
+      "kind": "command",
+      "cost": 1,
+      "tags": ["attack", "madness"],
+      "tagsAuto": true
+    },
+    {
+      "id": "winkle-c2",
+      "ownerId": "winkle",
+      "nameKo": "방어",
+      "kind": "command",
+      "cost": 1,
+      "tags": ["madness", "shield"],
+      "tagsAuto": true
+    },
+    {
+      "id": "winkle-c3",
+      "ownerId": "winkle",
+      "nameKo": "에너지 광선",
+      "kind": "command",
+      "cost": 2,
+      "tags": ["aoe", "attack", "debuff", "madness", "shield"],
+      "tagsAuto": true
+    },
+    {
+      "id": "winkle-c4",
+      "ownerId": "winkle",
+      "nameKo": "정신 재건",
+      "kind": "command",
+      "cost": 3,
+      "tags": ["shield"],
+      "tagsAuto": true
+    },
+    {
+      "id": "winkle-c5",
+      "ownerId": "winkle",
+      "nameKo": "자기 봉쇄",
+      "kind": "exalt",
+      "cost": 2,
+      "tags": ["madness", "shield"],
+      "tagsAuto": true
+    },
+    {
+      "id": "winkle-c6",
+      "ownerId": "winkle",
+      "nameKo": "형태 없는 전이",
+      "kind": "burst",
+      "cost": null,
+      "tags": ["cleanse", "madness", "shield"],
+      "tagsAuto": true
+    },
+    {
+      "id": "jenkin-c1",
+      "ownerId": "jenkin",
+      "nameKo": "타격",
+      "kind": "command",
+      "cost": 1,
+      "tags": ["attack", "madness"],
+      "tagsAuto": true
+    },
+    {
+      "id": "jenkin-c2",
+      "ownerId": "jenkin",
+      "nameKo": "방어",
+      "kind": "command",
+      "cost": 1,
+      "tags": ["madness", "shield"],
+      "tagsAuto": true
+    },
+    {
+      "id": "jenkin-c3",
+      "ownerId": "jenkin",
+      "nameKo": "쥐 떼 집합",
+      "kind": "command",
+      "cost": "X",
+      "tags": ["attack", "draw", "multi_hit"],
+      "tagsAuto": true
+    },
+    {
+      "id": "jenkin-c4",
+      "ownerId": "jenkin",
+      "nameKo": "브라운 출동!",
+      "kind": "command",
+      "cost": 1,
+      "tags": ["aoe", "attack"],
+      "tagsAuto": true
+    },
+    {
+      "id": "jenkin-c5",
+      "ownerId": "jenkin",
+      "nameKo": "공간 접기",
+      "kind": "exalt",
+      "cost": 2,
+      "tags": ["attack", "buff", "madness", "multi_hit"],
+      "tagsAuto": true
+    },
+    {
+      "id": "jenkin-c6",
+      "ownerId": "jenkin",
+      "nameKo": "안개 도시 거리의 아이들",
+      "kind": "burst",
+      "cost": null,
+      "tags": ["attack", "buff"],
+      "tagsAuto": true
+    },
+    {
+      "id": "castor-c1",
+      "ownerId": "castor",
+      "nameKo": "타격",
+      "kind": "command",
+      "cost": 1,
+      "tags": ["attack", "draw", "madness", "shield"],
+      "tagsAuto": true
+    },
+    {
+      "id": "castor-c2",
+      "ownerId": "castor",
+      "nameKo": "방어",
+      "kind": "command",
+      "cost": 1,
+      "tags": ["draw", "madness", "shield"],
+      "tagsAuto": true
+    },
+    {
+      "id": "castor-c3",
+      "ownerId": "castor",
+      "nameKo": "끝없는 밤을 지나",
+      "kind": "command",
+      "cost": 3,
+      "tags": ["buff", "draw", "multi_hit", "shield"],
+      "tagsAuto": true
+    },
+    {
+      "id": "castor-c4",
+      "ownerId": "castor",
+      "nameKo": "태양을 가리는 깃털",
+      "kind": "command",
+      "cost": 2,
+      "tags": ["aoe", "debuff", "draw", "shield"],
+      "tagsAuto": true
+    },
+    {
+      "id": "castor-c5",
+      "ownerId": "castor",
+      "nameKo": "비상하는 숙원",
+      "kind": "exalt",
+      "cost": 2,
+      "tags": ["attack", "madness", "shield"],
+      "tagsAuto": true
+    },
+    {
+      "id": "castor-c6",
+      "ownerId": "castor",
+      "nameKo": "고독한 새의 각오",
+      "kind": "burst",
+      "cost": null,
+      "tags": ["draw", "shield"],
+      "tagsAuto": true
+    },
+    {
+      "id": "casiah-c1",
+      "ownerId": "casiah",
+      "nameKo": "타격",
+      "kind": "command",
+      "cost": 1,
+      "tags": ["attack", "madness"],
+      "tagsAuto": true
+    },
+    {
+      "id": "casiah-c2",
+      "ownerId": "casiah",
+      "nameKo": "방어",
+      "kind": "command",
+      "cost": 1,
+      "tags": ["madness", "shield"],
+      "tagsAuto": true
+    },
+    {
+      "id": "casiah-c3",
+      "ownerId": "casiah",
+      "nameKo": "허공 집기",
+      "kind": "command",
+      "cost": 0,
+      "tags": ["attack", "buff", "multi_hit"],
+      "tagsAuto": true
+    },
+    {
+      "id": "casiah-c4",
+      "ownerId": "casiah",
+      "nameKo": "사라지는 마술!",
+      "kind": "command",
+      "cost": 1,
+      "tags": ["draw", "madness"],
+      "tagsAuto": true
+    },
+    {
+      "id": "casiah-c5",
+      "ownerId": "casiah",
+      "nameKo": "오프닝 공연",
+      "kind": "exalt",
+      "cost": 2,
+      "tags": ["buff", "madness"],
+      "tagsAuto": true
+    },
+    {
+      "id": "casiah-c6",
+      "ownerId": "casiah",
+      "nameKo": "마술 카니발",
+      "kind": "burst",
+      "cost": null,
+      "tags": ["aoe", "attack", "draw"],
+      "tagsAuto": true
+    },
+    {
+      "id": "clementine-c1",
+      "ownerId": "clementine",
+      "nameKo": "타격",
+      "kind": "command",
+      "cost": 1,
+      "tags": ["attack", "buff", "madness"],
+      "tagsAuto": true
+    },
+    {
+      "id": "clementine-c2",
+      "ownerId": "clementine",
+      "nameKo": "방어",
+      "kind": "command",
+      "cost": 1,
+      "tags": ["buff", "madness", "shield"],
+      "tagsAuto": true
+    },
+    {
+      "id": "clementine-c3",
+      "ownerId": "clementine",
+      "nameKo": "고통 착취",
+      "kind": "command",
+      "cost": 3,
+      "tags": ["attack", "buff", "multi_hit"],
+      "tagsAuto": true
+    },
+    {
+      "id": "clementine-c4",
+      "ownerId": "clementine",
+      "nameKo": "심리적 위안",
+      "kind": "command",
+      "cost": 2,
+      "tags": ["aoe", "buff", "heal", "madness"],
+      "tagsAuto": true
+    },
+    {
+      "id": "clementine-c5",
+      "ownerId": "clementine",
+      "nameKo": "괴충의 부름",
+      "kind": "exalt",
+      "cost": 2,
+      "tags": ["attack", "heal", "madness", "multi_hit", "shield"],
+      "tagsAuto": true
+    },
+    {
+      "id": "clementine-c6",
+      "ownerId": "clementine",
+      "nameKo": "생체 재구성",
+      "kind": "burst",
+      "cost": null,
+      "tags": ["aoe", "attack"],
+      "tagsAuto": true
+    },
+    {
+      "id": "tinct-c1",
+      "ownerId": "tinct",
+      "nameKo": "타격",
+      "kind": "command",
+      "cost": 1,
+      "tags": ["attack", "madness"],
+      "tagsAuto": true
+    },
+    {
+      "id": "tinct-c2",
+      "ownerId": "tinct",
+      "nameKo": "방어",
+      "kind": "command",
+      "cost": 1,
+      "tags": ["madness", "shield"],
+      "tagsAuto": true
+    },
+    {
+      "id": "tinct-c3",
+      "ownerId": "tinct",
+      "nameKo": "진혼곡",
+      "kind": "command",
+      "cost": 2,
+      "tags": ["aoe", "cleanse", "debuff"],
+      "tagsAuto": true
+    },
+    {
+      "id": "tinct-c4",
+      "ownerId": "tinct",
+      "nameKo": "서서히 퍼지는 선율",
+      "kind": "command",
+      "cost": 3,
+      "tags": ["buff", "shield"],
+      "tagsAuto": true
+    },
+    {
+      "id": "tinct-c5",
+      "ownerId": "tinct",
+      "nameKo": "경계 너머의 목소리",
+      "kind": "exalt",
+      "cost": 1,
+      "tags": ["attack", "madness"],
+      "tagsAuto": true
+    },
+    {
+      "id": "tinct-c6",
+      "ownerId": "tinct",
+      "nameKo": "별빛의 오로라",
+      "kind": "burst",
+      "cost": null,
+      "tags": ["attack", "buff"],
+      "tagsAuto": true
+    },
+    {
+      "id": "pollux-c1",
+      "ownerId": "pollux",
+      "nameKo": "타격",
+      "kind": "command",
+      "cost": 1,
+      "tags": ["attack", "madness"],
+      "tagsAuto": true
+    },
+    {
+      "id": "pollux-c2",
+      "ownerId": "pollux",
+      "nameKo": "방어",
+      "kind": "command",
+      "cost": 1,
+      "tags": ["madness", "shield"],
+      "tagsAuto": true
+    },
+    {
+      "id": "pollux-c3",
+      "ownerId": "pollux",
+      "nameKo": "부정의 심판",
+      "kind": "command",
+      "cost": 3,
+      "tags": ["attack", "multi_hit"],
+      "tagsAuto": true
+    },
+    {
+      "id": "pollux-c4",
+      "ownerId": "pollux",
+      "nameKo": "영혼을 태우는 등불",
+      "kind": "command",
+      "cost": 2,
+      "tags": ["aoe", "attack", "draw"],
+      "tagsAuto": true
+    },
+    {
+      "id": "pollux-c5",
+      "ownerId": "pollux",
+      "nameKo": "정화의 길",
+      "kind": "exalt",
+      "cost": 3,
+      "tags": ["attack", "madness"],
+      "tagsAuto": true
+    },
+    {
+      "id": "pollux-c6",
+      "ownerId": "pollux",
+      "nameKo": "무죄의 성재",
+      "kind": "burst",
+      "cost": null,
+      "tags": ["aoe", "attack"],
+      "tagsAuto": true
+    },
+    {
+      "id": "doll-c1",
+      "ownerId": "doll",
+      "nameKo": "타격",
+      "kind": "command",
+      "cost": 1,
+      "tags": ["attack", "madness"],
+      "tagsAuto": true
+    },
+    {
+      "id": "doll-c2",
+      "ownerId": "doll",
+      "nameKo": "방어",
+      "kind": "command",
+      "cost": 1,
+      "tags": ["madness", "shield"],
+      "tagsAuto": true
+    },
+    {
+      "id": "doll-c3",
+      "ownerId": "doll",
+      "nameKo": "외부 수술",
+      "kind": "command",
+      "cost": 2,
+      "tags": ["aoe", "debuff", "heal"],
+      "tagsAuto": true
+    },
+    {
+      "id": "doll-c4",
+      "ownerId": "doll",
+      "nameKo": "등가 교환",
+      "kind": "command",
+      "cost": 3,
+      "tags": ["heal"],
+      "tagsAuto": true
+    },
+    {
+      "id": "doll-c5",
+      "ownerId": "doll",
+      "nameKo": "영혼과 육체의 분리",
+      "kind": "exalt",
+      "cost": 1,
+      "tags": ["heal", "madness", "shield"],
+      "tagsAuto": true
+    },
+    {
+      "id": "doll-c6",
+      "ownerId": "doll",
+      "nameKo": "이성, 진리와 현실",
+      "kind": "burst",
+      "cost": null,
+      "tags": ["cleanse", "debuff", "heal", "madness"],
+      "tagsAuto": true
+    },
+    {
+      "id": "ramona-c1",
+      "ownerId": "ramona",
+      "nameKo": "타격",
+      "kind": "command",
+      "cost": 1,
+      "tags": ["attack", "madness"],
+      "tagsAuto": true
+    },
+    {
+      "id": "ramona-c2",
+      "ownerId": "ramona",
+      "nameKo": "방어",
+      "kind": "command",
+      "cost": 1,
+      "tags": ["madness", "shield"],
+      "tagsAuto": true
+    },
+    {
+      "id": "ramona-c3",
+      "ownerId": "ramona",
+      "nameKo": "여왕의 검",
+      "kind": "command",
+      "cost": 3,
+      "tags": ["attack", "multi_hit"],
+      "tagsAuto": true
+    },
+    {
+      "id": "ramona-c4",
+      "ownerId": "ramona",
+      "nameKo": "공격 분석",
+      "kind": "command",
+      "cost": 2,
+      "tags": ["aoe", "draw"],
+      "tagsAuto": true
+    },
+    {
+      "id": "ramona-c5",
+      "ownerId": "ramona",
+      "nameKo": "첫 번째 철학",
+      "kind": "exalt",
+      "cost": 3,
+      "tags": ["energy", "madness"],
+      "tagsAuto": true
+    },
+    {
+      "id": "ramona-c6",
+      "ownerId": "ramona",
+      "nameKo": "세계 연역법",
+      "kind": "burst",
+      "cost": null,
+      "tags": ["draw"],
+      "tagsAuto": true
+    },
+    {
+      "id": "lotan-c1",
+      "ownerId": "lotan",
+      "nameKo": "타격",
+      "kind": "command",
+      "cost": 1,
+      "tags": ["attack", "madness"],
+      "tagsAuto": true
+    },
+    {
+      "id": "lotan-c2",
+      "ownerId": "lotan",
+      "nameKo": "방어",
+      "kind": "command",
+      "cost": 1,
+      "tags": ["madness", "shield"],
+      "tagsAuto": true
+    },
+    {
+      "id": "lotan-c3",
+      "ownerId": "lotan",
+      "nameKo": "반항의 칼날",
+      "kind": "command",
+      "cost": 3,
+      "tags": ["attack", "multi_hit"],
+      "tagsAuto": true
+    },
+    {
+      "id": "lotan-c4",
+      "ownerId": "lotan",
+      "nameKo": "난폭한 물결",
+      "kind": "command",
+      "cost": 2,
+      "tags": ["aoe", "attack", "buff"],
+      "tagsAuto": true
+    },
+    {
+      "id": "lotan-c5",
+      "ownerId": "lotan",
+      "nameKo": "전장의 열망",
+      "kind": "exalt",
+      "cost": 3,
+      "tags": ["attack", "madness"],
+      "tagsAuto": true
+    },
+    {
+      "id": "lotan-c6",
+      "ownerId": "lotan",
+      "nameKo": "혼돈의 짐승",
+      "kind": "burst",
+      "cost": null,
+      "tags": ["aoe", "attack", "cleanse", "debuff"],
+      "tagsAuto": true
+    },
+    {
+      "id": "ogier-c1",
+      "ownerId": "ogier",
+      "nameKo": "타격",
+      "kind": "command",
+      "cost": 1,
+      "tags": ["attack", "madness"],
+      "tagsAuto": true
+    },
+    {
+      "id": "ogier-c2",
+      "ownerId": "ogier",
+      "nameKo": "방어",
+      "kind": "command",
+      "cost": 1,
+      "tags": ["madness", "shield"],
+      "tagsAuto": true
+    },
+    {
+      "id": "ogier-c3",
+      "ownerId": "ogier",
+      "nameKo": "부정형 장벽",
+      "kind": "command",
+      "cost": "X",
+      "tags": ["madness", "shield"],
+      "tagsAuto": true
+    },
+    {
+      "id": "ogier-c4",
+      "ownerId": "ogier",
+      "nameKo": "관통의 창",
+      "kind": "command",
+      "cost": 2,
+      "tags": ["attack", "debuff", "pierce"],
+      "tagsAuto": false
+    },
+    {
+      "id": "ogier-c5",
+      "ownerId": "ogier",
+      "nameKo": "기사의 열정",
+      "kind": "exalt",
+      "cost": 2,
+      "tags": ["buff", "madness"],
+      "tagsAuto": true
+    },
+    {
+      "id": "ogier-c6",
+      "ownerId": "ogier",
+      "nameKo": "일곱 덕목, 미덕의 전승",
+      "kind": "burst",
+      "cost": null,
+      "tags": ["buff", "cleanse", "shield"],
+      "tagsAuto": true
+    }
+  ]
+}

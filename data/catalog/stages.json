@@ -3,7 +3,7 @@
     "source": "Morimens.Info.kr data/story_boss_mountain_parasite.json (https://github.com/Morimenz-kr/Morimens.Info.kr, commit dd6a15a)",
     "license": "CC BY-NC-SA 4.0",
     "retrievedAt": "2026-12-14",
-    "transformNote": "보스 파일의 difficulties에서 스테이지 이름·id·레벨만 옮김(변경됨). arc는 원본에 없어 비워 둠."
+    "transformNote": "STORY: story_boss_mountain_parasite.json의 difficulties에서 스테이지 이름·id·레벨을 옮김. DZONE: dzone_usage_current.json의 구간 목록에서 구역·등급만 옮김(변경됨). arc는 원본에 없어 비워 둠."
   },
   "items": [
     {
@@ -21,6 +21,356 @@
       "difficultyLabel": "어려움 Lv.85",
       "rules": [],
       "monsterIds": ["mountain-parasite"]
+    },
+    {
+      "id": "dzone-w1-g1",
+      "kind": "DZONE",
+      "title": "융재금구 1구역 1급",
+      "wave": 1,
+      "grade": "1",
+      "difficultyLabel": "75기",
+      "rules": [],
+      "monsterIds": []
+    },
+    {
+      "id": "dzone-w1-g2",
+      "kind": "DZONE",
+      "title": "융재금구 1구역 2급",
+      "wave": 1,
+      "grade": "2",
+      "difficultyLabel": "75기",
+      "rules": [],
+      "monsterIds": []
+    },
+    {
+      "id": "dzone-w1-g3",
+      "kind": "DZONE",
+      "title": "융재금구 1구역 3급",
+      "wave": 1,
+      "grade": "3",
+      "difficultyLabel": "75기",
+      "rules": [],
+      "monsterIds": []
+    },
+    {
+      "id": "dzone-w1-g4",
+      "kind": "DZONE",
+      "title": "융재금구 1구역 4급",
+      "wave": 1,
+      "grade": "4",
+      "difficultyLabel": "75기",
+      "rules": [],
+      "monsterIds": []
+    },
+    {
+      "id": "dzone-w1-g5",
+      "kind": "DZONE",
+      "title": "융재금구 1구역 5급",
+      "wave": 1,
+      "grade": "5",
+      "difficultyLabel": "75기",
+      "rules": [],
+      "monsterIds": []
+    },
+    {
+      "id": "dzone-w1-g6",
+      "kind": "DZONE",
+      "title": "융재금구 1구역 6급",
+      "wave": 1,
+      "grade": "6",
+      "difficultyLabel": "75기",
+      "rules": [],
+      "monsterIds": []
+    },
+    {
+      "id": "dzone-w1-g7",
+      "kind": "DZONE",
+      "title": "융재금구 1구역 7급",
+      "wave": 1,
+      "grade": "7",
+      "difficultyLabel": "75기",
+      "rules": [],
+      "monsterIds": []
+    },
+    {
+      "id": "dzone-w2-g1",
+      "kind": "DZONE",
+      "title": "융재금구 2구역 1급",
+      "wave": 2,
+      "grade": "1",
+      "difficultyLabel": "75기",
+      "rules": [],
+      "monsterIds": []
+    },
+    {
+      "id": "dzone-w2-g2",
+      "kind": "DZONE",
+      "title": "융재금구 2구역 2급",
+      "wave": 2,
+      "grade": "2",
+      "difficultyLabel": "75기",
+      "rules": [],
+      "monsterIds": []
+    },
+    {
+      "id": "dzone-w2-g3",
+      "kind": "DZONE",
+      "title": "융재금구 2구역 3급",
+      "wave": 2,
+      "grade": "3",
+      "difficultyLabel": "75기",
+      "rules": [],
+      "monsterIds": []
+    },
+    {
+      "id": "dzone-w2-g4",
+      "kind": "DZONE",
+      "title": "융재금구 2구역 4급",
+      "wave": 2,
+      "grade": "4",
+      "difficultyLabel": "75기",
+      "rules": [],
+      "monsterIds": []
+    },
+    {
+      "id": "dzone-w2-g5",
+      "kind": "DZONE",
+      "title": "융재금구 2구역 5급",
+      "wave": 2,
+      "grade": "5",
+      "difficultyLabel": "75기",
+      "rules": [],
+      "monsterIds": []
+    },
+    {
+      "id": "dzone-w2-g6",
+      "kind": "DZONE",
+      "title": "융재금구 2구역 6급",
+      "wave": 2,
+      "grade": "6",
+      "difficultyLabel": "75기",
+      "rules": [],
+      "monsterIds": []
+    },
+    {
+      "id": "dzone-w2-g7",
+      "kind": "DZONE",
+      "title": "융재금구 2구역 7급",
+      "wave": 2,
+      "grade": "7",
+      "difficultyLabel": "75기",
+      "rules": [],
+      "monsterIds": []
+    },
+    {
+      "id": "dzone-w3-g1",
+      "kind": "DZONE",
+      "title": "융재금구 3구역 1급",
+      "wave": 3,
+      "grade": "1",
+      "difficultyLabel": "75기",
+      "rules": [],
+      "monsterIds": []
+    },
+    {
+      "id": "dzone-w3-g2",
+      "kind": "DZONE",
+      "title": "융재금구 3구역 2급",
+      "wave": 3,
+      "grade": "2",
+      "difficultyLabel": "75기",
+      "rules": [],
+      "monsterIds": []
+    },
+    {
+      "id": "dzone-w3-g3",
+      "kind": "DZONE",
+      "title": "융재금구 3구역 3급",
+      "wave": 3,
+      "grade": "3",
+      "difficultyLabel": "75기",
+      "rules": [],
+      "monsterIds": []
+    },
+    {
+      "id": "dzone-w3-g4",
+      "kind": "DZONE",
+      "title": "융재금구 3구역 4급",
+      "wave": 3,
+      "grade": "4",
+      "difficultyLabel": "75기",
+      "rules": [],
+      "monsterIds": []
+    },
+    {
+      "id": "dzone-w3-g5",
+      "kind": "DZONE",
+      "title": "융재금구 3구역 5급",
+      "wave": 3,
+      "grade": "5",
+      "difficultyLabel": "75기",
+      "rules": [],
+      "monsterIds": []
+    },
+    {
+      "id": "dzone-w3-g6",
+      "kind": "DZONE",
+      "title": "융재금구 3구역 6급",
+      "wave": 3,
+      "grade": "6",
+      "difficultyLabel": "75기",
+      "rules": [],
+      "monsterIds": []
+    },
+    {
+      "id": "dzone-w3-g7",
+      "kind": "DZONE",
+      "title": "융재금구 3구역 7급",
+      "wave": 3,
+      "grade": "7",
+      "difficultyLabel": "75기",
+      "rules": [],
+      "monsterIds": []
+    },
+    {
+      "id": "dzone-w4-g1",
+      "kind": "DZONE",
+      "title": "융재금구 4구역 1급",
+      "wave": 4,
+      "grade": "1",
+      "difficultyLabel": "75기",
+      "rules": [],
+      "monsterIds": []
+    },
+    {
+      "id": "dzone-w4-g2",
+      "kind": "DZONE",
+      "title": "융재금구 4구역 2급",
+      "wave": 4,
+      "grade": "2",
+      "difficultyLabel": "75기",
+      "rules": [],
+      "monsterIds": []
+    },
+    {
+      "id": "dzone-w4-g3",
+      "kind": "DZONE",
+      "title": "융재금구 4구역 3급",
+      "wave": 4,
+      "grade": "3",
+      "difficultyLabel": "75기",
+      "rules": [],
+      "monsterIds": []
+    },
+    {
+      "id": "dzone-w4-g4",
+      "kind": "DZONE",
+      "title": "융재금구 4구역 4급",
+      "wave": 4,
+      "grade": "4",
+      "difficultyLabel": "75기",
+      "rules": [],
+      "monsterIds": []
+    },
+    {
+      "id": "dzone-w4-g5",
+      "kind": "DZONE",
+      "title": "융재금구 4구역 5급",
+      "wave": 4,
+      "grade": "5",
+      "difficultyLabel": "75기",
+      "rules": [],
+      "monsterIds": []
+    },
+    {
+      "id": "dzone-w4-g6",
+      "kind": "DZONE",
+      "title": "융재금구 4구역 6급",
+      "wave": 4,
+      "grade": "6",
+      "difficultyLabel": "75기",
+      "rules": [],
+      "monsterIds": []
+    },
+    {
+      "id": "dzone-w4-g7",
+      "kind": "DZONE",
+      "title": "융재금구 4구역 7급",
+      "wave": 4,
+      "grade": "7",
+      "difficultyLabel": "75기",
+      "rules": [],
+      "monsterIds": []
+    },
+    {
+      "id": "dzone-w5-g1",
+      "kind": "DZONE",
+      "title": "융재금구 5구역 1급",
+      "wave": 5,
+      "grade": "1",
+      "difficultyLabel": "75기",
+      "rules": [],
+      "monsterIds": []
+    },
+    {
+      "id": "dzone-w5-g2",
+      "kind": "DZONE",
+      "title": "융재금구 5구역 2급",
+      "wave": 5,
+      "grade": "2",
+      "difficultyLabel": "75기",
+      "rules": [],
+      "monsterIds": []
+    },
+    {
+      "id": "dzone-w5-g3",
+      "kind": "DZONE",
+      "title": "융재금구 5구역 3급",
+      "wave": 5,
+      "grade": "3",
+      "difficultyLabel": "75기",
+      "rules": [],
+      "monsterIds": []
+    },
+    {
+      "id": "dzone-w5-g4",
+      "kind": "DZONE",
+      "title": "융재금구 5구역 4급",
+      "wave": 5,
+      "grade": "4",
+      "difficultyLabel": "75기",
+      "rules": [],
+      "monsterIds": []
+    },
+    {
+      "id": "dzone-w5-g5",
+      "kind": "DZONE",
+      "title": "융재금구 5구역 5급",
+      "wave": 5,
+      "grade": "5",
+      "difficultyLabel": "75기",
+      "rules": [],
+      "monsterIds": []
+    },
+    {
+      "id": "dzone-w5-g6",
+      "kind": "DZONE",
+      "title": "융재금구 5구역 6급",
+      "wave": 5,
+      "grade": "6",
+      "difficultyLabel": "75기",
+      "rules": [],
+      "monsterIds": []
+    },
+    {
+      "id": "dzone-w5-g7",
+      "kind": "DZONE",
+      "title": "융재금구 5구역 7급",
+      "wave": 5,
+      "grade": "7",
+      "difficultyLabel": "75기",
+      "rules": [],
+      "monsterIds": []
     }
   ]
 }

@@ -1,8 +1,11 @@
 import { readdirSync, readFileSync } from 'node:fs';
 import path from 'node:path';
 import { z } from 'zod';
+import { GUIDE_FILES } from '@/lib/data';
 import {
+  AggregateSnapshotSchema,
   AwakenerSchema,
+  CardSchema,
   CovenantSetSchema,
   DeckGuideSchema,
   MonsterFileSchema,
@@ -44,6 +47,7 @@ const CATALOG = {
   wheels: dataFile(WheelSchema),
   covenants: dataFile(CovenantSetSchema),
   stages: dataFile(StageSchema),
+  cards: dataFile(CardSchema),
 };
 
 export interface Catalog {
@@ -51,6 +55,7 @@ export interface Catalog {
   wheels: Map<string, z.infer<typeof WheelSchema>>;
   covenants: Map<string, z.infer<typeof CovenantSetSchema>>;
   stages: Map<string, z.infer<typeof StageSchema>>;
+  cards: Map<string, z.infer<typeof CardSchema>>;
   monsters: Map<string, z.infer<typeof MonsterFileSchema>['pattern']>;
 }
 
@@ -66,6 +71,7 @@ export function validateAll(dataDir = DATA_DIR): {
     wheels: new Map(),
     covenants: new Map(),
     stages: new Map(),
+    cards: new Map(),
     monsters: new Map(),
   };
 
@@ -79,6 +85,15 @@ export function validateAll(dataDir = DATA_DIR): {
     const map = catalog[name as keyof typeof CATALOG] as Map<string, { id: string }>;
     for (const item of parsed.data.items) map.set(item.id, item);
     reports.push({ file, issues: [] });
+  }
+  reports.find((r) => r.file.endsWith('cards.json'))?.issues.push(...cardIssues(catalog));
+
+  for (const file of jsonFiles(path.join(dataDir, 'aggregates'))) {
+    const parsed = AggregateSnapshotSchema.safeParse(readJson(file));
+    reports.push({
+      file,
+      issues: parsed.success ? aggregateIssues(parsed.data, catalog) : schemaIssues(parsed.error),
+    });
   }
 
   for (const file of jsonFiles(path.join(dataDir, 'monsters'))) {
@@ -109,6 +124,13 @@ export function validateAll(dataDir = DATA_DIR): {
       ...lintGuide(guide),
       ...refIssues(guide, catalog),
     ];
+    if (!(guide.id in GUIDE_FILES)) {
+      issues.push({
+        rule: 'REF',
+        path: 'id',
+        message: 'lib/data/index.ts의 GUIDE_FILES에 등록되지 않았습니다',
+      });
+    }
     if (path.basename(file, '.json') !== guide.id) {
       issues.push({ rule: 'REF', path: 'id', message: `파일 이름과 id가 다릅니다(${guide.id})` });
     }
@@ -133,6 +155,13 @@ export function refIssues(guide: DeckGuide, catalog: Catalog): FileReport['issue
   guide.deck.members.forEach((m, i) => {
     const p = `deck.members[${i}]`;
     if (!catalog.awakeners.has(m.awakenerId)) miss(`${p}.awakenerId`, '각성체', m.awakenerId);
+    if (m.wheelIds.length === 0) {
+      issues.push({
+        rule: 'REF',
+        path: `${p}.wheelIds`,
+        message: '가이드 덱 멤버에는 명륜이 1개 이상 필요합니다',
+      });
+    }
     for (const id of [...m.wheelIds, ...(m.altWheelIds ?? [])]) {
       if (!catalog.wheels.has(id)) miss(`${p}.wheelIds`, '명륜', id);
     }
@@ -200,5 +229,41 @@ export function refIssues(guide: DeckGuide, catalog: Catalog): FileReport['issue
       });
     }
   });
+  return issues;
+}
+
+function aggregateIssues(
+  snapshot: z.infer<typeof AggregateSnapshotSchema>,
+  catalog: Catalog,
+): FileReport['issues'] {
+  const issues: FileReport['issues'] = [];
+  snapshot.buckets.forEach((b, i) => {
+    for (const p of b.parties) {
+      for (const id of p.members) {
+        if (!catalog.awakeners.has(id)) {
+          issues.push({
+            rule: 'REF',
+            path: `buckets[${i}]`,
+            message: `각성체 "${id}"가 카탈로그에 없습니다`,
+          });
+        }
+      }
+    }
+  });
+  return issues;
+}
+
+/** 카드 주인이 카탈로그에 있는지 */
+export function cardIssues(catalog: Catalog): FileReport['issues'] {
+  const issues: FileReport['issues'] = [];
+  for (const card of catalog.cards.values()) {
+    if (!catalog.awakeners.has(card.ownerId)) {
+      issues.push({
+        rule: 'REF',
+        path: card.id,
+        message: `카드 주인 "${card.ownerId}"가 카탈로그에 없습니다`,
+      });
+    }
+  }
   return issues;
 }
